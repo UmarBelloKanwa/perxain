@@ -513,6 +513,7 @@ function Header({ titleSlotRef }: HeaderProps) {
 function Footer() {
   const appPosition = useAppPosition();
   const customFooterContent = useCustomFooterContent();
+  if (!customFooterContent) return null;
 
   return (
     <RootLayout.Footer>

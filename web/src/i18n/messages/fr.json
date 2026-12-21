@@ -15021,9 +15021,6 @@
         "label": "Valeur par défaut globale"
       }
     },
-    "appFooter": {
-      "slogan": "Plateforme d'IA open source"
-    },
     "states": {
       "noItems": {
         "itemTitle": "Aucun élément : {item}",

@@ -15021,9 +15021,6 @@
         "label": "Predeterminado global"
       }
     },
-    "appFooter": {
-      "slogan": "Plataforma de IA de código abierto"
-    },
     "states": {
       "noItems": {
         "itemTitle": "No hay {item}",

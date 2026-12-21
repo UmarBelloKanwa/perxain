@@ -15021,9 +15021,6 @@
         "label": "전역 기본값"
       }
     },
-    "appFooter": {
-      "slogan": "오픈 소스 AI 플랫폼"
-    },
     "states": {
       "noItems": {
         "itemTitle": "{item} 없음",

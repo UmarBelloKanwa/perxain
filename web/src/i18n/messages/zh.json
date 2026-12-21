@@ -15021,9 +15021,6 @@
         "label": "全局默认"
       }
     },
-    "appFooter": {
-      "slogan": "开源 AI 平台"
-    },
     "states": {
       "noItems": {
         "itemTitle": "没有{item}",

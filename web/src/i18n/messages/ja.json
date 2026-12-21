@@ -15021,9 +15021,6 @@
         "label": "グローバルデフォルト"
       }
     },
-    "appFooter": {
-      "slogan": "オープンソース AI プラットフォーム"
-    },
     "states": {
       "noItems": {
         "itemTitle": "{item}がありません",

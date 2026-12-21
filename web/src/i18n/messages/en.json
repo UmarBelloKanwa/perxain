@@ -15021,9 +15021,6 @@
         "label": "Global Default"
       }
     },
-    "appFooter": {
-      "slogan": "Open Source AI Platform"
-    },
     "states": {
       "noItems": {
         "itemTitle": "No {item}",

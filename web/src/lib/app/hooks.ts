@@ -2,7 +2,6 @@
 
 import { usePathname } from "@opal/navigation";
 import { useLayoutEffect, useSyncExternalStore } from "react";
-import { useTranslations } from "next-intl";
 import { useAppPosition } from "@/lib/navigation/hooks";
 import { useSettings } from "@/lib/settings/hooks";
 import useChatSessions from "@/hooks/useChatSessions";
@@ -10,14 +9,10 @@ import { useCurrentSessionPersonaId } from "@/app/app/stores/useChatSessionStore
 import { useActiveAgent, useAgents } from "@/lib/agents/hooks";
 import { SEARCH_TOOL_ID, WEB_SEARCH_TOOL_ID } from "@/lib/tools/constants";
 
+/** The admin's own footer text. The app has no default footer. */
 export function useCustomFooterContent(): string {
   const settings = useSettings();
-  const { appName } = settings;
-  const t = useTranslations("common.appFooter");
-  return (
-    settings.enterprise?.custom_lower_disclaimer_content ||
-    `${appName} ${settings.version ?? "dev"} - ${t("slogan")}`
-  );
+  return settings.enterprise?.custom_lower_disclaimer_content || "";
 }
 
 export function useAppDocumentTitle(): void {
