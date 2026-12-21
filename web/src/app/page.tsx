@@ -9,11 +9,11 @@ export default async function Page() {
     fetchStandardSettingsSS(),
   ]);
 
-  // The app decides where a signed-in visitor, an anonymous visitor, or a
-  // visitor that we cannot identify goes. Only a signed-out visitor sees the
-  // landing page.
+  // The backend refuses the settings request from a signed-out visitor, so
+  // missing settings are normal here. They do not mean the visitor must go to
+  // the app. Only a signed-out visitor sees the landing page.
   const signedIn = !!user && user.is_active && !user.is_anonymous_user;
-  if (!settings || settings.anonymous_user_enabled || signedIn) {
+  if (settings?.anonymous_user_enabled || signedIn) {
     redirect("/app");
   }
 
