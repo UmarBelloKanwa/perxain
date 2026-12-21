@@ -118,7 +118,7 @@ test("a plugin that is only a root SKILL.md is left out", async () => {
   expect(screen.queryByText("lone-skill")).not.toBeInTheDocument();
 });
 
-test("a plugin card with a part that does not run in Onyx says Partly supported, and on hover what Onyx skips", async () => {
+test("a plugin card with a part that does not run in Perxain says Partly supported, and on hover what Perxain skips", async () => {
   window.history.replaceState(null, "", "/app/customize/plugins");
   const unusedParts: PluginUnusedPart[] = ["commands"];
   const hook = (supported: boolean) => ({
@@ -172,7 +172,7 @@ test("a plugin card with a part that does not run in Onyx says Partly supported,
   ).not.toBeInTheDocument();
   await setupUser().hover(tag);
   expect(await screen.findByRole("tooltip")).toHaveTextContent(
-    "Not used in Onyx: Commands and Hooks Onyx skips (2). Its skills work."
+    "Not used in Perxain: Commands and Hooks Perxain skips (2). Its skills work."
   );
 });
 
@@ -945,7 +945,7 @@ describe("admin page", () => {
       ).textContent;
     expect(count("Organization library")).toBe("2 plugins");
     expect(count("Made by members")).toBe("1 plugin");
-    expect(count("Onyx library")).toBe("1 plugin");
+    expect(count("Perxain library")).toBe("1 plugin");
 
     await user.click(
       screen.getByRole("row", {

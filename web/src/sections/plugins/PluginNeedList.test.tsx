@@ -143,7 +143,7 @@ test("each need shows its state and the one action the member can take", async (
   const local = screen.getByRole("row", { name: /^local / });
   expect(within(local).getByText("Not available")).toBeInTheDocument();
   expect(
-    within(local).getByText("Onyx cannot use this server.")
+    within(local).getByText("Perxain cannot use this server.")
   ).toBeInTheDocument();
   const docs = screen.getByRole("row", { name: "Open docs" });
   expect(await within(docs).findByText("Not connected")).toBeInTheDocument();
@@ -213,7 +213,7 @@ test("Set up of a product that is off opens the configuration of its integration
   );
 });
 
-test("a need whose URL Onyx dropped gives the reason", async () => {
+test("a need whose URL Perxain dropped gives the reason", async () => {
   mockFetch({ "/api/integrations": [] });
   render(
     <PluginNeedList
@@ -234,11 +234,13 @@ test("a need whose URL Onyx dropped gives the reason", async () => {
   );
   expect(
     await screen.findByText(
-      "The URL uses a variable. Onyx does not fill in variables."
+      "The URL uses a variable. Perxain does not fill in variables."
     )
   ).toBeInTheDocument();
   expect(
-    screen.getByText("The URL has a credential in it. Onyx does not keep it.")
+    screen.getByText(
+      "The URL has a credential in it. Perxain does not keep it."
+    )
   ).toBeInTheDocument();
   expect(screen.queryByText("No server URL")).not.toBeInTheDocument();
 });

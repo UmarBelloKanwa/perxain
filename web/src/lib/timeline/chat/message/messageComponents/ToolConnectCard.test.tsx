@@ -165,7 +165,7 @@ const CONNECTED = {
 
 test("the card answers Connect once it sees the sign-in", async () => {
   renderCard();
-  expect(cardTitle("Onyx suggests connecting Linear")).toBeVisible();
+  expect(cardTitle("Perxain suggests connecting Linear")).toBeVisible();
   expect(
     screen.getByText(
       "Connect Linear to use it in this chat. The response goes on while you decide."
@@ -361,8 +361,8 @@ test.each([
   expect(
     cardTitle(
       target === "chrome"
-        ? "Onyx wants to use your Chrome"
-        : "Onyx wants to use the sandbox browser"
+        ? "Perxain wants to use your Chrome"
+        : "Perxain wants to use the sandbox browser"
     )
   ).toBeVisible();
   expect(screen.getByText("Check the order.")).toBeVisible();

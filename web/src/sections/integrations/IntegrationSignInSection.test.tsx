@@ -105,7 +105,7 @@ describe("levels", () => {
 
     expect(screen.getByRole("region", { name: signIn.title })).toBeVisible();
     const methods = await optionTitles(METHOD);
-    expect(methods.map((title) => title.split("Onyx")[0])).toEqual([
+    expect(methods.map((title) => title.split("Perxain")[0])).toEqual([
       "No sign-in",
       "API key",
       "OAuth",
@@ -402,7 +402,7 @@ describe("catalog client", () => {
   } as unknown as CatalogIntegrationView;
   const catalogSteps = messages.admin.integrations.catalog.steps;
 
-  test("offers Onyx's client and the organization's own client", async () => {
+  test("offers Perxain's client and the organization's own client", async () => {
     renderSection({
       catalog: ENTRY,
       draft: { ...OAUTH_EACH_USER, client: "onyx" },
@@ -412,7 +412,7 @@ describe("catalog client", () => {
     expect(screen.queryByRole("combobox", { name: METHOD })).toBeNull();
     expect(accountNames()).toEqual(["Each User", "Organization"]);
     const clients = await optionTitles(CLIENT);
-    expect(clients[0]).toMatch(/^Onyx's client/);
+    expect(clients[0]).toMatch(/^Perxain's client/);
     expect(clients[1]).toMatch(/^Enter client ID and secret/);
     expect(screen.queryByText("Open the console.")).toBeNull();
   });
@@ -463,7 +463,7 @@ describe("catalog client", () => {
         needs_oauth_client: false,
         enable_command: "/mcp enable",
         setup_steps: [
-          { text: "Approve Onyx.", url: null, shows: "redirect_uri" },
+          { text: "Approve Perxain.", url: null, shows: "redirect_uri" },
           { text: "Run this command.", url: null, shows: "enable_command" },
         ],
       },
@@ -474,7 +474,7 @@ describe("catalog client", () => {
       screen
         .getByRole("textbox", { name: catalogSteps.redirectUri })
         .closest("li")
-    ).toHaveTextContent("Approve Onyx.");
+    ).toHaveTextContent("Approve Perxain.");
     expect(
       screen
         .getByRole("textbox", { name: catalogSteps.enableCommand })
@@ -518,7 +518,7 @@ describe("catalog client", () => {
     expect(fetchMock).toHaveBeenCalledTimes(1);
   });
 
-  test("Onyx's client reads no scopes", () => {
+  test("Perxain's client reads no scopes", () => {
     const fetchMock = mockFetch({});
     renderSection({
       catalog: {
@@ -533,7 +533,7 @@ describe("catalog client", () => {
     expect(fetchMock).not.toHaveBeenCalled();
   });
 
-  test("an entry with no Onyx client shows only the own client", () => {
+  test("an entry with no Perxain client shows only the own client", () => {
     renderSection({
       catalog: { ...ENTRY, onyx_client_available: false },
       draft: { ...OAUTH_EACH_USER, client: "own" },
@@ -1077,7 +1077,7 @@ describe("advanced section", () => {
       "an API key",
       { ...DEFAULT_SIGN_IN, authMode: "shared", authMethod: "api_key" },
     ],
-    ["Onyx's client", { ...OAUTH_EACH_USER, client: "onyx" }],
+    ["Perxain's client", { ...OAUTH_EACH_USER, client: "onyx" }],
   ] as const)("%s with no transport shows no section", (_, draft) => {
     renderAdvanced({ signIn: draft as SignInDraft });
 

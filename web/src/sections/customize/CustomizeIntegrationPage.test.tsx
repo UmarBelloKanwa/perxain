@@ -659,11 +659,11 @@ test("Overview of a catalog integration names no product and no server", async (
   expect(screen.queryByText("Server URL")).not.toBeInTheDocument();
 });
 
-test("an Onyx login without a working Onyx sign-in says to sign in with SSO, as an error, with no Connect", async () => {
+test("an Perxain login without a working Perxain sign-in says to sign in with SSO, as an error, with no Connect", async () => {
   const sso =
-    "This integration uses your single sign-on. Sign out of Onyx and sign in again with SSO to use it.";
+    "This integration uses your single sign-on. Sign out of Perxain and sign in again with SSO to use it.";
   const serverReason =
-    "Sign in to Onyx with single sign-on to use this integration.";
+    "Sign in to Perxain with single sign-on to use this integration.";
   open(
     makeMemberIntegration({
       auth_mode: "individual",
@@ -1626,14 +1626,14 @@ test("a sign-in change on the user's own integration says to connect after the s
   const apiKey = await openMethodOption(u, "API key");
   expect(apiKey).toHaveTextContent("Save, then connect with your key.");
   expect(apiKey).not.toHaveTextContent(
-    "You paste your own key now. Onyx uses it only for you."
+    "You paste your own key now. Perxain uses it only for you."
   );
   await u.click(apiKey);
   await u.click(screen.getByRole("button", { name: "Save the sign-in" }));
   const dialog = within(await screen.findByRole("dialog"));
   expect(
     dialog.getByText(
-      "Onyx disconnects your Linear account. Connect again after you save."
+      "Perxain disconnects your Linear account. Connect again after you save."
     )
   ).toBeVisible();
   expect(
@@ -1788,7 +1788,7 @@ test("an unsaved Configuration draft stays across a tab change", async () => {
   ).toHaveValue(messages.admin.integrations.add.mcp.transport.sse);
 });
 
-test("a change to No sign-in says that Onyx deletes the saved key, not to connect again", async () => {
+test("a change to No sign-in says that Perxain deletes the saved key, not to connect again", async () => {
   openOwnConfiguration(
     { auth_mode: "individual", auth_method: "api_key" },
     { auth_mode: "none", auth_method: null }
@@ -1799,7 +1799,7 @@ test("a change to No sign-in says that Onyx deletes the saved key, not to connec
   const dialog = within(await screen.findByRole("dialog"));
   expect(
     dialog.getByText(
-      "Onyx deletes your saved key or sign-in. It then calls Linear with no sign-in."
+      "Perxain deletes your saved key or sign-in. It then calls Linear with no sign-in."
     )
   ).toBeVisible();
   expect(dialog.queryByText(/Connect again/)).not.toBeInTheDocument();

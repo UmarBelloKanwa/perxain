@@ -167,7 +167,7 @@ it("creates from scratch or with the chat from the New Automation menu", async (
 
   await user.click(screen.getByRole("button", { name: "New Automation" }));
   await user.click(
-    await screen.findByRole("menuitem", { name: /Build with Onyx/ })
+    await screen.findByRole("menuitem", { name: /Build with Perxain/ })
   );
   await waitFor(() => expect(window.location.pathname).toBe("/app"));
   const params = new URLSearchParams(window.location.search);

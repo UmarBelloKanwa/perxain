@@ -9,7 +9,7 @@ export interface ThemeColors {
 
 export const MIN_CONTRAST = 0;
 export const MAX_CONTRAST = 100;
-// Stock Onyx is pure black and white, the highest contrast.
+// Stock Perxain uses a near-black neutral scale, the highest contrast.
 export const DEFAULT_CONTRAST = MAX_CONTRAST;
 
 // `html` raises the specificity over the token sheet's `:root` and `.dark`, so
@@ -54,8 +54,8 @@ export function hexColorOrNull(value: string | null): string | null {
 }
 
 // The stock light-mode page and primary colors, shown when no color is set.
-export const STOCK_BASE_COLOR = "#ffffff";
-export const STOCK_ACCENT_COLOR = "#1c1c1c";
+export const STOCK_BASE_COLOR = "#fbfaf7";
+export const STOCK_ACCENT_COLOR = "#b84a14";
 
 type ThemeSettings = Pick<
   EnterpriseSettings,

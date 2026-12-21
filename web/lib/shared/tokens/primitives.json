@@ -914,5 +914,185 @@
   "tint-02": {
     "value": "{stone-02}",
     "type": "color"
+  },
+  "perxain-orange-60": {
+    "value": "#b84308",
+    "type": "color"
+  },
+  "perxain-orange-55": {
+    "value": "#cf4b08",
+    "type": "color"
+  },
+  "perxain-orange-50": {
+    "value": "#e8590c",
+    "type": "color"
+  },
+  "perxain-orange-40": {
+    "value": "#f26b1f",
+    "type": "color"
+  },
+  "perxain-orange-35": {
+    "value": "#ff7a2e",
+    "type": "color"
+  },
+  "perxain-orange-30": {
+    "value": "#ff8a45",
+    "type": "color"
+  },
+  "paper-00": {
+    "value": "#fbfaf7",
+    "type": "color"
+  },
+  "paper-02": {
+    "value": "#f6f4ef",
+    "type": "color"
+  },
+  "paper-06": {
+    "value": "#efece5",
+    "type": "color"
+  },
+  "paper-10": {
+    "value": "#e6e2d9",
+    "type": "color"
+  },
+  "paper-20": {
+    "value": "#d2cdc1",
+    "type": "color"
+  },
+  "paper-border-01": {
+    "value": "#ece8df",
+    "type": "color"
+  },
+  "paper-border-02": {
+    "value": "#ddd8cc",
+    "type": "color"
+  },
+  "paper-border-03": {
+    "value": "#b8b2a4",
+    "type": "color"
+  },
+  "paper-border-04": {
+    "value": "#8f897c",
+    "type": "color"
+  },
+  "paper-border-05": {
+    "value": "#2b2823",
+    "type": "color"
+  },
+  "paper-ink-05": {
+    "value": "#26231e",
+    "type": "color"
+  },
+  "paper-ink-04": {
+    "value": "#3a362f",
+    "type": "color"
+  },
+  "paper-ink-03": {
+    "value": "#6b665b",
+    "type": "color"
+  },
+  "paper-ink-02": {
+    "value": "#8c8678",
+    "type": "color"
+  },
+  "paper-ink-01": {
+    "value": "#bdb7a9",
+    "type": "color"
+  },
+  "paper-shadow-01": {
+    "value": "#3c2d140f",
+    "type": "color"
+  },
+  "paper-shadow-02": {
+    "value": "#3c2d1417",
+    "type": "color"
+  },
+  "paper-shadow-03": {
+    "value": "#3c2d1429",
+    "type": "color"
+  },
+  "char-00": {
+    "value": "#171512",
+    "type": "color"
+  },
+  "char-01": {
+    "value": "#1e1c18",
+    "type": "color"
+  },
+  "char-02": {
+    "value": "#26231f",
+    "type": "color"
+  },
+  "char-03": {
+    "value": "#302d28",
+    "type": "color"
+  },
+  "char-04": {
+    "value": "#3c3832",
+    "type": "color"
+  },
+  "char-border-01": {
+    "value": "#2e2b26",
+    "type": "color"
+  },
+  "char-border-02": {
+    "value": "#433f38",
+    "type": "color"
+  },
+  "char-border-03": {
+    "value": "#6b665c",
+    "type": "color"
+  },
+  "char-border-04": {
+    "value": "#a39d90",
+    "type": "color"
+  },
+  "char-border-05": {
+    "value": "#f2eee6",
+    "type": "color"
+  },
+  "char-ink-05": {
+    "value": "#f2eee6",
+    "type": "color"
+  },
+  "char-ink-04": {
+    "value": "#ddd8cc",
+    "type": "color"
+  },
+  "char-ink-03": {
+    "value": "#a8a296",
+    "type": "color"
+  },
+  "char-ink-02": {
+    "value": "#7f796e",
+    "type": "color"
+  },
+  "char-ink-01": {
+    "value": "#4a463f",
+    "type": "color"
+  },
+  "perxain-terracotta-60": {
+    "value": "#a94412",
+    "type": "color"
+  },
+  "perxain-terracotta-55": {
+    "value": "#b84a14",
+    "type": "color"
+  },
+  "perxain-terracotta-50": {
+    "value": "#bf4f17",
+    "type": "color"
+  },
+  "perxain-ember-40": {
+    "value": "#f08a4b",
+    "type": "color"
+  },
+  "perxain-ember-35": {
+    "value": "#ee7b38",
+    "type": "color"
+  },
+  "perxain-ember-30": {
+    "value": "#e96e27",
+    "type": "color"
   }
 }

@@ -519,7 +519,7 @@ describe("ShareSkillModal", () => {
       rerender(modal());
     });
     expect(await screen.findByRole("alert")).toHaveTextContent(
-      "Onyx could not load your groups"
+      "Perxain could not load your groups"
     );
     await pickCompanySetting(/^Required/);
     await user.click(screen.getByRole("button", { name: "Try again" }));
@@ -898,7 +898,7 @@ describe("ShareSkillModal", () => {
     ).toBeInTheDocument();
     expect(
       screen.getByText(
-        "A publish follows Default Access, and Onyx cannot load it. Choose an Installation setting, or try again."
+        "A publish follows Default Access, and Perxain cannot load it. Choose an Installation setting, or try again."
       )
     ).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Save" })).toBeDisabled();

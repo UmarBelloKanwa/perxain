@@ -595,7 +595,7 @@ it("opens a chat that creates the automation", async () => {
   const user = setupUser();
   render(<ScheduledTaskEditor />);
 
-  await user.click(screen.getByRole("button", { name: "Build with Onyx" }));
+  await user.click(screen.getByRole("button", { name: "Build with Perxain" }));
 
   await waitFor(() => expect(window.location.pathname).toBe("/app"));
   expect(chatPrompt()).toBe("Create an automation that ");
@@ -613,7 +613,9 @@ it("keeps the typed prompt on the form when the storage refuses the handoff", as
       throw new Error("blocked");
     });
   try {
-    await user.click(screen.getByRole("button", { name: "Build with Onyx" }));
+    await user.click(
+      screen.getByRole("button", { name: "Build with Perxain" })
+    );
   } finally {
     setItem.mockRestore();
   }
@@ -632,7 +634,7 @@ it("takes the typed prompt to the chat without a leave warning", async () => {
   render(<ScheduledTaskEditor />);
 
   await user.type(screen.getByTestId("scheduled-task-prompt"), " Summarize ");
-  await user.click(screen.getByRole("button", { name: "Build with Onyx" }));
+  await user.click(screen.getByRole("button", { name: "Build with Perxain" }));
 
   await waitFor(() => expect(window.location.pathname).toBe("/app"));
   expect(chatPrompt()).toBe(
@@ -645,7 +647,7 @@ it("warns before the chat entry drops edits other than the prompt", async () => 
   render(<ScheduledTaskEditor />);
 
   await user.type(screen.getByTestId("scheduled-task-name"), "Digest");
-  await user.click(screen.getByRole("button", { name: "Build with Onyx" }));
+  await user.click(screen.getByRole("button", { name: "Build with Perxain" }));
 
   expect(
     await screen.findByText("Discard unsaved changes?")
@@ -659,7 +661,7 @@ it("offers no chat entry when it edits a task", async () => {
 
   await screen.findByTestId("scheduled-task-form");
   expect(
-    screen.queryByRole("button", { name: "Build with Onyx" })
+    screen.queryByRole("button", { name: "Build with Perxain" })
   ).not.toBeInTheDocument();
 });
 
@@ -670,7 +672,7 @@ it("keeps a long prompt out of the chat URL", async () => {
 
   await user.click(screen.getByTestId("scheduled-task-prompt"));
   await user.paste(long);
-  await user.click(screen.getByRole("button", { name: "Build with Onyx" }));
+  await user.click(screen.getByRole("button", { name: "Build with Perxain" }));
 
   await waitFor(() => expect(window.location.pathname).toBe("/app"));
   expect(window.location.search.length).toBeLessThan(100);

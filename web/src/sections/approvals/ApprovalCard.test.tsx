@@ -30,7 +30,7 @@ function renderCard(props: Partial<DecisionCardProps> = {}) {
 
 afterEach(() => jest.restoreAllMocks());
 
-const title = "Onyx wants to run Send message in Slack";
+const title = "Perxain wants to run Send message in Slack";
 const deadline = /^Approve by \d{1,2}:\d{2}\s?[AP]M$/;
 
 /** The card's live region. The header's running loader is also a status, but
@@ -182,7 +182,7 @@ describe("pending", () => {
   it("names who asks in its one title line", () => {
     const { rerender, onDecide } = renderCard();
     expect(
-      screen.getByText("Onyx wants to run Send message in Slack")
+      screen.getByText("Perxain wants to run Send message in Slack")
     ).toBeVisible();
 
     rerender(
@@ -197,12 +197,12 @@ describe("pending", () => {
     expect(
       screen.getByText("Researcher wants to run Send message in Slack")
     ).toBeVisible();
-    expect(screen.queryByText(/Onyx/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Perxain/)).not.toBeInTheDocument();
   });
 
   it("names a single action alone when there is no app", () => {
     renderCard({ appName: undefined });
-    expect(screen.getByText("Onyx wants to run Send message")).toBeVisible();
+    expect(screen.getByText("Perxain wants to run Send message")).toBeVisible();
     expect(announcement()).toHaveTextContent(
       /^Approval requested: Send message\. Approve by/
     );
@@ -278,7 +278,9 @@ describe("pending", () => {
       ),
     });
 
-    expect(screen.getByText("Onyx wants to run Delete fdp.sbeR")).toBeVisible();
+    expect(
+      screen.getByText("Perxain wants to run Delete fdp.sbeR")
+    ).toBeVisible();
     expect(screen.getByText("fdp.sbeR (1 version)")).toBeVisible();
     expect(container.textContent).not.toContain("\u202E");
   });
@@ -359,13 +361,13 @@ describe("pending", () => {
     render(
       <ApprovalCard
         actions={[{ id: "1", name: "Slack" }]}
-        title="Onyx wants to connect Slack"
-        announcement="Onyx wants to connect Slack"
+        title="Perxain wants to connect Slack"
+        announcement="Perxain wants to connect Slack"
         body={null}
         decisions={<button type="button">Not now</button>}
       />
     );
-    expect(announcement()).toHaveTextContent("Onyx wants to connect Slack");
+    expect(announcement()).toHaveTextContent("Perxain wants to connect Slack");
     expect(screen.getByRole("button", { name: "Not now" })).toBeVisible();
     expect(
       screen.queryByRole("button", { name: copy.reject.ariaLabel })

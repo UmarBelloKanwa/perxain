@@ -422,7 +422,7 @@ test("an offer to connect an app waits in the dock until its saved answer arrive
   renderDock();
   expect(await screen.findByTestId("tool-connect-card")).toBeVisible();
   expect(
-    screen.getByText("Onyx suggests connecting Linear", {
+    screen.getByText("Perxain suggests connecting Linear", {
       ignore: '[role="status"] *, script, style',
     })
   ).toBeVisible();

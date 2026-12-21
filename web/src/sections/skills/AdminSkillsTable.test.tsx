@@ -358,7 +358,7 @@ test("the marketplace filter lists the library, the uploads, then each marketpla
   ).not.toBeInTheDocument();
 });
 
-test("the marketplace filter groups the organization's marketplaces and Onyx's built-ins", async () => {
+test("the marketplace filter groups the organization's marketplaces and Perxain's built-ins", async () => {
   const user = setupUser();
   const library = customFixture({
     id: "library",
@@ -373,7 +373,7 @@ test("the marketplace filter groups the organization's marketplaces and Onyx's b
     screen.getByRole("combobox", { name: "Filter by marketplace" });
   await user.click(filter());
   expect(screen.getByText("From your organization")).toBeVisible();
-  expect(screen.getByText("From Onyx")).toBeVisible();
+  expect(screen.getByText("From Perxain")).toBeVisible();
   expect(
     screen.getAllByRole("option").map((option) => option.textContent)
   ).toEqual([
@@ -381,7 +381,7 @@ test("the marketplace filter groups the organization's marketplaces and Onyx's b
     "All",
     "Organization librarySkills and plugins published to the organization.",
     "Made by membersPrivate skills and plugins that members made or uploaded.",
-    "Onyx librarySkills and plugins that Onyx provides.",
+    "Perxain librarySkills and plugins that Perxain provides.",
   ]);
 
   await user.click(screen.getByRole("option", { name: "All" }));
@@ -396,7 +396,7 @@ test("the marketplace filter groups the organization's marketplaces and Onyx's b
   ).not.toBeInTheDocument();
 
   await user.click(filter());
-  await user.click(screen.getByRole("option", { name: /^Onyx library/ }));
+  await user.click(screen.getByRole("option", { name: /^Perxain library/ }));
   expect(
     screen.getByRole("row", { name: "Open deep-research" })
   ).toBeInTheDocument();

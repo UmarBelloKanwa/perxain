@@ -95,9 +95,9 @@
   },
   "mcpOAuth": {
     "consent": {
-      "title": "Se connecter à Onyx",
-      "request": "Autoriser l'application non vérifiée {clientName} à rechercher dans Onyx ?",
-      "unverifiedTitle": "Onyx n'a pas vérifié cette application",
+      "title": "Se connecter à Perxain",
+      "request": "Autoriser l'application non vérifiée {clientName} à rechercher dans Perxain ?",
+      "unverifiedTitle": "Perxain n'a pas vérifié cette application",
       "unverifiedDescription": "Autorisez-la uniquement si vous avez lancé cette connexion vous-même.",
       "sendsAccessTo": "Envoie l'accès à : {host}",
       "nameFromApp": "L'application a choisi ce nom elle-même.",
@@ -114,13 +114,13 @@
       "signInRequired": "Connectez-vous pour autoriser cette application.",
       "signIn": "Se connecter",
       "forbidden": "Vous ne pouvez pas autoriser cette application. Contactez l'administrateur de votre espace de travail.",
-      "loadFailed": "Onyx n'a pas pu charger cette demande. Réessayez.",
+      "loadFailed": "Perxain n'a pas pu charger cette demande. Réessayez.",
       "retry": "Réessayer"
     },
     "connections": {
       "cancel": "Annuler",
       "title": "Applications connectées",
-      "description": "Applications que vous avez autorisées à rechercher dans Onyx.",
+      "description": "Applications que vous avez autorisées à rechercher dans Perxain.",
       "empty": "Aucune application connectée.",
       "loading": "Chargement des applications connectées...",
       "expires": "Expire le {date}",
@@ -131,7 +131,7 @@
       "failed": "Impossible de déconnecter l'application. Réessayez.",
       "loadFailed": "Impossible de charger les applications connectées.",
       "confirmTitle": "Déconnecter {clientName} ?",
-      "confirmDescription": "Cette application perdra l'accès à Onyx. Vous pourrez la reconnecter plus tard."
+      "confirmDescription": "Cette application perdra l'accès à Perxain. Vous pourrez la reconnecter plus tard."
     }
   },
   "accountPopover": {
@@ -279,15 +279,15 @@
     "policyToggle": {
       "always": {
         "label": "Autoriser",
-        "description": "Autoriser : Onyx exécute l'action sans vous demander."
+        "description": "Autoriser : Perxain exécute l'action sans vous demander."
       },
       "ask": {
         "label": "Demander",
-        "description": "Demander : Onyx vous demande avant chaque appel."
+        "description": "Demander : Perxain vous demande avant chaque appel."
       },
       "deny": {
         "label": "Bloquée",
-        "description": "Bloqué : Onyx n'exécute jamais l'action."
+        "description": "Bloqué : Perxain n'exécute jamais l'action."
       }
     },
     "toolItem": {
@@ -942,8 +942,8 @@
       },
       "slackChannelChart": {
         "description": "Total des requêtes et requêtes résolues automatiquement",
-        "empty": "Aucune activité OnyxBot dans cet espace de travail sur la période sélectionnée.",
-        "error": "Échec de la récupération des données OnyxBot.",
+        "empty": "Aucune activité PerxainBot dans cet espace de travail sur la période sélectionnée.",
+        "error": "Échec de la récupération des données PerxainBot.",
         "series": {
           "autoResolved": {
             "label": "Résolues automatiquement"
@@ -1549,7 +1549,7 @@
       },
       "chromeBrowser": {
         "title": "Utiliser le Chrome de l'utilisateur",
-        "description": "Utilisez l’extension Onyx pour naviguer dans le Chrome de l’utilisateur, avec son accord pour chaque site. Le texte des pages, les URL et les valeurs des formulaires sont transmis à Onyx et au fournisseur du modèle."
+        "description": "Utilisez l’extension Perxain pour naviguer dans le Chrome de l’utilisateur, avec son accord pour chaque site. Le texte des pages, les URL et les valeurs des formulaires sont transmis à Perxain et au fournisseur du modèle."
       },
       "memory": {
         "title": "Mémoire",
@@ -2322,7 +2322,7 @@
         "resolveAll": {
           "button": "Tout résoudre",
           "title": "Résoudre toutes les activités affichées",
-          "body": "{count, plural, one {Cette action résout # activité correspondant au filtre actuel : {failures} et {errors}. Onyx ne relance pas ses éléments en échec. L’activité conserve son statut et passe dans Résolues.} other {Cette action résout # activités correspondant au filtre actuel : {failures} et {errors}. Onyx ne relance pas leurs éléments en échec. Les activités conservent leur statut et passent dans Résolues.}}",
+          "body": "{count, plural, one {Cette action résout # activité correspondant au filtre actuel : {failures} et {errors}. Perxain ne relance pas ses éléments en échec. L’activité conserve son statut et passe dans Résolues.} other {Cette action résout # activités correspondant au filtre actuel : {failures} et {errors}. Perxain ne relance pas leurs éléments en échec. Les activités conservent leur statut et passent dans Résolues.}}",
           "body2": "Une exécution encore en cours peut signaler de nouvelles erreurs. Elles réapparaissent comme ouvertes. Vous pourrez relancer plus tard un document résolu depuis sa liste de documents en échec.",
           "failures": "{count, plural, =0 {aucun échec} one {# échec} other {# échecs}}",
           "errors": "{count, plural, =0 {aucune exécution avec erreurs} one {# exécution avec erreurs} other {# exécutions avec erreurs}}",
@@ -2396,7 +2396,7 @@
         },
         "organizationLinks": {
           "label": "Traiter les liens de l’organisation comme publics",
-          "description": "Rendre les fichiers partagés par un lien à l’échelle de l’organisation visibles par tous les utilisateurs Onyx."
+          "description": "Rendre les fichiers partagés par un lien à l’échelle de l’organisation visibles par tous les utilisateurs Perxain."
         },
         "authorityHost": {
           "label": "Hôte d’autorité",
@@ -2417,7 +2417,7 @@
           "label": "Projets",
           "description": "Noms ou URL des projets Linear à indexer. Laissez vide pour indexer tous les projets. Si des équipes sont aussi définies, un ticket doit correspondre aux deux."
         },
-        "syncNotice": "Connectez-vous en tant que membre de l'espace de travail, pas en tant qu'invité, appartenant à chaque équipe privée à indexer. Onyx ne voit pas les équipes privées dont l'utilisateur connecté n'est pas membre. Les tickets des équipes publiques sont consultables par tous les membres de l'espace de travail, ceux des équipes privées ou restreintes par leurs membres."
+        "syncNotice": "Connectez-vous en tant que membre de l'espace de travail, pas en tant qu'invité, appartenant à chaque équipe privée à indexer. Perxain ne voit pas les équipes privées dont l'utilisateur connecté n'est pas membre. Les tickets des équipes publiques sont consultables par tous les membres de l'espace de travail, ceux des équipes privées ou restreintes par leurs membres."
       },
       "add": {
         "authorizeButton": {
@@ -2897,7 +2897,7 @@
             },
             "treat_link_access_as_public": {
               "label": "Traiter l'accès par lien comme public",
-              "description": "N'a d'effet qu'avec la synchronisation des autorisations. Si activé, un enregistrement dont l'accès par lien est « Toute personne disposant du lien » ou une règle de connexion est visible par tous les utilisateurs Onyx, et une règle de domaine par les utilisateurs de ces domaines. Si désactivé, chaque transcription n'est visible que par le propriétaire de l'enregistrement, car Zoom ne peut pas indiquer qui figure dans « Personnes ayant accès »."
+              "description": "N'a d'effet qu'avec la synchronisation des autorisations. Si activé, un enregistrement dont l'accès par lien est « Toute personne disposant du lien » ou une règle de connexion est visible par tous les utilisateurs Perxain, et une règle de domaine par les utilisateurs de ces domaines. Si désactivé, chaque transcription n'est visible que par le propriétaire de l'enregistrement, car Zoom ne peut pas indiquer qui figure dans « Personnes ayant accès »."
             },
             "plan_tier": {
               "label": "Forfait Zoom",
@@ -3010,7 +3010,7 @@
             },
             "everything": {
               "label": "Tout indexer",
-              "description": "Onyx indexera tous les dépôts trouvés pour le propriétaire {owner}."
+              "description": "Perxain indexera tous les dépôts trouvés pour le propriétaire {owner}."
             },
             "include_prs": {
               "label": "Inclure les pull requests",
@@ -3111,7 +3111,7 @@
             },
             "workspace_tab": {
               "label": "Indexe tous les dépôts de l'espace de travail",
-              "description": "Onyx indexe tous les dépôts de l'espace de travail que le compte sélectionné peut lire. Pour en indexer moins, choisissez un autre onglet."
+              "description": "Perxain indexe tous les dépôts de l'espace de travail que le compte sélectionné peut lire. Pour en indexer moins, choisissez un autre onglet."
             }
           }
         },
@@ -3143,8 +3143,8 @@
             "include_shared_drives": {
               "label": "Inclure les disques partagés",
               "description": {
-                "oauth": "Onyx pourra indexer tout le contenu des disques partagés auxquels vous avez accès.",
-                "serviceAccount": "Onyx pourra indexer tout le contenu des disques partagés de votre organisation."
+                "oauth": "Perxain pourra indexer tout le contenu des disques partagés auxquels vous avez accès.",
+                "serviceAccount": "Perxain pourra indexer tout le contenu des disques partagés de votre organisation."
               }
             },
             "include_my_drives": {
@@ -3153,12 +3153,12 @@
                 "serviceAccount": "Inclure le Mon Drive de chacun"
               },
               "description": {
-                "oauth": "Onyx pourra indexer tout le contenu de votre Mon Drive.",
-                "serviceAccount": "Onyx pourra indexer tout le contenu du Mon Drive de chacun."
+                "oauth": "Perxain pourra indexer tout le contenu de votre Mon Drive.",
+                "serviceAccount": "Perxain pourra indexer tout le contenu du Mon Drive de chacun."
               }
             },
             "include_files_shared_with_me": {
-              "description": "Onyx pourra indexer tous les fichiers partagés avec vous.",
+              "description": "Perxain pourra indexer tous les fichiers partagés avec vous.",
               "label": "Inclure tous les fichiers partagés avec vous"
             },
             "shared_drive_urls": {
@@ -3182,7 +3182,7 @@
             },
             "exclude_domain_link_only": {
               "label": "Masquer les fichiers accessibles uniquement par lien de domaine",
-              "description": "Si activé, Onyx ignore les fichiers partagés largement (domaine ou public) mais qui exigent le lien pour y accéder."
+              "description": "Si activé, Perxain ignore les fichiers partagés largement (domaine ou public) mais qui exigent le lien pour y accéder."
             }
           }
         },
@@ -3244,7 +3244,7 @@
             },
             "everything": {
               "label": "Tout indexer",
-              "description": "Onyx indexera tous les espaces et toutes les pages auxquels le compte sélectionné a accès."
+              "description": "Perxain indexera tous les espaces et toutes les pages auxquels le compte sélectionné a accès."
             },
             "space": {
               "label": "Espaces",
@@ -3265,7 +3265,7 @@
             },
             "cql_query": {
               "label": "Requête CQL",
-              "description": "Renvoyez uniquement des pages. Gardez `type=page` comme seul filtre de type.\nÉvitez le tri et les filtres de date. `order by` ou `lastModified` casseront la requête propre d'Onyx. [Référence CQL](https://developer.atlassian.com/server/confluence/advanced-searching-using-cql/)",
+              "description": "Renvoyez uniquement des pages. Gardez `type=page` comme seul filtre de type.\nÉvitez le tri et les filtres de date. `order by` ou `lastModified` casseront la requête propre d'Perxain. [Référence CQL](https://developer.atlassian.com/server/confluence/advanced-searching-using-cql/)",
               "testButton": {
                 "label": "Tester la requête"
               },
@@ -3299,7 +3299,7 @@
             },
             "everything": {
               "label": "Indexe tous les tickets que le compte peut lire",
-              "description": "Onyx indexe tous les tickets de chaque projet que le compte sélectionné peut lire. Pour en indexer moins, choisissez un autre onglet."
+              "description": "Perxain indexe tous les tickets de chaque projet que le compte sélectionné peut lire. Pour en indexer moins, choisissez un autre onglet."
             },
             "project_key": {
               "label": "Clé du projet",
@@ -3331,7 +3331,7 @@
             },
             "requested_objects": {
               "label": "Objets demandés",
-              "description": "Indiquez les types d'objets Salesforce à indexer. En cas de doute, n'indiquez aucun objet : Onyx indexera 'Account' par défaut.\n\nConseil : utilisez le singulier du nom de l'objet (par ex. 'Opportunity' et non 'Opportunities')."
+              "description": "Indiquez les types d'objets Salesforce à indexer. En cas de doute, n'indiquez aucun objet : Perxain indexera 'Account' par défaut.\n\nConseil : utilisez le singulier du nom de l'objet (par ex. 'Opportunity' et non 'Opportunities')."
             },
             "custom_query_config": {
               "label": "Configuration de requête personnalisée",
@@ -3344,7 +3344,7 @@
           "fields": {
             "sites": {
               "label": "Sites",
-              "description": "- Si aucun site n'est indiqué, tous les sites de votre organisation sont indexés (autorisation `Sites.Read.All` requise).\n- Indiquer `https://onyxai.sharepoint.com/sites/support`, par exemple, n'indexe que ce site.\n- Indiquer `https://onyxai.sharepoint.com/sites/support/subfolder`, par exemple, n'indexe que ce dossier.\n- Pour indexer les sites personnels des utilisateurs, utilisez le [connecteur OneDrive]({docsAdminsPath}/connectors/official/onedrive).\n- L'indication de sites fonctionne actuellement pour les instances SharePoint en anglais, en espagnol ou en allemand. Contactez l'équipe Onyx si vous avez besoin d'une autre langue."
+              "description": "- Si aucun site n'est indiqué, tous les sites de votre organisation sont indexés (autorisation `Sites.Read.All` requise).\n- Indiquer `https://onyxai.sharepoint.com/sites/support`, par exemple, n'indexe que ce site.\n- Indiquer `https://onyxai.sharepoint.com/sites/support/subfolder`, par exemple, n'indexe que ce dossier.\n- Pour indexer les sites personnels des utilisateurs, utilisez le [connecteur OneDrive]({docsAdminsPath}/connectors/official/onedrive).\n- L'indication de sites fonctionne actuellement pour les instances SharePoint en anglais, en espagnol ou en allemand. Contactez l'équipe Perxain si vous avez besoin d'une autre langue."
             },
             "include_site_documents": {
               "label": "Indexer les documents",
@@ -3356,7 +3356,7 @@
             },
             "treat_sharing_link_as_public": {
               "label": "Traiter les liens de partage comme publics",
-              "description": "Si activé, les documents ayant un lien de partage (anonyme ou à l'échelle de l'organisation) sont traités comme publics (visibles par tous les utilisateurs Onyx). Si désactivé, seuls les utilisateurs et les groupes ayant des attributions de rôle explicites peuvent voir le document."
+              "description": "Si activé, les documents ayant un lien de partage (anonyme ou à l'échelle de l'organisation) sont traités comme publics (visibles par tous les utilisateurs Perxain). Si désactivé, seuls les utilisateurs et les groupes ayant des attributions de rôle explicites peuvent voir le document."
             },
             "excluded_sites": {
               "label": "Sites exclus",
@@ -3425,7 +3425,7 @@
             },
             "mailbox_groups": {
               "label": "Groupes de boîtes aux lettres",
-              "description": "Noms d'affichage ou ID d'objet de groupes Entra. La boîte aux lettres de chaque membre est indexée, y compris celle des membres de groupes imbriqués, ce qui permet de limiter un locataire aux personnes qui utilisent Onyx. Nécessite l'autorisation d'application GroupMember.Read.All."
+              "description": "Noms d'affichage ou ID d'objet de groupes Entra. La boîte aux lettres de chaque membre est indexée, y compris celle des membres de groupes imbriqués, ce qui permet de limiter un locataire aux personnes qui utilisent Perxain. Nécessite l'autorisation d'application GroupMember.Read.All."
             },
             "include_attachments": {
               "description": "Indexer le texte des pièces jointes. Les images en ligne, les éléments imbriqués et les liens cloud sont ignorés."
@@ -3487,7 +3487,7 @@
             },
             "everything_description": {
               "label": "Indexe tous les espaces que le compte peut lire",
-              "description": "Onyx indexe toutes les pages de chaque espace que le compte sélectionné peut lire. Pour en indexer moins, choisissez un autre onglet."
+              "description": "Perxain indexe toutes les pages de chaque espace que le compte sélectionné peut lire. Pour en indexer moins, choisissez un autre onglet."
             },
             "spaces": {
               "label": "ID d'espace",
@@ -3725,7 +3725,7 @@
             },
             "endpoint_url": {
               "label": "URL du point de terminaison",
-              "description": "Laissez vide pour Amazon S3. Pour un stockage compatible S3, saisissez l'URL de son API S3, par ex. https://s3.example.com. Onyx lit le bucket comme un chemin de cette URL."
+              "description": "Laissez vide pour Amazon S3. Pour un stockage compatible S3, saisissez l'URL de son API S3, par ex. https://s3.example.com. Perxain lit le bucket comme un chemin de cette URL."
             },
             "virtual_hosted_style": {
               "label": "Style hôte virtuel",
@@ -3733,7 +3733,7 @@
             },
             "region_name": {
               "label": "Région",
-              "description": "La région AWS du bucket (par ex. us-east-1). Requise pour les buckets situés dans des partitions non par défaut, comme GovCloud (us-gov-west-1) ; sinon, la résolution de région par défaut est utilisée. Avec une URL du point de terminaison : la région avec laquelle Onyx signe les requêtes. Laissez vide sauf si le stockage attend une région précise. La valeur par défaut est us-east-1."
+              "description": "La région AWS du bucket (par ex. us-east-1). Requise pour les buckets situés dans des partitions non par défaut, comme GovCloud (us-gov-west-1) ; sinon, la résolution de région par défaut est utilisée. Avec une URL du point de terminaison : la région avec laquelle Perxain signe les requêtes. Laissez vide sauf si le stockage attend une région précise. La valeur par défaut est us-east-1."
             },
             "bucket_type": {
               "label": "Type de bucket"
@@ -3774,11 +3774,11 @@
             },
             "share_permissions_confirmed": {
               "label": "Autorisations de partage confirmées",
-              "description": "Activez cette option uniquement si les autorisations de partage donnent la lecture à « Tout le monde » ou « Utilisateurs authentifiés », ou à « Utilisateurs du domaine » tant que chaque utilisateur actif du domaine en est membre, sans entrée de refus. Elles se trouvent sur le serveur de fichiers, sous Partage, Partage avancé, Autorisations. Onyx lit les autorisations NTFS de chaque fichier. Si le partage laisse entrer moins d'utilisateurs, par exemple seulement un groupe RH, Onyx montrerait ses fichiers à des utilisateurs que le partage refuse. Si le compte de service est administrateur du serveur de fichiers, Onyx lit lui-même les autorisations de partage et ignore ce réglage."
+              "description": "Activez cette option uniquement si les autorisations de partage donnent la lecture à « Tout le monde » ou « Utilisateurs authentifiés », ou à « Utilisateurs du domaine » tant que chaque utilisateur actif du domaine en est membre, sans entrée de refus. Elles se trouvent sur le serveur de fichiers, sous Partage, Partage avancé, Autorisations. Perxain lit les autorisations NTFS de chaque fichier. Si le partage laisse entrer moins d'utilisateurs, par exemple seulement un groupe RH, Perxain montrerait ses fichiers à des utilisateurs que le partage refuse. Si le compte de service est administrateur du serveur de fichiers, Perxain lit lui-même les autorisations de partage et ignore ce réglage."
             },
             "excluded_paths": {
               "label": "Dossiers Exclus",
-              "description": "Les dossiers à ignorer, sous forme de chemins depuis la racine du partage, par ex. Archive/2019. Onyx n'indexe ni ces dossiers ni leurs sous-dossiers."
+              "description": "Les dossiers à ignorer, sous forme de chemins depuis la racine du partage, par ex. Archive/2019. Perxain n'indexe ni ces dossiers ni leurs sous-dossiers."
             },
             "require_encryption": {
               "label": "Exiger le Chiffrement",
@@ -3794,7 +3794,7 @@
             },
             "email_attribute": {
               "label": "Attribut d'e-mail",
-              "description": "L'attribut Active Directory qui contient l'adresse e-mail avec laquelle un utilisateur se connecte à Onyx. La synchronisation des autorisations l'utilise pour associer les utilisateurs du domaine aux utilisateurs Onyx.",
+              "description": "L'attribut Active Directory qui contient l'adresse e-mail avec laquelle un utilisateur se connecte à Perxain. La synchronisation des autorisations l'utilise pour associer les utilisateurs du domaine aux utilisateurs Perxain.",
               "options": {
                 "mail": "mail, puis userPrincipalName",
                 "userPrincipalName": "userPrincipalName uniquement"
@@ -4002,7 +4002,7 @@
             },
             "everything_description": {
               "label": "Indexe toutes les bases que le jeton peut lire",
-              "description": "Onyx trouve et indexe toutes les bases et tables que le jeton d'API peut lire. Pour en indexer moins, choisissez un autre onglet."
+              "description": "Perxain trouve et indexe toutes les bases et tables que le jeton d'API peut lire. Pour en indexer moins, choisissez un autre onglet."
             },
             "airtable_url": {
               "label": "URL Airtable",
@@ -4042,7 +4042,7 @@
             },
             "everything": {
               "label": "Indexe tous les spots que le compte peut lire",
-              "description": "Onyx indexe tous les spots que le compte sélectionné peut lire. Pour en indexer moins, choisissez un autre onglet."
+              "description": "Perxain indexe tous les spots que le compte sélectionné peut lire. Pour en indexer moins, choisissez un autre onglet."
             }
           }
         },
@@ -4067,7 +4067,7 @@
           "fields": {
             "ru_per_minute": {
               "label": "RU par minute",
-              "description": "La part de la limite de débit de l’inscription d’application Microsoft que ce connecteur peut utiliser, en unités de ressources (RU) par minute. Microsoft fixe la limite de l’application selon le niveau de licences, de 1 250 à 6 250 RU par minute. Laissez vide pour qu’Onyx apprenne la limite. [Comment trouver votre niveau](https://docs.onyx.app/admins/connectors/official/microsoft-365/setup#rate-limits)",
+              "description": "La part de la limite de débit de l’inscription d’application Microsoft que ce connecteur peut utiliser, en unités de ressources (RU) par minute. Microsoft fixe la limite de l’application selon le niveau de licences, de 1 250 à 6 250 RU par minute. Laissez vide pour qu’Perxain apprenne la limite. [Comment trouver votre niveau](https://docs.onyx.app/admins/connectors/official/microsoft-365/setup#rate-limits)",
               "others": "Autres connecteurs sur cette inscription d’application : {connectors}. Total : {total} RU par minute.",
               "none": "Aucun autre connecteur de cette inscription d’application ne définit de RU par minute.",
               "hidden": "{count, plural, one {# connecteur que vous ne pouvez pas voir} other {# connecteurs que vous ne pouvez pas voir}}",
@@ -4280,9 +4280,9 @@
         "azureDatalakeAccountKey": "Dans le portail Azure, ouvrez le compte de stockage, puis Sécurité + mise en réseau, puis Clés d'accès.",
         "smbDomain": "Facultatif. Le nom NetBIOS ou DNS du domaine Active Directory. Laissez vide pour un compte local du serveur de fichiers.",
         "smbKerberosRealm": "Le nom DNS du domaine Active Directory en majuscules, par exemple CORP.EXAMPLE.COM.",
-        "smbKerberosKdc": "Le nom d'hôte d'un contrôleur de domaine qui émet des tickets. Laissez vide uniquement si les paramètres Kerberos de l'hôte Onyx (/etc/krb5.conf) indiquent le KDC du domaine Kerberos.",
+        "smbKerberosKdc": "Le nom d'hôte d'un contrôleur de domaine qui émet des tickets. Laissez vide uniquement si les paramètres Kerberos de l'hôte Perxain (/etc/krb5.conf) indiquent le KDC du domaine Kerberos.",
         "smbLdapHost": "Pour la synchronisation des autorisations uniquement. Le nom DNS d'un contrôleur de domaine, par exemple dc01.corp.example.com. Il doit correspondre au nom figurant dans le certificat TLS du contrôleur de domaine.",
-        "smbLdapTls": "Pour la synchronisation des autorisations uniquement. La façon dont Onyx chiffre la connexion au contrôleur de domaine. La valeur par défaut est LDAPS.",
+        "smbLdapTls": "Pour la synchronisation des autorisations uniquement. La façon dont Perxain chiffre la connexion au contrôleur de domaine. La valeur par défaut est LDAPS.",
         "smbLdapPort": "Facultatif. La valeur par défaut est 636 pour LDAPS et 389 pour StartTLS.",
         "smbLdapCaCert": "Facultatif. Le certificat PEM de l'autorité de certification interne qui a signé le certificat du contrôleur de domaine. Laissez vide pour utiliser le magasin de confiance du système.",
         "outlineBaseUrl": "Par exemple https://app.getoutline.com, ou l'URL de votre instance auto-hébergée.",
@@ -5677,7 +5677,7 @@
           "label": "ou"
         },
         "quantizationOnly": {
-          "description": "Seule la quantification des vecteurs a changé : Onyx reconstruit donc l'index à partir des vecteurs stockés, sans recalculer les embeddings. C'est beaucoup plus rapide qu'une réindexation complète.",
+          "description": "Seule la quantification des vecteurs a changé : Perxain reconstruit donc l'index à partir des vecteurs stockés, sans recalculer les embeddings. C'est beaucoup plus rapide qu'une réindexation complète.",
           "title": "L'index sera reconstruit."
         },
         "reindex": {
@@ -5855,7 +5855,7 @@
         }
       },
       "modelPicker": {
-        "cpuEstimateHint": "Les vitesses CPU sont des estimations qui varient selon le matériel et la taille des documents. La RAM recommandée couvre un modèle chargé, pas toute l’infrastructure Onyx. Prévoyez plus de mémoire pendant la réindexation.",
+        "cpuEstimateHint": "Les vitesses CPU sont des estimations qui varient selon le matériel et la taille des documents. La RAM recommandée couvre un modèle chargé, pas toute l’infrastructure Perxain. Prévoyez plus de mémoire pendant la réindexation.",
         "addCustomModel": {
           "label": "Ajouter un modèle personnalisé"
         },
@@ -5922,7 +5922,7 @@
         },
         "copyTitle": "Reconstruction de l'index…",
         "description": {
-          "copy": "Onyx reconstruit l'index à partir des vecteurs stockés, sans recalculer les embeddings. C'est beaucoup plus rapide qu'un nouveau calcul des embeddings.",
+          "copy": "Perxain reconstruit l'index à partir des vecteurs stockés, sans recalculer les embeddings. C'est beaucoup plus rapide qu'un nouveau calcul des embeddings.",
           "withModel": "Les nouveaux paramètres d'embedding (**{model}**) sont appliqués au fur et à mesure de la réindexation. Cela peut prendre **des heures ou des jours** selon la taille du corpus.",
           "withoutModel": "Les nouveaux paramètres d'embedding sont appliqués au fur et à mesure de la réindexation. Cela peut prendre **des heures ou des jours** selon la taille du corpus."
         },
@@ -6398,7 +6398,7 @@
             "displayNamePlaceholder": "Nom d'affichage",
             "inputTypePlaceholder": "Type d'entrée",
             "inputTypeCatalog": {
-              "tooltip": "La liste des modèles d'Onyx définit le type d'entrée des modèles connus."
+              "tooltip": "La liste des modèles d'Perxain définit le type d'entrée des modèles connus."
             },
             "maxTokensPlaceholder": "Par défaut",
             "namePlaceholder": "Nom du modèle",
@@ -6872,7 +6872,7 @@
         },
         "requestSentBody": "Votre demande d'adhésion a été envoyée. Vous pouvez explorer avec votre propre équipe en attendant qu'un administrateur de {domain} approuve votre demande.",
         "tryOnyxButton": {
-          "label": "Essayer Onyx en attendant"
+          "label": "Essayer Perxain en attendant"
         }
       },
       "newTenant": {
@@ -7550,17 +7550,17 @@
       "auditLogs": {
         "section": {
           "title": "Journaux d'audit et SIEM",
-          "description": "Onyx écrit les événements d'audit sous forme de lignes JSON dans ses journaux. Votre collecteur de journaux les envoie à votre SIEM. [Configurer le transfert vers le SIEM]({url})."
+          "description": "Perxain écrit les événements d'audit sous forme de lignes JSON dans ses journaux. Votre collecteur de journaux les envoie à votre SIEM. [Configurer le transfert vers le SIEM]({url})."
         },
         "status": {
           "title": "État du flux d'audit",
-          "description": "Les événements écrits par Onyx. Onyx ne voit ni votre collecteur de journaux ni votre SIEM : vérifiez que les événements y arrivent.",
+          "description": "Les événements écrits par Perxain. Perxain ne voit ni votre collecteur de journaux ni votre SIEM : vérifiez que les événements y arrivent.",
           "loadFailed": {
             "title": "Impossible de charger l'état du flux d'audit",
             "description": "Rechargez la page pour réessayer."
           },
           "notEnabled": {
-            "title": "Onyx n'écrit pas d'événements d'audit",
+            "title": "Perxain n'écrit pas d'événements d'audit",
             "description": "Le flux d'audit nécessite une licence Enterprise."
           },
           "logFormat": {
@@ -7602,7 +7602,7 @@
           },
           "credential_access": {
             "title": "Accès aux identifiants",
-            "description": "Déchiffrements d'identifiants enregistrés. Onyx peut omettre une répétition pour le même identifiant et le même utilisateur dans un délai de 10 minutes."
+            "description": "Déchiffrements d'identifiants enregistrés. Perxain peut omettre une répétition pour le même identifiant et le même utilisateur dans un délai de 10 minutes."
           },
           "data_export": {
             "title": "Exportations de données",
@@ -7627,7 +7627,7 @@
         },
         "queryText": {
           "title": "Inclure le texte de la requête",
-          "description": "Ajoute ce que l'utilisateur a saisi aux événements de chat et de recherche. Onyx l'ajoute uniquement lorsque l'historique des requêtes est normal."
+          "description": "Ajoute ce que l'utilisateur a saisi aux événements de chat et de recherche. Perxain l'ajoute uniquement lorsque l'historique des requêtes est normal."
         }
       }
     },
@@ -7834,7 +7834,7 @@
         }
       },
       "liteModeNotice": {
-        "description": "Ce déploiement utilise Onyx Lite, qui n'a pas de base de données vectorielle : les connecteurs et l'indexation des documents sont désactivés, et rien n'est indexé. Pour connecter des sources de données et indexer des documents, déployez Onyx en **mode Standard**. Consultez le [guide de déploiement]({docsUrl}) pour commencer.",
+        "description": "Ce déploiement utilise Perxain Lite, qui n'a pas de base de données vectorielle : les connecteurs et l'indexation des documents sont désactivés, et rien n'est indexé. Pour connecter des sources de données et indexer des documents, déployez Perxain en **mode Standard**. Consultez le [guide de déploiement]({docsUrl}) pour commencer.",
         "title": "L'indexation est indisponible en mode Lite"
       },
       "providerCard": {
@@ -7867,10 +7867,10 @@
     "slackBots": {
       "channelConfig": {
         "createError": {
-          "toast": "Erreur lors de la création de la configuration OnyxBot : {error}"
+          "toast": "Erreur lors de la création de la configuration PerxainBot : {error}"
         },
         "updateError": {
-          "toast": "Erreur lors de la mise à jour de la configuration OnyxBot : {error}"
+          "toast": "Erreur lors de la mise à jour de la configuration PerxainBot : {error}"
         }
       },
       "channels": {
@@ -7969,7 +7969,7 @@
         },
         "answerValidity": {
           "label": "Répondre uniquement si des citations sont trouvées",
-          "tooltip": "Si activé, OnyxBot ne répond qu'aux questions pour lesquelles le modèle produit des citations"
+          "tooltip": "Si activé, PerxainBot ne répond qu'aux questions pour lesquelles le modèle produit des citations"
         },
         "cancelButton": {
           "label": "Annuler"
@@ -7988,16 +7988,16 @@
         },
         "disableDefault": {
           "label": "Désactiver la configuration par défaut",
-          "warning": "Avertissement : si vous désactivez la configuration par défaut, OnyxBot ne répond pas dans les canaux Slack, sauf s'ils sont explicitement configurés. De plus, OnyxBot ne répond pas aux DM."
+          "warning": "Avertissement : si vous désactivez la configuration par défaut, PerxainBot ne répond pas dans les canaux Slack, sauf s'ils sont explicitement configurés. De plus, PerxainBot ne répond pas aux DM."
         },
         "documentSets": {
           "autoSyncedDisabled": {
-            "tooltip": "Impossible d'utiliser cet ensemble de documents car il contient un connecteur avec des autorisations de synchronisation automatique. Les réponses d'OnyxBot dans ce canal sont visibles par tous les utilisateurs Slack : reproduire les autorisations de l'auteur de la question pourrait donc exposer par inadvertance des informations privées."
+            "tooltip": "Impossible d'utiliser cet ensemble de documents car il contient un connecteur avec des autorisations de synchronisation automatique. Les réponses d'PerxainBot dans ce canal sont visibles par tous les utilisateurs Slack : reproduire les autorisations de l'auteur de la question pourrait donc exposer par inadvertance des informations privées."
           },
           "autoSyncedNote": {
             "text": "Ces ensembles de documents ne peuvent pas être joints car ils contiennent des documents synchronisés automatiquement :"
           },
-          "description": "Sélectionnez les ensembles de documents qu'OnyxBot utilisera pour répondre aux questions dans Slack.",
+          "description": "Sélectionnez les ensembles de documents qu'PerxainBot utilisera pour répondre aux questions dans Slack.",
           "hideUnselectableButton": {
             "label": "Masquer les ensembles de documents non sélectionnables"
           },
@@ -8022,12 +8022,12 @@
         },
         "isEphemeral": {
           "label": "Répondre à l'utilisateur dans un message privé (éphémère)",
-          "tooltip": "Si activé, OnyxBot répond uniquement à l'utilisateur dans un message privé (éphémère). Si vous avez aussi choisi l'agent 'Recherche' ci-dessus, cette option rend les documents privés de l'utilisateur disponibles pour ses requêtes."
+          "tooltip": "Si activé, PerxainBot répond uniquement à l'utilisateur dans un message privé (éphémère). Si vous avez aussi choisi l'agent 'Recherche' ci-dessus, cette option rend les documents privés de l'utilisateur disponibles pour ses requêtes."
         },
         "knowledgeSource": {
           "allPublic": {
             "label": "Toutes les connaissances de l'organisation",
-            "sublabel": "Laissez OnyxBot répondre à partir des informations de tous les connecteurs de l'organisation"
+            "sublabel": "Laissez PerxainBot répondre à partir des informations de tous les connecteurs de l'organisation"
           },
           "documentSets": {
             "label": "Ensembles de documents précis",
@@ -8044,7 +8044,7 @@
           }
         },
         "nonSearchAgent": {
-          "description": "Sélectionnez l'agent sans recherche qu'OnyxBot utilisera pour répondre aux questions dans Slack."
+          "description": "Sélectionnez l'agent sans recherche qu'PerxainBot utilisera pour répondre aux questions dans Slack."
         },
         "privacyAlert": {
           "connectors": {
@@ -8055,7 +8055,7 @@
         },
         "questionmarkPrefilter": {
           "label": "Répondre uniquement aux questions",
-          "tooltip": "Si activé, OnyxBot ne répond qu'aux messages qui contiennent un point d'interrogation"
+          "tooltip": "Si activé, PerxainBot ne répond qu'aux messages qui contiennent un point d'interrogation"
         },
         "removedDocumentSets": {
           "toast": "Nous avons retiré un ou plusieurs ensembles de documents de votre sélection car ils ne sont plus valides. Veuillez vérifier et mettre à jour votre configuration."
@@ -8065,15 +8065,15 @@
             "tooltip": "Désactivé tant que l'option 'Répondre à l'utilisateur dans un message privé (éphémère)' est active — les réponses éphémères ne ciblent qu'un seul utilisateur."
           },
           "label": "(Facultatif) Répondre à certains utilisateurs / groupes",
-          "subtext": "Si vous en indiquez, seuls ces utilisateurs / groupes peuvent solliciter OnyxBot dans ce canal, et les réponses ne sont visibles que par eux."
+          "subtext": "Si vous en indiquez, seuls ces utilisateurs / groupes peuvent solliciter PerxainBot dans ce canal, et les réponses ne sont visibles que par eux."
         },
         "respondTagOnly": {
-          "label": "Répondre uniquement à @OnyxBot",
-          "tooltip": "Si activé, OnyxBot ne répond que lorsqu'il est directement mentionné"
+          "label": "Répondre uniquement à @PerxainBot",
+          "tooltip": "Si activé, PerxainBot ne répond que lorsqu'il est directement mentionné"
         },
         "respondToBots": {
           "label": "Répondre aux messages des bots",
-          "tooltip": "Si désactivé, OnyxBot ignore toujours les messages des bots"
+          "tooltip": "Si désactivé, PerxainBot ignore toujours les messages des bots"
         },
         "responseType": {
           "detailed": {
@@ -8083,10 +8083,10 @@
           "standard": {
             "label": "Standard"
           },
-          "tooltip": "Contrôle le format des réponses d'OnyxBot."
+          "tooltip": "Contrôle le format des réponses d'PerxainBot."
         },
         "searchAgent": {
-          "description": "Sélectionnez l'agent avec recherche qu'OnyxBot utilisera pour répondre aux questions dans Slack."
+          "description": "Sélectionnez l'agent avec recherche qu'PerxainBot utilisera pour répondre aux questions dans Slack."
         },
         "searchConfig": {
           "section": {
@@ -8102,7 +8102,7 @@
           "section": {
             "prompt": "Configurer le bouton Toujours besoin d'aide"
           },
-          "tooltip": "La réponse d'OnyxBot inclura en bas un bouton qui demande à l'utilisateur s'il a encore besoin d'aide."
+          "tooltip": "La réponse d'PerxainBot inclura en bas un bouton qui demande à l'utilisateur s'il a encore besoin d'aide."
         },
         "syncEnabledAgents": {
           "hideButton": {
@@ -8123,17 +8123,17 @@
       },
       "intro": {
         "autoAnswer": {
-          "item": "Configurer OnyxBot pour répondre automatiquement aux questions dans certains canaux."
+          "item": "Configurer PerxainBot pour répondre automatiquement aux questions dans certains canaux."
         },
         "description": "Configurez des bots Slack connectés à {appName}. Une fois la configuration terminée, vous pourrez poser des questions à {appName} directement depuis Slack. Vous pouvez aussi :",
         "directMessage": {
-          "item": "Envoyer un message direct à OnyxBot pour faire une recherche, comme dans l'interface web."
+          "item": "Envoyer un message direct à PerxainBot pour faire une recherche, comme dans l'interface web."
         },
         "docsPrompt": {
           "text": "Suivez le <link>guide</link> de la documentation Onyx pour commencer !"
         },
         "documentSets": {
-          "item": "Choisir les ensembles de documents à partir desquels OnyxBot doit répondre, selon le canal où la question est posée."
+          "item": "Choisir les ensembles de documents à partir desquels PerxainBot doit répondre, selon le canal où la question est posée."
         }
       },
       "list": {
@@ -8151,7 +8151,7 @@
       },
       "newChannel": {
         "header": {
-          "title": "Configurer OnyxBot pour un canal Slack"
+          "title": "Configurer PerxainBot pour un canal Slack"
         }
       },
       "table": {
@@ -8673,7 +8673,7 @@
         "label": "Avis contextuel lors de la première visite"
       },
       "appName": {
-        "description": "Ce nom apparaîtra dans toute l'application et remplacera \"Onyx\" dans l'interface.",
+        "description": "Ce nom apparaîtra dans toute l'application et remplacera \"Perxain\" dans l'interface.",
         "label": "Nom d'affichage de l'application"
       },
       "chatFooter": {
@@ -8685,7 +8685,7 @@
       },
       "colors": {
         "accent": {
-          "description": "Remplit les boutons et le logo, et colore les liens et les éléments sélectionnés. Onyx l'éclaircit ou l'assombrit si nécessaire pour qu'elle reste lisible.",
+          "description": "Remplit les boutons et le logo, et colore les liens et les éléments sélectionnés. Perxain l'éclaircit ou l'assombrit si nécessaire pour qu'elle reste lisible.",
           "label": "Couleur d'accent"
         },
         "base": {
@@ -8879,7 +8879,7 @@
             "project": {
               "label": "Nom du projet",
               "description": "Nom du projet Braintrust dans lequel les traces sont enregistrées.",
-              "placeholder": "Onyx"
+              "placeholder": "Perxain"
             },
             "apiUrl": {
               "label": "URL de l'API",
@@ -9012,8 +9012,8 @@
         }
       },
       "playgroundNote": {
-        "title": "Onyx paie les modèles du playground",
-        "description": "Les dépenses montrent ce que coûterait l'usage de votre équipe avec ces modèles. Dans votre propre Onyx, vous fixez des budgets par personne et par groupe."
+        "title": "Perxain paie les modèles du playground",
+        "description": "Les dépenses montrent ce que coûterait l'usage de votre équipe avec ces modèles. Dans votre propre Perxain, vous fixez des budgets par personne et par groupe."
       }
     },
     "users": {
@@ -9866,7 +9866,7 @@
       },
       "pendingBackfills": {
         "title": "Rattrapages en attente",
-        "description": "Une modification, ou un élément qu'Onyx a trouvé plus tard dans la source, a demandé ces exécutions. Chacune reste ici jusqu'à ce qu'une exécution réussisse.",
+        "description": "Une modification, ou un élément qu'Perxain a trouvé plus tard dans la source, a demandé ces exécutions. Chacune reste ici jusqu'à ce qu'une exécution réussisse.",
         "window": "Du {start} au {end}",
         "windowFromStart": "Tout jusqu'au {end}",
         "waiting": "En attente de son exécution.",
@@ -10040,7 +10040,7 @@
             }
           },
           "alert": {
-            "description": "Onyx notifie les administrateurs une fois par période et, pour une limite de groupe, les responsables du groupe. L’utilisation ne s’arrête pas."
+            "description": "Perxain notifie les administrateurs une fois par période et, pour une limite de groupe, les responsables du groupe. L’utilisation ne s’arrête pas."
           }
         },
         "errors": {
@@ -10048,7 +10048,7 @@
           "duplicate": "Une limite existe déjà pour ces modèles et cette période de réinitialisation.",
           "costOutOfRange": "Définissez un coût supérieur à 0 $.",
           "tokensOutOfRange": "Définissez une limite de jetons de 1K à 1 000 milliards de jetons.",
-          "unpriced": "Onyx n’a pas de prix pour {models}, donc l’utilisation n’atteint jamais une limite de coût. Définissez un prix personnalisé dans [Modèles par défaut](/admin/default-models) ou utilisez une limite de jetons."
+          "unpriced": "Perxain n’a pas de prix pour {models}, donc l’utilisation n’atteint jamais une limite de coût. Définissez un prix personnalisé dans [Modèles par défaut](/admin/default-models) ou utilisez une limite de jetons."
         }
       },
       "addMenu": {
@@ -10083,7 +10083,7 @@
       "loadFailed": "Impossible de charger les intégrations.",
       "add": {
         "personal": "{share, select, yes {Vous seul pouvez l'utiliser. Vous pouvez le partager plus tard.} other {Vous seul pouvez l'utiliser.}}",
-        "personalDescription": "{flow, select, mcp_server {Connectez un serveur MCP distant par son URL.} other {Connectez une API REST ou GraphQL. Onyx trouve les points de terminaison à partir de l'URL ou d'une spécification.}} {share, select, yes {Vous seul pouvez l'utiliser. Vous pouvez le partager plus tard.} other {Vous seul pouvez l'utiliser.}}",
+        "personalDescription": "{flow, select, mcp_server {Connectez un serveur MCP distant par son URL.} other {Connectez une API REST ou GraphQL. Perxain trouve les points de terminaison à partir de l'URL ou d'une spécification.}} {share, select, yes {Vous seul pouvez l'utiliser. Vous pouvez le partager plus tard.} other {Vous seul pouvez l'utiliser.}}",
         "label": "Ajouter",
         "created": "{name} a été ajoutée.",
         "createFailed": "Impossible d’ajouter l’intégration.",
@@ -10104,7 +10104,7 @@
           },
           "probe": {
             "authUnknown": "Le serveur nécessite une connexion. Ajoutez un en-tête de clé API ou OAuth.",
-            "unreachable": "Onyx ne parvient pas à joindre ce serveur. Vérifiez l’URL.",
+            "unreachable": "Perxain ne parvient pas à joindre ce serveur. Vérifiez l’URL.",
             "forbidden": "Seul un administrateur peut vérifier ce serveur avant son ajout. Vous pouvez quand même l’ajouter.",
             "forbiddenCannotAdd": "Seul un administrateur peut vérifier ce serveur. Vous ne pouvez pas ajouter d'intégrations. Demandez à votre administrateur."
           },
@@ -10120,14 +10120,14 @@
         "rest": {
           "import": {
             "title": "Importer une Spécification",
-            "description": "Téléversez ou collez une spécification OpenAPI en JSON ou YAML, ou importez-la depuis une URL. Onyx remplit l'URL de base et un endpoint par opération.",
+            "description": "Téléversez ou collez une spécification OpenAPI en JSON ou YAML, ou importez-la depuis une URL. Perxain remplit l'URL de base et un endpoint par opération.",
             "upload": "Téléversez ou collez une spécification",
             "url": "URL de la spécification",
             "urlPlaceholder": "https://api.example.com/openapi.json",
             "submit": "Importer",
             "done": "{count, plural, one {# endpoint importé.} other {# endpoints importés.}}",
             "failed": "Impossible d'importer la spécification.",
-            "noActions": "Onyx a ignoré toutes les opérations de la spécification, les endpoints actuels sont donc conservés. Utilisez une autre spécification.",
+            "noActions": "Perxain a ignoré toutes les opérations de la spécification, les endpoints actuels sont donc conservés. Utilisez une autre spécification.",
             "chosenTitle": "Spécification OpenAPI",
             "replace": "Remplacer"
           },
@@ -10135,7 +10135,7 @@
             "title": "URL de Base",
             "placeholder": "https://api.example.com",
             "required": "Ajoutez une URL de base.",
-            "guessed": "Onyx a deviné cette URL. Vérifiez-la.",
+            "guessed": "Perxain a deviné cette URL. Vérifiez-la.",
             "variable": "Remplacez {variable} par une valeur réelle."
           },
           "endpoints": {
@@ -10170,9 +10170,9 @@
             "description": "Collez le schéma en SDL GraphQL, importez un fichier .graphql ou chargez-le depuis le point de terminaison. Chaque query et mutation devient une action.",
             "upload": "Importer un fichier .graphql",
             "required": "Ajoutez un schéma.",
-            "needsKey": "Onyx a besoin d'une clé pour lire le schéma. Importez le schéma, ou ajoutez maintenant une clé pour le lire.",
-            "needsSharedKey": "Onyx a besoin d'une clé pour lire le schéma. Importez le schéma, ou choisissez « {option} » pour le lire.",
-            "needsOwnKey": "Onyx a besoin d'une clé pour lire le schéma. Importez le schéma, ou ajoutez votre clé API pour le lire."
+            "needsKey": "Perxain a besoin d'une clé pour lire le schéma. Importez le schéma, ou ajoutez maintenant une clé pour le lire.",
+            "needsSharedKey": "Perxain a besoin d'une clé pour lire le schéma. Importez le schéma, ou choisissez « {option} » pour le lire.",
+            "needsOwnKey": "Perxain a besoin d'une clé pour lire le schéma. Importez le schéma, ou ajoutez votre clé API pour le lire."
           },
           "introspect": {
             "submit": "Charger depuis le point de terminaison",
@@ -10184,7 +10184,7 @@
           "mcpServer": "Serveur MCP",
           "customApi": "API personnalisée",
           "browse": "Parcourir le répertoire",
-          "browseDescription": "Configurez une app que Onyx connaît, comme GitHub ou Slack."
+          "browseDescription": "Configurez une app que Perxain connaît, comme GitHub ou Slack."
         },
         "modal": {
           "mcp_server": {
@@ -10193,7 +10193,7 @@
           },
           "api": {
             "title": "Ajouter une API personnalisée",
-            "description": "Connectez une API REST ou GraphQL. Onyx trouve les points de terminaison à partir de l'URL ou d'une spécification."
+            "description": "Connectez une API REST ou GraphQL. Perxain trouve les points de terminaison à partir de l'URL ou d'une spécification."
           }
         },
         "api": {
@@ -10212,19 +10212,19 @@
           "failed": "Impossible de lire la spécification.",
           "specError": "Impossible d'ajouter la spécification : {detail}",
           "tooLarge": "Le fichier dépasse 5 Mo.",
-          "checkFailed": "Onyx n'a pas pu vérifier l'URL. Réessayez.",
-          "noActions": "Onyx a ignoré toutes les opérations de la spécification, elle ne donne donc aucune action. Utilisez une autre spécification, ou retirez-la et saisissez l'URL de base de l'API pour ajouter les points de terminaison à la main."
+          "checkFailed": "Perxain n'a pas pu vérifier l'URL. Réessayez.",
+          "noActions": "Perxain a ignoré toutes les opérations de la spécification, elle ne donne donc aucune action. Utilisez une autre spécification, ou retirez-la et saisissez l'URL de base de l'API pour ajouter les points de terminaison à la main."
         },
         "detected": {
           "skippedTitle": "Points de terminaison ignorés",
           "rest": "API REST sans spécification. Ajoutez les points de terminaison ci-dessous.",
-          "restUnreachable": "Onyx ne peut pas joindre cette URL. Ajoutez les points de terminaison ci-dessous.",
+          "restUnreachable": "Perxain ne peut pas joindre cette URL. Ajoutez les points de terminaison ci-dessous.",
           "restBlocked": "{detail} Ajoutez les points de terminaison ci-dessous.",
-          "restTooLarge": "Onyx ne peut pas vérifier si l’URL contient une spécification : {detail} Vous pouvez quand même l’ajouter comme API REST sans spécification, ou importer un fichier de spécification plus petit. Ajoutez les points de terminaison ci-dessous.",
-          "notFound": "Onyx n’a trouvé aucune API à cette URL. Vérifiez-la.",
+          "restTooLarge": "Perxain ne peut pas vérifier si l’URL contient une spécification : {detail} Vous pouvez quand même l’ajouter comme API REST sans spécification, ou importer un fichier de spécification plus petit. Ajoutez les points de terminaison ci-dessous.",
+          "notFound": "Perxain n’a trouvé aucune API à cette URL. Vérifiez-la.",
           "addByHand": "Ajouter les endpoints à la main",
-          "unreachable": "Onyx ne peut pas joindre cette URL. Vérifiez-la.",
-          "restNotFound": "Onyx n'a trouvé aucune spécification d'API à cette URL. Ajoutez les points de terminaison ci-dessous.",
+          "unreachable": "Perxain ne peut pas joindre cette URL. Vérifiez-la.",
+          "restNotFound": "Perxain n'a trouvé aucune spécification d'API à cette URL. Ajoutez les points de terminaison ci-dessous.",
           "tryAgain": "Réessayer",
           "graphqlNeedsKey": "Cela ressemble à une API GraphQL qui demande une clé. Ajoutez la clé ou importez le schéma.",
           "skipped": "{count} ignorés"
@@ -10270,20 +10270,20 @@
         "openapi": "API personnalisée (REST)",
         "graphql": "API personnalisée (GraphQL)"
       },
-      "signInSummary": "{mode, select, none {Aucune connexion} shared {{method, select, oauth2 {OAuth · un compte pour l’organisation} client_credentials {OAuth · machine à machine} api_key {Clé d’API · une clé pour tous} onyx_login {Transmission (connexion Onyx)} managed {Géré par Onyx} other {Un compte pour l’organisation}}} individual {{method, select, oauth2 {OAuth · chaque utilisateur se connecte} api_key {Clé d’API · chaque utilisateur ajoute la sienne} onyx_login {Transmission (connexion Onyx)} managed {Géré par Onyx} other {Chaque utilisateur}}} other {Inconnu}}",
+      "signInSummary": "{mode, select, none {Aucune connexion} shared {{method, select, oauth2 {OAuth · un compte pour l’organisation} client_credentials {OAuth · machine à machine} api_key {Clé d’API · une clé pour tous} onyx_login {Transmission (connexion Perxain)} managed {Géré par Perxain} other {Un compte pour l’organisation}}} individual {{method, select, oauth2 {OAuth · chaque utilisateur se connecte} api_key {Clé d’API · chaque utilisateur ajoute la sienne} onyx_login {Transmission (connexion Perxain)} managed {Géré par Perxain} other {Chaque utilisateur}}} other {Inconnu}}",
       "signIn": {
         "title": "Connexion",
         "method": {
           "title": "Méthode de connexion",
-          "option": "{method, select, none {Aucune connexion} api_key {Clé d’API} oauth {OAuth} onyx_login {Transmission (connexion Onyx)} other {}}",
-          "description": "{method, select, none {Onyx appelle le service sans identifiant.} api_key {Onyx envoie une clé d’API dans un en-tête de requête.} oauth {Onyx obtient un jeton d’accès auprès du serveur de connexion du service.} onyx_login {Onyx transmet le jeton de connexion Onyx de chaque utilisateur. Cela nécessite une connexion Google ou OIDC.} other {}}",
-          "personalDescription": "{method, select, none {Onyx appelle le service sans identifiant.} api_key {Vous collez votre propre clé maintenant. Onyx l'utilise seulement pour vous.} oauth {Vous vous connectez avec votre propre compte après l'ajout.} other {}}",
-          "personalSavedDescription": "{method, select, none {Onyx appelle le service sans identifiant.} api_key {Enregistrez, puis connectez-vous avec votre clé.} oauth {Enregistrez, puis connectez-vous avec votre compte.} other {}}"
+          "option": "{method, select, none {Aucune connexion} api_key {Clé d’API} oauth {OAuth} onyx_login {Transmission (connexion Perxain)} other {}}",
+          "description": "{method, select, none {Perxain appelle le service sans identifiant.} api_key {Perxain envoie une clé d’API dans un en-tête de requête.} oauth {Perxain obtient un jeton d’accès auprès du serveur de connexion du service.} onyx_login {Perxain transmet le jeton de connexion Perxain de chaque utilisateur. Cela nécessite une connexion Google ou OIDC.} other {}}",
+          "personalDescription": "{method, select, none {Perxain appelle le service sans identifiant.} api_key {Vous collez votre propre clé maintenant. Perxain l'utilise seulement pour vous.} oauth {Vous vous connectez avec votre propre compte après l'ajout.} other {}}",
+          "personalSavedDescription": "{method, select, none {Perxain appelle le service sans identifiant.} api_key {Enregistrez, puis connectez-vous avec votre clé.} oauth {Enregistrez, puis connectez-vous avec votre compte.} other {}}"
         },
         "account": {
           "title": "Se connecter en tant que",
           "option": "{account, select, api_shared {Organisation} api_individual {Chaque utilisateur} individual {Chaque utilisateur} shared {Organisation} machine {Machine à machine} other {}}",
-          "description": "{account, select, api_shared {Vous collez une clé maintenant. Tout le monde l’utilise.} api_individual {Chaque utilisateur saisit une clé lors de la connexion.} individual {Chaque utilisateur connecte son propre compte.} shared {Vous vous connectez une fois. Tout le monde utilise ce compte.} machine {Onyx obtient son propre jeton avec l’ID et le secret client.} other {}}"
+          "description": "{account, select, api_shared {Vous collez une clé maintenant. Tout le monde l’utilise.} api_individual {Chaque utilisateur saisit une clé lors de la connexion.} individual {Chaque utilisateur connecte son propre compte.} shared {Vous vous connectez une fois. Tout le monde utilise ce compte.} machine {Perxain obtient son propre jeton avec l’ID et le secret client.} other {}}"
         },
         "header": {
           "name": {
@@ -10304,10 +10304,10 @@
         "oauth": {
           "providerMode": {
             "title": "Client OAuth",
-            "option": "{mode, select, discovery {Enregistrer automatiquement} own {Saisir l’ID et le secret du client} manual {Saisir tous les détails} onyx {Client d’Onyx} other {}}",
-            "optionDescription": "{mode, select, discovery {Onyx s’enregistre lui-même auprès du serveur. Vous ne saisissez rien.} own {Utilisez un client que vous avez créé dans la console du fournisseur. Onyx lit les points de terminaison sur le serveur.} manual {Saisissez vous-même le client et les points de terminaison, pour les serveurs qui ne publient pas de paramètres OAuth.} onyx {Onyx se connecte avec sa propre app OAuth.} other {}}",
+            "option": "{mode, select, discovery {Enregistrer automatiquement} own {Saisir l’ID et le secret du client} manual {Saisir tous les détails} onyx {Client d’Perxain} other {}}",
+            "optionDescription": "{mode, select, discovery {Perxain s’enregistre lui-même auprès du serveur. Vous ne saisissez rien.} own {Utilisez un client que vous avez créé dans la console du fournisseur. Perxain lit les points de terminaison sur le serveur.} manual {Saisissez vous-même le client et les points de terminaison, pour les serveurs qui ne publient pas de paramètres OAuth.} onyx {Perxain se connecte avec sa propre app OAuth.} other {}}",
             "unsupported": "Ce serveur ne prend pas en charge l’enregistrement automatique des clients.",
-            "noAnswer": "Le serveur de connexion ne répond pas, Onyx ne peut donc pas lire ses paramètres OAuth. Saisissez tous les détails."
+            "noAnswer": "Le serveur de connexion ne répond pas, Perxain ne peut donc pas lire ses paramètres OAuth. Saisissez tous les détails."
           },
           "authorizationUrl": "URL d’autorisation",
           "tokenUrl": "URL du jeton",
@@ -10357,7 +10357,7 @@
           "delete": {
             "label": "Supprimer",
             "confirmTitle": "Supprimer {name} ?",
-            "confirmDescription": "Onyx retire l'intégration avec ses connexions et paramètres d'action, et la retire de chaque agent et automatisation. Cette action est irréversible.",
+            "confirmDescription": "Perxain retire l'intégration avec ses connexions et paramètres d'action, et la retire de chaque agent et automatisation. Cette action est irréversible.",
             "confirm": "Supprimer"
           },
           "deleted": "{name} supprimé.",
@@ -10386,19 +10386,19 @@
         "configuration": {
           "readOnly": "Vous pouvez voir cette intégration, mais pas la modifier.",
           "connection": {
-            "transportNote": "Onyx recharge les outils après une modification."
+            "transportNote": "Perxain recharge les outils après une modification."
           },
           "signIn": {
             "description": "Si vous modifiez la méthode de connexion, le client, les URL ou les portées, chaque utilisateur doit se reconnecter.",
-            "clientCredentialsDescription": "Lorsque vous enregistrez une modification des paramètres de connexion, Onyx obtient un nouveau jeton. Les utilisateurs n'ont pas besoin de se connecter.",
+            "clientCredentialsDescription": "Lorsque vous enregistrez une modification des paramètres de connexion, Perxain obtient un nouveau jeton. Les utilisateurs n'ont pas besoin de se connecter.",
             "ownDescription": "Si vous changez la méthode de connexion, le client, les URL ou les portées, vous devez vous reconnecter.",
             "ownSavedConnect": "{method, select, api_key {Enregistré. Connectez-vous maintenant avec votre clé.} other {Enregistré. Connectez-vous maintenant avec votre compte.}}",
             "confirm": {
               "title": "Modifier la connexion ?",
-              "description": "{target, select, shared {Les utilisateurs agissent alors avec un seul compte de l'organisation. Connectez-le après l'enregistrement ; d'ici là, personne ne peut utiliser {name}.} api_shared {Les utilisateurs agissent alors avec une seule clé de l'organisation. Onyx connecte la clé à l'enregistrement.} machine {Onyx se connecte alors à {name} par lui-même. Personne n'a besoin de se connecter.} none {Onyx appelle alors {name} sans connexion. Personne n'a besoin de se connecter.} onyx_login {Chaque utilisateur agit alors avec sa connexion Onyx. Personne n'a besoin de se connecter.} other {Chaque utilisateur doit reconnecter {name} avant de pouvoir l'utiliser.}}",
+              "description": "{target, select, shared {Les utilisateurs agissent alors avec un seul compte de l'organisation. Connectez-le après l'enregistrement ; d'ici là, personne ne peut utiliser {name}.} api_shared {Les utilisateurs agissent alors avec une seule clé de l'organisation. Perxain connecte la clé à l'enregistrement.} machine {Perxain se connecte alors à {name} par lui-même. Personne n'a besoin de se connecter.} none {Perxain appelle alors {name} sans connexion. Personne n'a besoin de se connecter.} onyx_login {Chaque utilisateur agit alors avec sa connexion Perxain. Personne n'a besoin de se connecter.} other {Chaque utilisateur doit reconnecter {name} avant de pouvoir l'utiliser.}}",
               "submit": "Modifier la connexion",
-              "ownDescription": "Onyx déconnecte votre compte {name}. Connectez-vous à nouveau après l'enregistrement.",
-              "ownNoSignIn": "Onyx supprime votre clé ou votre connexion enregistrée. Il appelle ensuite {name} sans connexion."
+              "ownDescription": "Perxain déconnecte votre compte {name}. Connectez-vous à nouveau après l'enregistrement.",
+              "ownNoSignIn": "Perxain supprime votre clé ou votre connexion enregistrée. Il appelle ensuite {name} sans connexion."
             }
           },
           "save": "Enregistrer",
@@ -10437,12 +10437,12 @@
             "unset": "Non défini. Chaque action utilise sa propre valeur par défaut.",
             "clear": "Effacer"
           },
-          "alwaysAsks": "Onyx demande avant chaque requête qui ne correspond à aucune autre action. Vous ne pouvez pas définir Autoriser.",
+          "alwaysAsks": "Perxain demande avant chaque requête qui ne correspond à aucune autre action. Vous ne pouvez pas définir Autoriser.",
           "useDefaults": "Utiliser les valeurs par défaut",
           "empty": "Cette intégration n’a aucune action.",
           "connectFirst": {
             "title": "Connectez d’abord le serveur",
-            "description": "Onyx charge les actions d’un serveur MCP une fois le serveur connecté.",
+            "description": "Perxain charge les actions d’un serveur MCP une fois le serveur connecté.",
             "open": "Ouvrir la configuration",
             "individualTitle": "Connectez votre compte pour voir ses actions."
           },
@@ -10474,7 +10474,7 @@
           }
         },
         "testActionPassed": "L’appel de test a réussi.",
-        "testResult": "{outcome, select, passed {Connectée. {count, plural, one {# action prête} other {# actions prêtes}}.} failed {{status, select, none {L’appel de test a échoué.} other {L’appel de test a échoué avec HTTP {status}.}}} not_connected {Connectez votre compte pour tester cette intégration.} other {Onyx n’a trouvé aucune action à tester. Onyx ne peut tester que les actions en lecture seule qui ne demandent aucune saisie.}}",
+        "testResult": "{outcome, select, passed {Connectée. {count, plural, one {# action prête} other {# actions prêtes}}.} failed {{status, select, none {L’appel de test a échoué.} other {L’appel de test a échoué avec HTTP {status}.}}} not_connected {Connectez votre compte pour tester cette intégration.} other {Perxain n’a trouvé aucune action à tester. Perxain ne peut tester que les actions en lecture seule qui ne demandent aucune saisie.}}",
         "testRun": "Tester",
         "testConnection": "Tester la Connexion",
         "myAccount": {
@@ -10508,8 +10508,8 @@
       "select": "Sélectionner {name}",
       "selectReason": {
         "notManaged": "Vous ne pouvez supprimer que les intégrations que vous gérez.",
-        "onyxProvided": "Onyx fournit cette app, vous ne pouvez donc pas la supprimer.",
-        "catalogEntry": "Ceci est une entrée du catalogue Onyx, pas une intégration."
+        "onyxProvided": "Perxain fournit cette app, vous ne pouvez donc pas la supprimer.",
+        "catalogEntry": "Ceci est une entrée du catalogue Perxain, pas une intégration."
       },
       "access": {
         "title": "Accès",
@@ -10544,12 +10544,12 @@
         "setUp": "Configurer",
         "setUpLabel": "Configurer {name}",
         "title": "Configurer {name}",
-        "loadFailed": "Impossible de charger le catalogue Onyx.",
+        "loadFailed": "Impossible de charger le catalogue Perxain.",
         "retry": "Réessayer",
-        "notFound": "Le catalogue Onyx ne contient pas cette entrée.",
-        "cannotSetUp": "Vous ne pouvez pas configurer d'intégrations depuis le catalogue Onyx.",
+        "notFound": "Le catalogue Perxain ne contient pas cette entrée.",
+        "cannotSetUp": "Vous ne pouvez pas configurer d'intégrations depuis le catalogue Perxain.",
         "askAdmin": "{name} nécessite une application OAuth enregistrée par un administrateur. Demandez à un administrateur de la configurer.",
-        "ownSignIn": "Onyx ouvre {name} dans un nouvel onglet. Vous vous connectez avec votre propre compte {name} et approuvez l'accès.",
+        "ownSignIn": "Perxain ouvre {name} dans un nouvel onglet. Vous vous connectez avec votre propre compte {name} et approuvez l'accès.",
         "steps": {
           "title": "Créer l'app OAuth",
           "description": "Suivez ces étapes dans la console du fournisseur, puis saisissez le client.",
@@ -10559,8 +10559,8 @@
           "enableCommand": "Commande pour activer les API",
           "copyEnableCommand": "Copier la commande",
           "beforeConnectTitle": "Avant que les utilisateurs se connectent",
-          "beforeConnectDescription": "Si votre espace de travail {name} n'autorise que les applications approuvées, un administrateur ou propriétaire de l'espace de travail approuve Onyx.",
-          "scopes": "Scopes qu'Onyx demandera",
+          "beforeConnectDescription": "Si votre espace de travail {name} n'autorise que les applications approuvées, un administrateur ou propriétaire de l'espace de travail approuve Perxain.",
+          "scopes": "Scopes qu'Perxain demandera",
           "copyScopes": "Copier les scopes",
           "scopesLoading": "Lecture des scopes auprès du fournisseur...",
           "scopesFailed": "Impossible de lire les scopes auprès du fournisseur. Rechargez la page pour réessayer.",
@@ -10593,7 +10593,7 @@
     },
     "serviceStatus": {
       "page": {
-        "description": "Utilisation actuelle des ressources et santé du cluster de recherche de votre instance Onyx",
+        "description": "Utilisation actuelle des ressources et santé du cluster de recherche de votre instance Perxain",
         "refresh": "Actualiser",
         "refreshFailed": "Impossible d'actualiser l'état du cluster. La page affiche le dernier résultat.",
         "loadFailed": "Impossible de lire l'état du cluster de recherche. Vérifiez qu'OpenSearch est accessible."
@@ -11081,7 +11081,7 @@
         "loadFailed": "Impossible de charger les intégrations.",
         "lock": {
           "adminBlocked": "Autoriser n'est pas disponible : un administrateur a bloqué cette action.",
-          "alwaysAsks": "Autoriser n'est pas disponible : Onyx demande une approbation pour chacune de ces requêtes.",
+          "alwaysAsks": "Autoriser n'est pas disponible : Perxain demande une approbation pour chacune de ces requêtes.",
           "adminFinal": "Autoriser n'est pas disponible : le réglage administrateur de cette intégration est définitif."
         },
         "noActions": "Cette intégration n'a pas encore d'actions.",
@@ -11335,7 +11335,7 @@
         "mine": "par vous",
         "owner": "par {email}",
         "group": "par {group}",
-        "onyx": "par Onyx"
+        "onyx": "par Perxain"
       },
       "subtitle": "{source} · {description}",
       "menu": "Plus pour {name}",
@@ -11366,7 +11366,7 @@
         "text": "Être invité dans une équipe Onyx existante"
       },
       "notFound": {
-        "description": "Nous n'avons pas trouvé votre compte dans nos registres. Pour accéder à Onyx, vous devez :"
+        "description": "Nous n'avons pas trouvé votre compte dans nos registres. Pour accéder à Perxain, vous devez :"
       },
       "signInLink": {
         "label": "Se connecter"
@@ -11451,7 +11451,7 @@
         "magicLinkInvalid": "Ce lien de connexion a expiré ou a déjà été utilisé. Demandez-en un nouveau.",
         "magicLinkWrongEmail": "Ce lien a été envoyé à une autre adresse e-mail. Demandez un nouveau lien.",
         "oauthUserAlreadyExists": "Un compte avec cette adresse e-mail existe déjà avec une autre méthode de connexion. Connectez-vous comme la première fois, ou demandez à votre administrateur d'associer ce fournisseur.",
-        "playgroundActiveTenant": "Une équipe de votre entreprise essaie déjà Onyx. Rejoindre votre équipe ou créer une nouvelle équipe ?",
+        "playgroundActiveTenant": "Une équipe de votre entreprise essaie déjà Perxain. Rejoindre votre équipe ou créer une nouvelle équipe ?",
         "playgroundAskAdmin": "Demandez à votre administrateur de vous inviter.",
         "playgroundCheckFailed": "Nous n'avons pas pu vérifier votre inscription. Réessayez plus tard.",
         "playgroundEmailUsed": "Vous avez déjà utilisé votre accès au playground.",
@@ -11480,7 +11480,7 @@
         "label": "Obtenir un nouveau lien"
       },
       "playgroundHeading": {
-        "title": "Onyx Playground"
+        "title": "Perxain Playground"
       },
       "possibleIssues": {
         "title": "Causes possibles :"
@@ -11626,7 +11626,7 @@
         "title": "Bienvenue sur {appName}"
       },
       "welcomeSubtitle": {
-        "text": "Votre plateforme d'IA open source pour le travail"
+        "text": "Connectez-vous et accomplissez votre prochaine tâche."
       },
       "workEmailField": {
         "label": "E-mail professionnel"
@@ -11701,18 +11701,18 @@
         "text": "Essai de 14 jours · Aucune carte requise · Jusqu'à 5 personnes"
       },
       "heading": {
-        "title": "Onyx Playground"
+        "title": "Perxain Playground"
       },
       "longTerm": {
         "company": {
           "description": "Business ou Enterprise, parlez-nous",
-          "title": "Onyx pour votre entreprise"
+          "title": "Perxain pour votre entreprise"
         },
         "compare": {
           "text": "[Comparer les éditions]({url})"
         },
         "heading": {
-          "title": "Besoin d'Onyx à long terme ?"
+          "title": "Besoin d'Perxain à long terme ?"
         },
         "note": {
           "text": "Le playground se termine après l'essai et ne peut pas devenir votre espace de travail à long terme."
@@ -12623,7 +12623,7 @@
       },
       "rateLimitBanner": {
         "playground": {
-          "text": "Il s'agit d'une limite du playground. Votre propre Onyx n'en a pas."
+          "text": "Il s'agit d'une limite du playground. Votre propre Perxain n'en a pas."
         },
         "defaultError": {
           "text": "Vous avez atteint votre limite d'utilisation."
@@ -14136,7 +14136,7 @@
         "stopError": "Impossible d’arrêter. Réessayez.",
         "missing": {
           "title": "Votre Chrome n’est pas connecté",
-          "description": "Activez l’extension Onyx dans Chrome et connectez-vous à Onyx.",
+          "description": "Activez l’extension Perxain dans Chrome et connectez-vous à Perxain.",
           "turnOff": "Désactiver",
           "error": "Impossible de désactiver Votre Chrome. Réessayez."
         }
@@ -14215,7 +14215,7 @@
       },
       "control": {
         "you": "Vous contrôlez cet onglet",
-        "waiting": "Vous prendrez le contrôle à la fin de l'action en cours d'Onyx…",
+        "waiting": "Vous prendrez le contrôle à la fin de l'action en cours d'Perxain…",
         "agent": "L'agent contrôle cet onglet",
         "anotherViewer": "Une autre fenêtre contrôle cet onglet",
         "none": "Personne ne contrôle cet onglet",
@@ -14785,7 +14785,7 @@
         "alt": "Logo"
       },
       "poweredBy": {
-        "label": "Propulsé par Onyx"
+        "label": "Propulsé par Perxain"
       }
     },
     "modelSelectors": {
@@ -14812,9 +14812,9 @@
         "message": "Impossible de finaliser l'autorisation"
       },
       "desktopHandoff": {
-        "button": "Ouvrir Onyx",
-        "description": "Votre navigateur ouvre l'application de bureau Onyx pour terminer la connexion. Vous pouvez fermer cet onglet une fois l'application ouverte.",
-        "title": "Retour à Onyx"
+        "button": "Ouvrir Perxain",
+        "description": "Votre navigateur ouvre l'application de bureau Perxain pour terminer la connexion. Vous pouvez fermer cet onglet une fois l'application ouverte.",
+        "title": "Retour à Perxain"
       },
       "genericError": {
         "description": "Une erreur est survenue pendant le processus OAuth. Veuillez réessayer.",
@@ -15115,7 +15115,7 @@
       "submitError": "Impossible d'envoyer votre décision. Réessayez.",
       "actionWithDescription": "{action} : {description}",
       "title": "{requester} veut exécuter {headline}",
-      "defaultRequester": "Onyx"
+      "defaultRequester": "Perxain"
     },
     "noModels": {
       "admin": "{kind, select, language {Aucun modèle de langage trouvé.} router {Aucun modèle de routage trouvé.} chat {Aucun modèle de chat trouvé.} decision {Aucun modèle de décision trouvé.} image {Aucun modèle d'image trouvé.} voice {Aucun modèle vocal trouvé.} other {Aucun modèle de langage trouvé.}} Configurez-en un sur la page [Fournisseurs d'IA]({url}) avant de continuer.",
@@ -15448,11 +15448,11 @@
           "label": "Continuer"
         },
         "description": {
-          "engineering": "Onyx répond à partir de ce que vous connectez. Pour la documentation technique, commencez là où elle se trouve.",
-          "hr": "Onyx répond à partir de ce que vous connectez. Pour les politiques et les RH, commencez par votre manuel.",
-          "other": "Onyx répond à partir de ce que vous connectez. Commencez par une source ; ajoutez-en d'autres plus tard.",
-          "sales": "Onyx répond à partir de ce que vous connectez. Pour les ventes, commencez par votre CRM.",
-          "support": "Onyx répond à partir de ce que vous connectez. Pour le support, commencez par votre service d'assistance."
+          "engineering": "Perxain répond à partir de ce que vous connectez. Pour la documentation technique, commencez là où elle se trouve.",
+          "hr": "Perxain répond à partir de ce que vous connectez. Pour les politiques et les RH, commencez par votre manuel.",
+          "other": "Perxain répond à partir de ce que vous connectez. Commencez par une source ; ajoutez-en d'autres plus tard.",
+          "sales": "Perxain répond à partir de ce que vous connectez. Pour les ventes, commencez par votre CRM.",
+          "support": "Perxain répond à partir de ce que vous connectez. Pour le support, commencez par votre service d'assistance."
         },
         "fastest": {
           "label": "Le plus rapide"
@@ -15480,7 +15480,7 @@
           "fifty_one_to_two_hundred": "51 à 200",
           "more_than_two_hundred": "Plus de 200"
         },
-        "description": "Les personnes qui utiliseraient Onyx avec vous.",
+        "description": "Les personnes qui utiliseraient Perxain avec vous.",
         "title": "Quelle est la taille de votre équipe ?"
       },
       "useCase": {
@@ -15507,7 +15507,7 @@
           }
         },
         "description": "Nous configurons votre première source pour cela. Vous pourrez tout ajouter plus tard.",
-        "title": "À quoi voulez-vous qu'Onyx réponde ?"
+        "title": "À quoi voulez-vous qu'Perxain réponde ?"
       },
       "checklist": {
         "title": "Bien démarrer",
@@ -15591,7 +15591,7 @@
         },
         "done": {
           "title": "Vous êtes prêt",
-          "description": "Vous avez vu l'essentiel d'Onyx. Contactez-nous quand vous le voudrez pour votre entreprise.",
+          "description": "Vous avez vu l'essentiel d'Perxain. Contactez-nous quand vous le voudrez pour votre entreprise.",
           "hide": {
             "label": "Masquer"
           }
@@ -15972,7 +15972,7 @@
       },
       "colors": {
         "accent": {
-          "description": "Remplit les boutons et le logo, et colore les liens et les éléments sélectionnés. Onyx l'éclaircit ou l'assombrit si nécessaire pour qu'elle reste lisible.",
+          "description": "Remplit les boutons et le logo, et colore les liens et les éléments sélectionnés. Perxain l'éclaircit ou l'assombrit si nécessaire pour qu'elle reste lisible.",
           "title": "Couleur d'accent"
         },
         "base": {
@@ -16006,7 +16006,7 @@
       },
       "defaultBrowser": {
         "chromeOption": "Votre Chrome",
-        "description": "Le navigateur avec lequel les nouvelles discussions commencent ; chaque discussion garde son propre interrupteur Votre Chrome. Les discussions du panneau latéral utilisent votre Chrome quand il est connecté. Votre Chrome nécessite l’extension Onyx. Dans les autres discussions, si Chrome n’est pas connecté, l’agent vous demande de le connecter. Les réponses multimodèles n’utilisent aucun navigateur.",
+        "description": "Le navigateur avec lequel les nouvelles discussions commencent ; chaque discussion garde son propre interrupteur Votre Chrome. Les discussions du panneau latéral utilisent votre Chrome quand il est connecté. Votre Chrome nécessite l’extension Perxain. Dans les autres discussions, si Chrome n’est pas connecté, l’agent vous demande de le connecter. Les réponses multimodèles n’utilisent aucun navigateur.",
         "sandboxOption": "Navigateur du bac à sable",
         "title": "Navigateur par défaut"
       },
@@ -16921,7 +16921,7 @@
           "description": "Masquée pour l'organisation : Installation est Non disponible. Seuls les personnes et les groupes ayant accès, ainsi que les groupes dont le paramètre d'installation est plus ouvert, peuvent utiliser cette compétence."
         },
         "defaultAccessError": {
-          "description": "Une publication suit l'accès par défaut, et Onyx ne peut pas le charger. Choisissez un paramètre d'installation ou réessayez."
+          "description": "Une publication suit l'accès par défaut, et Perxain ne peut pas le charger. Choisissez un paramètre d'installation ou réessayez."
         },
         "publishWarning": {
           "title": "La publication est irréversible",
@@ -16966,9 +16966,9 @@
             "description": "Un administrateur a désactivé la publication dans l’organisation. Demandez à un administrateur de publier ce plugin."
           }
         },
-        "groupsLoadFailed": "Onyx n'a pas pu charger vos groupes, les partages de groupe ne peuvent donc pas changer.",
+        "groupsLoadFailed": "Perxain n'a pas pu charger vos groupes, les partages de groupe ne peuvent donc pas changer.",
         "retry": "Réessayer",
-        "publishActionLoadFailed": "Onyx n'a pas pu vérifier l'effet d'une publication, cette compétence ne peut donc pas encore être publiée.",
+        "publishActionLoadFailed": "Perxain n'a pas pu vérifier l'effet d'une publication, cette compétence ne peut donc pas encore être publiée.",
         "groupSharesLocked": "Cette compétence est partagée avec un groupe que vous ne gérez pas, vous ne pouvez donc pas modifier ses partages de groupe. Demandez à un gestionnaire de compétences de l'organisation.",
         "generalAccessTitle": "Accès général",
         "privateDescription": "Seules les personnes ayant accès peuvent l'utiliser.",
@@ -17278,7 +17278,7 @@
       "delete": "Supprimer",
       "select": "Sélectionner {name}",
       "selectReason": {
-        "builtIn": "Onyx fournit cet élément, vous ne pouvez donc pas le modifier.",
+        "builtIn": "Perxain fournit cet élément, vous ne pouvez donc pas le modifier.",
         "pluginSkill": "Fait partie du plugin {plugin}. Sélectionnez le plugin sur la page Plugins.",
         "noEditAccess": "{kind, select, plugin {Vous ne pouvez modifier que les plugins qui vous appartiennent ou que vous pouvez modifier.} other {Vous ne pouvez modifier que les compétences qui vous appartiennent ou que vous pouvez modifier.}}"
       },
@@ -17333,10 +17333,10 @@
           "author": "Auteur",
           "homepage": "Page d'accueil",
           "license": "Licence",
-          "notUsed": "Non utilisé dans Onyx",
+          "notUsed": "Non utilisé dans Perxain",
           "localServers": "Serveurs MCP locaux ({count})",
-          "remoteServers": "Serveurs MCP distants qu’Onyx ne peut pas utiliser ({count})",
-          "skippedHooks": "Hooks ignorés par Onyx ({count})",
+          "remoteServers": "Serveurs MCP distants qu’Perxain ne peut pas utiliser ({count})",
+          "skippedHooks": "Hooks ignorés par Perxain ({count})",
           "inChat": "Utiliser dans le chat",
           "copyChatName": "Copier {name}",
           "showAll": "Tout afficher ({count})"
@@ -17347,7 +17347,7 @@
           "editUploaded": "Pour le modifier, importez une nouvelle version de {plugin}.",
           "editSynced": "Synchronisé depuis {repository} sur GitHub. Modifiez-le là-bas.",
           "installNotice": "Ce skill est activé et désactivé avec tout le plugin {plugin}.",
-          "editBuiltIn": "{plugin} est intégré à Onyx. Vous ne pouvez pas le modifier.",
+          "editBuiltIn": "{plugin} est intégré à Perxain. Vous ne pouvez pas le modifier.",
           "inChat": "Dans le chat : {name}",
           "partOf": "Fait partie de {plugin}",
           "downloadPlugin": "Télécharger {plugin}"
@@ -17421,7 +17421,7 @@
       "oauthCallback": {
         "processing": "Connexion de votre compte…",
         "successTitle": "Compte connecté",
-        "successDescription": "Onyx vous ramène.",
+        "successDescription": "Perxain vous ramène.",
         "errorTitle": "Connexion impossible",
         "cancelled": "La connexion a été annulée.",
         "invalidLink": "Ce lien de connexion n’est pas valide. Recommencez la connexion.",
@@ -17465,11 +17465,11 @@
     },
     "needs": {
       "intro": "{name} fonctionne sans les apps qui ne sont pas connectées.",
-      "localServer": "Serveur local. Onyx n’exécute pas les serveurs MCP locaux (stdio).",
+      "localServer": "Serveur local. Perxain n’exécute pas les serveurs MCP locaux (stdio).",
       "noUrl": "Aucune URL de serveur",
       "urlProblem": {
-        "variable": "L'URL utilise une variable. Onyx ne remplit pas les variables.",
-        "credential": "L'URL contient un identifiant. Onyx ne le conserve pas.",
+        "variable": "L'URL utilise une variable. Perxain ne remplit pas les variables.",
+        "credential": "L'URL contient un identifiant. Perxain ne le conserve pas.",
         "invalid": "L'URL n'est pas une URL http ou https valide."
       },
       "label": "Intégrations"
@@ -17480,10 +17480,10 @@
       "description": "Importez un plugin Claude Code ou Codex. Choisissez un fichier .zip ou glissez ici le dossier du plugin.",
       "reading": "Lecture…",
       "requirements": {
-        "title": "Onyx utilise ces parties d'un plugin :",
+        "title": "Perxain utilise ces parties d'un plugin :",
         "skills": "Les skills dans skills/'<name>'/SKILL.md",
         "mcp": "Les serveurs MCP dans .mcp.json ou plugin.json",
-        "other": "Onyx n'utilise pas les commandes, les agents, les hooks ni les autres parties."
+        "other": "Perxain n'utilise pas les commandes, les agents, les hooks ni les autres parties."
       },
       "skillOnly": {
         "title": "Cet import est un skill",
@@ -17493,9 +17493,9 @@
       },
       "version": "plugin.json {version}",
       "target": {
-        "newVersion": "Met à jour {name} vers la version Onyx {version}",
+        "newVersion": "Met à jour {name} vers la version Perxain {version}",
         "newPlugin": "Nouveau plugin : {name}",
-        "unchanged": "Aucun changement. {name} est déjà à la version Onyx {version}."
+        "unchanged": "Aucun changement. {name} est déjà à la version Perxain {version}."
       },
       "saveAsNew": {
         "label": "Enregistrer comme Nouveau Plugin",
@@ -17504,7 +17504,7 @@
       "sections": {
         "skills": "Skills · {count}",
         "integrations": "Intégrations · {count}",
-        "unused": "Non utilisé dans Onyx",
+        "unused": "Non utilisé dans Perxain",
         "warnings": "Avertissements",
         "hooks": "Hooks · {count}"
       },
@@ -17527,8 +17527,8 @@
       "saveFailed": "Impossible d'enregistrer le plugin.",
       "saved": {
         "newPlugin": "{name} ajouté.",
-        "newVersion": "{name} mis à jour vers la version Onyx {version}.",
-        "unchanged": "Aucun changement. {name} est déjà à la version Onyx {version}."
+        "newVersion": "{name} mis à jour vers la version Perxain {version}.",
+        "unchanged": "Aucun changement. {name} est déjà à la version Perxain {version}."
       }
     },
     "turnOn": {
@@ -17557,7 +17557,7 @@
       "preview": {
         "title": "{name} : {count, plural, one {# plugin à ajouter} other {# plugins à ajouter}}",
         "empty": "Ce marketplace n’a aucune entrée.",
-        "failedTitle": "Onyx ne peut pas lire ce marketplace",
+        "failedTitle": "Perxain ne peut pas lire ce marketplace",
         "version": "v{version}",
         "willInstall": "Sera installé",
         "remoteSource": "Depuis {repository}",
@@ -17571,13 +17571,13 @@
         "cannotUse": "Inutilisables",
         "checkedDuringSync": "Vérifié lors de la synchronisation",
         "openDetails": "Afficher les détails de {name}",
-        "skippedByOnyx": "Ignoré par Onyx",
+        "skippedByOnyx": "Ignoré par Perxain",
         "close": "Fermer"
       },
       "add": {
         "menuItem": "Ajouter un marketplace",
         "title": "Ajouter un marketplace",
-        "description": "Ajoutez depuis un dépôt. Onyx lit son fichier .claude-plugin/marketplace.json, et chaque entrée devient un plugin.",
+        "description": "Ajoutez depuis un dépôt. Perxain lit son fichier .claude-plugin/marketplace.json, et chaque entrée devient un plugin.",
         "confirmTitle": "Confirmer le marketplace",
         "confirmDescription": "Vérifiez qu’il s’agit de la source et des plugins souhaités, puis ajoutez le marketplace.",
         "repository": {
@@ -17604,7 +17604,7 @@
           "title": "Accès par défaut",
           "description": "Le paramètre d’installation de chaque plugin de ce marketplace. Vous pouvez le modifier plus tard pour un plugin."
         },
-        "privateNote": "Onyx lit un dépôt privé avec votre connexion GitHub. Connectez GitHub dans Intégrations avant d’ajouter un dépôt privé.",
+        "privateNote": "Perxain lit un dépôt privé avec votre connexion GitHub. Connectez GitHub dans Intégrations avant d’ajouter un dépôt privé.",
         "continue": "Continuer",
         "previewing": "Lecture…",
         "back": "Retour",
@@ -17647,7 +17647,7 @@
       "page": {
         "title": "Marketplaces",
         "description": "Dépôts GitHub qui publient des plugins. Synchronisez-en un pour obtenir ses derniers plugins.",
-        "descriptionWithLibraries": "D’où viennent les plugins : la bibliothèque de l’organisation, ses membres, les marketplaces GitHub et Onyx."
+        "descriptionWithLibraries": "D’où viennent les plugins : la bibliothèque de l’organisation, ses membres, les marketplaces GitHub et Perxain."
       },
       "attention": {
         "failedTitle": "La dernière synchronisation de {name} a échoué"
@@ -17663,13 +17663,13 @@
       },
       "replaceLogin": {
         "label": "Remplacer la connexion",
-        "description": "Synchroniser le dépôt en votre nom. Onyx utilise votre connexion GitHub si vous en avez une.",
-        "done": "Onyx synchronise maintenant {name} en votre nom.",
-        "doneWithoutGithub": "Onyx synchronise maintenant {name} en votre nom, mais vous n'avez pas connecté GitHub. Onyx ne peut lire qu'un dépôt public. Connectez GitHub dans Intégrations.",
+        "description": "Synchroniser le dépôt en votre nom. Perxain utilise votre connexion GitHub si vous en avez une.",
+        "done": "Perxain synchronise maintenant {name} en votre nom.",
+        "doneWithoutGithub": "Perxain synchronise maintenant {name} en votre nom, mais vous n'avez pas connecté GitHub. Perxain ne peut lire qu'un dépôt public. Connectez GitHub dans Intégrations.",
         "failed": "Impossible de remplacer la connexion.",
         "confirmTitle": "Remplacer la connexion de {name} ?",
-        "confirmDescription": "Onyx synchronise ce marketplace en tant que {email}. Si vous continuez, Onyx le synchronise en votre nom. Onyx utilise votre connexion GitHub si vous en avez une.",
-        "confirmDescriptionNoLogin": "Si vous continuez, Onyx synchronise ce marketplace en votre nom. Onyx utilise votre connexion GitHub si vous en avez une."
+        "confirmDescription": "Perxain synchronise ce marketplace en tant que {email}. Si vous continuez, Perxain le synchronise en votre nom. Perxain utilise votre connexion GitHub si vous en avez une.",
+        "confirmDescriptionNoLogin": "Si vous continuez, Perxain synchronise ce marketplace en votre nom. Perxain utilise votre connexion GitHub si vous en avez une."
       },
       "remove": {
         "label": "Supprimer",
@@ -17698,9 +17698,9 @@
       },
       "readOnly": "Votre administrateur gère cette marketplace.",
       "reason": {
-        "skills_and_mcp_only": "Onyx n'exécute que des skills et des serveurs MCP.",
+        "skills_and_mcp_only": "Perxain n'exécute que des skills et des serveurs MCP.",
         "sync_limit": "Cette synchronisation a atteint sa limite de taille ou de durée avant ce plugin. Synchronisez à nouveau pour l'ajouter ou le mettre à jour.",
-        "unusedParts": "Contient {parts}, qu'Onyx n'exécute pas encore."
+        "unusedParts": "Contient {parts}, qu'Perxain n'exécute pas encore."
       },
       "errors": {
         "rateLimited": "La limite de l'API GitHub est atteinte. Réessayez dans quelques minutes. Connectez GitHub pour augmenter la limite.",
@@ -17721,7 +17721,7 @@
       "copyLink": "Copier le lien GitHub",
       "library": {
         "uploadOnly": "Téléversements uniquement",
-        "managedByOnyx": "Gérée par Onyx"
+        "managedByOnyx": "Gérée par Perxain"
       },
       "viewPlugins": {
         "label": "Voir dans Plugins",
@@ -17759,7 +17759,7 @@
     },
     "hooks": {
       "label": "Hooks",
-      "intro": "Les hooks exécutent des commandes dans votre sandbox, ou fixent des arguments d'outils, tant que le plugin est actif. Onyx exécute les hooks marqués « S'exécute » et ignore les autres.",
+      "intro": "Les hooks exécutent des commandes dans votre sandbox, ou fixent des arguments d'outils, tant que le plugin est actif. Perxain exécute les hooks marqués « S'exécute » et ignore les autres.",
       "columns": {
         "event": "Événement",
         "command": "Commande",
@@ -17808,7 +17808,7 @@
     "requiredGate": {
       "title": "Connectez vos outils de travail",
       "description": "Votre administrateur exige ces intégrations. Connectez chacune d'elles pour continuer.",
-      "adminDescription": "Vous devez connecter ces intégrations avant d'utiliser Onyx. Pour modifier celles qui sont obligatoires, ouvrez le panneau d'administration.",
+      "adminDescription": "Vous devez connecter ces intégrations avant d'utiliser Perxain. Pour modifier celles qui sont obligatoires, ouvrez le panneau d'administration.",
       "adminPanel": "Ouvrir le panneau d'administration",
       "progress": "{connected} sur {total} connectées",
       "continue": "Continuer",
@@ -17823,17 +17823,17 @@
       "none": "Aucune connexion requise",
       "yourKey": {
         "label": "Votre clé",
-        "tooltip": "Onyx appelle le service avec votre propre clé : il ne peut faire que ce que votre clé permet"
+        "tooltip": "Perxain appelle le service avec votre propre clé : il ne peut faire que ce que votre clé permet"
       },
       "yourAccount": {
         "label": "Votre compte",
-        "tooltip": "Onyx appelle le service avec votre propre compte : il ne peut faire que ce que vous pouvez faire"
+        "tooltip": "Perxain appelle le service avec votre propre compte : il ne peut faire que ce que vous pouvez faire"
       }
     },
     "state": {
       "member": "{state, select, not_available {Non disponible} not_connected {Non connecté} connected {Connecté} other {Inconnu}}",
       "admin": "{state, select, needs_setup {Configuration requise} needs_reconnect {Reconnexion requise} off {Restreint} available {Disponible} required {Obligatoire} other {Inconnu}}",
-      "memberReason": "{reason, select, not_set_up {Demandez à votre admin de le configurer.} no_access {Demandez l'accès à votre admin.} organization_not_connected {Demandez à votre admin de le réparer.} sign_in_expired {Votre connexion a expiré.} sign_in_revoked {Votre connexion a été révoquée.} sign_in_settings_changed {Les paramètres de connexion ont changé.} needs_more_access {Connectez-vous à nouveau pour donner plus d'accès.} onyx_login_unavailable {Cette intégration utilise votre authentification unique. Déconnectez-vous d'Onyx, puis reconnectez-vous avec le SSO pour l'utiliser.} not_supported {Onyx ne peut pas utiliser ce serveur.} product_off {Un produit utilisé par ce plugin est désactivé.} other {}}",
+      "memberReason": "{reason, select, not_set_up {Demandez à votre admin de le configurer.} no_access {Demandez l'accès à votre admin.} organization_not_connected {Demandez à votre admin de le réparer.} sign_in_expired {Votre connexion a expiré.} sign_in_revoked {Votre connexion a été révoquée.} sign_in_settings_changed {Les paramètres de connexion ont changé.} needs_more_access {Connectez-vous à nouveau pour donner plus d'accès.} onyx_login_unavailable {Cette intégration utilise votre authentification unique. Déconnectez-vous d'Perxain, puis reconnectez-vous avec le SSO pour l'utiliser.} not_supported {Perxain ne peut pas utiliser ce serveur.} product_off {Un produit utilisé par ce plugin est désactivé.} other {}}",
       "adminReason": "{reason, select, not_set_up {Terminez la configuration.} missing_client {Ajoutez l'ID et le secret du client OAuth.} missing_header_template {Ajoutez le modèle d'en-tête.} organization_not_connected {Connectez le compte de l'organisation.} needs_own_client {Nécessite votre propre app OAuth.} tools_not_loaded {Les outils se chargent après la première connexion.} other {}}",
       "reconnectReason": "{method, select, api_key {Le service a refusé la clé. Connectez-la à nouveau.} other {Le service a refusé la connexion. Connectez-vous à nouveau.}}"
     }
@@ -17874,7 +17874,7 @@
       "description": "Des instructions qui apprennent à l’assistant à faire une tâche précise.",
       "search": "Rechercher des compétences",
       "partlySupported": "Pris en charge en partie",
-      "partlySupportedTooltip": "Non utilisé dans Onyx : {parts}. Ses compétences fonctionnent.",
+      "partlySupportedTooltip": "Non utilisé dans Perxain : {parts}. Ses compétences fonctionnent.",
       "item": "compétences"
     },
     "integrations": {
@@ -17974,7 +17974,7 @@
         "removeFile": "Supprimer {name}",
         "editorLabel": "SKILL.md",
         "addedFile": "Enregistrer la version ajoute ce fichier à la compétence.",
-        "notText": "Onyx affiche uniquement les fichiers texte de 1 Mo ou moins. Ce fichier fait partie de la compétence.",
+        "notText": "Perxain affiche uniquement les fichiers texte de 1 Mo ou moins. Ce fichier fait partie de la compétence.",
         "fileLoadFailed": "Impossible de charger ce fichier.",
         "truncated": "Affichage des {count, number} premières lignes.",
         "errors": {
@@ -18035,7 +18035,7 @@
           "yours": "{tab, select, skills {Vos skills} integrations {Vos intégrations} other {Vos plugins}}",
           "organization": "De votre organisation",
           "marketplaces": "De vos marketplaces",
-          "onyx": "D’Onyx"
+          "onyx": "D’Perxain"
         },
         "active": "Actifs",
         "notActive": "Inactifs",
@@ -18047,7 +18047,7 @@
           "organization": "De votre organisation",
           "marketplace": "De {name}",
           "sharedBy": "Partagé par {name}",
-          "onyx": "D’Onyx"
+          "onyx": "D’Perxain"
         },
         "notes": {
           "off": "Désactivé",
@@ -18084,10 +18084,10 @@
       "upload": "Créés par les membres",
       "label": "Filtrer par marketplace",
       "organizationAll": "Tous",
-      "builtin": "Bibliothèque Onyx",
+      "builtin": "Bibliothèque Perxain",
       "libraryDescription": "Skills et plugins publiés pour l'organisation.",
       "uploadDescription": "Skills et plugins privés que les membres ont créés ou importés.",
-      "builtinDescription": "Skills et plugins fournis par Onyx."
+      "builtinDescription": "Skills et plugins fournis par Perxain."
     },
     "builtinNames": {
       "pptx": "Présentations"
@@ -18137,7 +18137,7 @@
         "runFailed": "Impossible de démarrer l'exécution.",
         "runInProgress": "« {name} » a déjà une exécution en cours. Attendez qu’elle se termine, puis relancez-la.",
         "runInProgressTitle": "Une exécution est déjà en cours",
-        "runUnconfirmed": "Onyx n'a pas pu confirmer le démarrage de l'exécution de \"{name}\". Consultez l'historique des exécutions avant de la relancer.",
+        "runUnconfirmed": "Perxain n'a pas pu confirmer le démarrage de l'exécution de \"{name}\". Consultez l'historique des exécutions avant de la relancer.",
         "runUnconfirmedTitle": "Exécution non confirmée",
         "viewRun": "Voir l’exécution",
         "resumed": "Automatisation reprise.",
@@ -18228,7 +18228,7 @@
         "updatedAndRun": "Automatisation mise à jour. Une exécution a démarré.",
         "updatedRunInProgress": "Une exécution est déjà en cours, donc aucune nouvelle exécution n’a démarré.",
         "updatedRunFailed": "Automatisation mise à jour, mais l’exécution n’a pas démarré.",
-        "updatedRunUnconfirmed": "Onyx n'a pas pu confirmer le démarrage d'une exécution. Consultez l'historique des exécutions avant de la relancer.",
+        "updatedRunUnconfirmed": "Perxain n'a pas pu confirmer le démarrage d'une exécution. Consultez l'historique des exécutions avant de la relancer.",
         "saveFailed": "Impossible d'enregistrer l'automatisation."
       },
       "fields": {
@@ -18557,5 +18557,48 @@
     },
     "adminBlocked": "{count, plural, one {# action est bloquée par votre administrateur.} other {# actions sont bloquées par votre administrateur.}}",
     "taskPolicyCountsOffInChats": "{allow} autoriser · {ask} demander · {blocked} bloquées · désactivée dans vos chats"
+  },
+  "landing": {
+    "nav": {
+      "signIn": "Se connecter",
+      "createAccount": "Créer un compte"
+    },
+    "hero": {
+      "eyebrow": "Conçu pour les tâches que votre équipe doit accomplir",
+      "title": "Partez de la tâche. Terminez par le résultat.",
+      "subtitle": "Décrivez ce que votre équipe veut accomplir. Apportez vos fichiers, choisissez un modèle et passez de la demande au résultat dans un seul espace.",
+      "cta": "Commencer",
+      "secondaryCta": "Se connecter"
+    },
+    "mock": {
+      "question": "Prépare le point hebdomadaire pour la direction.",
+      "answer": "Voici un brouillon. Il couvre l'avancement, les risques et les trois décisions attendues cette semaine."
+    },
+    "cta": {
+      "title": "Quelle est la prochaine tâche ?",
+      "button": "Créer votre compte"
+    },
+    "footer": {
+      "copyright": "© {year} {appName}"
+    },
+    "jobs": {
+      "heading": "Les tâches que votre équipe peut accomplir dès aujourd'hui",
+      "update": {
+        "title": "Préparer le point hebdomadaire",
+        "description": "Réunissez notes et fichiers dans une synthèse claire que la direction lit en une minute."
+      },
+      "reply": {
+        "title": "Répondre à la question d'un client",
+        "description": "Rédigez une réponse exacte à partir des documents que vous joignez."
+      },
+      "onboard": {
+        "title": "Accueillir un nouveau collègue",
+        "description": "Transformez vos guides en un plan simple qu'une nouvelle recrue peut suivre."
+      },
+      "review": {
+        "title": "Examiner un document",
+        "description": "Importez-le, puis demandez ce qui mérite attention avant de décider."
+      }
+    }
   }
 }

@@ -21,7 +21,7 @@ describe("playground sign-in card", () => {
     );
 
     expect(
-      screen.getByRole("heading", { name: "Onyx Playground" })
+      screen.getByRole("heading", { name: "Perxain Playground" })
     ).toBeInTheDocument();
     expect(
       screen.getByRole("button", { name: "Get a link by email" })

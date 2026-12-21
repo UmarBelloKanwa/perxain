@@ -15,7 +15,7 @@ import {
 import IntegrationConnectButton from "@/sections/plugins/IntegrationConnectButton";
 
 const SSO_REASON =
-  "This integration uses your single sign-on. Sign out of Onyx and sign in again with SSO to use it.";
+  "This integration uses your single sign-on. Sign out of Perxain and sign in again with SSO to use it.";
 
 jest.mock("next/navigation", () => ({
   ...jest.requireActual<typeof import("@tests/setup/mocks/nextNavigation")>(
@@ -170,8 +170,8 @@ test("Connect shows a loader until the integration is on", async () => {
   );
 });
 
-test("an Onyx login that needs a new Onyx sign-in says how to fix it as an error, not Connect", () => {
-  const serverReason = "Sign in to Onyx with single sign-on to use Linear.";
+test("an Perxain login that needs a new Perxain sign-in says how to fix it as an error, not Connect", () => {
+  const serverReason = "Sign in to Perxain with single sign-on to use Linear.";
   const reason = SSO_REASON;
   const integration = makeMemberIntegration({
     auth_method: "onyx_login",
@@ -215,7 +215,8 @@ test("a turn-on that leaves the integration not connected fails with its reason"
       auth_method: "onyx_login",
       status: {
         state: "needs_reconnect",
-        reason: "Sign in to Onyx with single sign-on to use this integration.",
+        reason:
+          "Sign in to Perxain with single sign-on to use this integration.",
         uses_organization_connection: false,
       },
       access: makeAccess({ reason: "onyx_login_unavailable" }),

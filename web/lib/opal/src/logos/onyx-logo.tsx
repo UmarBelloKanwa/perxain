@@ -1,28 +1,15 @@
 import type { IconProps } from "@opal/types";
-const SvgOnyxLogo = ({ size, ...props }: IconProps) => (
+const SvgPerxainLogo = ({ size, ...props }: IconProps) => (
   <svg
     height={size}
-    viewBox="0 0 64 64"
+    viewBox="0 0 128 128"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     {...props}
   >
-    <path
-      d="M10.4014 13.25L18.875 32L10.3852 50.75L2 32L10.4014 13.25Z"
-      fill="var(--theme-primary-05)"
-    />
-    <path
-      d="M53.5264 13.25L62 32L53.5102 50.75L45.125 32L53.5264 13.25Z"
-      fill="var(--theme-primary-05)"
-    />
-    <path
-      d="M32 45.125L50.75 53.5625L32 62L13.25 53.5625L32 45.125Z"
-      fill="var(--theme-primary-05)"
-    />
-    <path
-      d="M32 2L50.75 10.4375L32 18.875L13.25 10.4375L32 2Z"
-      fill="var(--theme-primary-05)"
-    />
+    <circle cx="64" cy="64" r="64" fill="#E8590C" />
+    <rect x="34" y="34" width="17" height="66" rx="2" fill="#F4F1EA" />
+    <circle cx="72" cy="58" r="22" stroke="#F4F1EA" strokeWidth="17" />
   </svg>
 );
-export default SvgOnyxLogo;
+export default SvgPerxainLogo;

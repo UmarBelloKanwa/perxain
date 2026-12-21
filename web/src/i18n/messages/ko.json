@@ -95,9 +95,9 @@
   },
   "mcpOAuth": {
     "consent": {
-      "title": "Onyx에 연결",
-      "request": "확인되지 않은 앱 {clientName}에게 Onyx 검색을 허용할까요?",
-      "unverifiedTitle": "Onyx에서 확인하지 않은 앱입니다",
+      "title": "Perxain에 연결",
+      "request": "확인되지 않은 앱 {clientName}에게 Perxain 검색을 허용할까요?",
+      "unverifiedTitle": "Perxain에서 확인하지 않은 앱입니다",
       "unverifiedDescription": "이 연결을 직접 시작한 경우에만 허용하세요.",
       "sendsAccessTo": "액세스 전송 대상: {host}",
       "nameFromApp": "앱이 이 이름을 직접 지정했습니다.",
@@ -114,13 +114,13 @@
       "signInRequired": "이 앱을 승인하려면 로그인하세요.",
       "signIn": "로그인",
       "forbidden": "이 앱을 승인할 수 없습니다. 워크스페이스 관리자에게 문의하세요.",
-      "loadFailed": "Onyx에서 이 요청을 불러오지 못했습니다. 다시 시도하세요.",
+      "loadFailed": "Perxain에서 이 요청을 불러오지 못했습니다. 다시 시도하세요.",
       "retry": "다시 시도"
     },
     "connections": {
       "cancel": "취소",
       "title": "연결된 앱",
-      "description": "Onyx 검색을 허용한 앱입니다.",
+      "description": "Perxain 검색을 허용한 앱입니다.",
       "empty": "연결된 앱이 없습니다.",
       "loading": "연결된 앱을 불러오는 중...",
       "expires": "만료일: {date}",
@@ -131,7 +131,7 @@
       "failed": "앱 연결을 해제하지 못했습니다. 다시 시도하세요.",
       "loadFailed": "연결된 앱을 불러오지 못했습니다.",
       "confirmTitle": "{clientName}의 연결을 해제할까요?",
-      "confirmDescription": "이 앱은 Onyx에 접근할 수 없게 됩니다. 나중에 다시 연결할 수 있습니다."
+      "confirmDescription": "이 앱은 Perxain에 접근할 수 없게 됩니다. 나중에 다시 연결할 수 있습니다."
     }
   },
   "accountPopover": {
@@ -279,15 +279,15 @@
     "policyToggle": {
       "always": {
         "label": "허용",
-        "description": "허용: Onyx가 묻지 않고 작업을 실행합니다."
+        "description": "허용: Perxain가 묻지 않고 작업을 실행합니다."
       },
       "ask": {
         "label": "확인 요청",
-        "description": "확인: Onyx가 호출할 때마다 물어봅니다."
+        "description": "확인: Perxain가 호출할 때마다 물어봅니다."
       },
       "deny": {
         "label": "차단",
-        "description": "차단됨: Onyx가 이 작업을 실행하지 않습니다."
+        "description": "차단됨: Perxain가 이 작업을 실행하지 않습니다."
       }
     },
     "toolItem": {
@@ -942,8 +942,8 @@
       },
       "slackChannelChart": {
         "description": "전체 쿼리 대비 자동 해결",
-        "empty": "선택한 기간에 이 워크스페이스의 OnyxBot 활동이 없습니다.",
-        "error": "OnyxBot 데이터를 가져오지 못했습니다.",
+        "empty": "선택한 기간에 이 워크스페이스의 PerxainBot 활동이 없습니다.",
+        "error": "PerxainBot 데이터를 가져오지 못했습니다.",
         "series": {
           "autoResolved": {
             "label": "자동 해결됨"
@@ -1549,7 +1549,7 @@
       },
       "chromeBrowser": {
         "title": "사용자의 Chrome 사용",
-        "description": "Onyx 확장 프로그램으로 사용자의 Chrome을 사용합니다. 사이트마다 사용자의 승인이 필요합니다. 페이지 텍스트, URL, 양식 값은 Onyx와 모델 제공업체에 전송됩니다."
+        "description": "Perxain 확장 프로그램으로 사용자의 Chrome을 사용합니다. 사이트마다 사용자의 승인이 필요합니다. 페이지 텍스트, URL, 양식 값은 Perxain와 모델 제공업체에 전송됩니다."
       },
       "memory": {
         "title": "메모리",
@@ -2322,7 +2322,7 @@
         "resolveAll": {
           "button": "모두 해결",
           "title": "표시된 활동 모두 해결",
-          "body": "{count, plural, other {현재 필터와 일치하는 활동 #개({failures}, {errors})를 해결합니다. Onyx는 실패한 항목을 재시도하지 않습니다. 활동은 상태를 유지한 채 해결됨으로 이동합니다.}}",
+          "body": "{count, plural, other {현재 필터와 일치하는 활동 #개({failures}, {errors})를 해결합니다. Perxain는 실패한 항목을 재시도하지 않습니다. 활동은 상태를 유지한 채 해결됨으로 이동합니다.}}",
           "body2": "아직 실행 중인 실행은 새 오류를 보고할 수 있으며, 이 오류는 다시 열린 상태로 표시됩니다. 해결된 문서는 나중에 실패한 문서 목록에서 재시도할 수 있습니다.",
           "failures": "{count, plural, =0 {실패 없음} other {실패 #개}}",
           "errors": "{count, plural, =0 {오류가 있는 실행 없음} other {오류가 있는 실행 #개}}",
@@ -2396,7 +2396,7 @@
         },
         "organizationLinks": {
           "label": "조직 링크를 공개로 처리",
-          "description": "조직 전체 링크로 공유된 파일을 모든 Onyx 사용자에게 표시합니다."
+          "description": "조직 전체 링크로 공유된 파일을 모든 Perxain 사용자에게 표시합니다."
         },
         "authorityHost": {
           "label": "기관 호스트",
@@ -2417,7 +2417,7 @@
           "label": "프로젝트",
           "description": "인덱싱할 Linear 프로젝트 이름 또는 URL입니다. 비워 두면 모든 프로젝트를 인덱싱합니다. 팀도 설정된 경우 이슈는 둘 다에 일치해야 합니다."
         },
-        "syncNotice": "인덱싱할 모든 비공개 팀에 속한 워크스페이스 멤버(게스트가 아님)로 연결하세요. 연결된 사용자가 속하지 않은 비공개 팀은 Onyx에서 볼 수 없습니다. 공개 팀의 이슈는 모든 워크스페이스 멤버가, 비공개 또는 제한된 팀의 이슈는 해당 팀 멤버가 검색할 수 있습니다."
+        "syncNotice": "인덱싱할 모든 비공개 팀에 속한 워크스페이스 멤버(게스트가 아님)로 연결하세요. 연결된 사용자가 속하지 않은 비공개 팀은 Perxain에서 볼 수 없습니다. 공개 팀의 이슈는 모든 워크스페이스 멤버가, 비공개 또는 제한된 팀의 이슈는 해당 팀 멤버가 검색할 수 있습니다."
       },
       "add": {
         "authorizeButton": {
@@ -2897,7 +2897,7 @@
             },
             "treat_link_access_as_public": {
               "label": "링크 액세스를 공개로 처리",
-              "description": "권한 동기화를 사용할 때만 적용됩니다. 켜면 링크 액세스가 \"링크가 있는 모든 사용자\" 또는 로그인 규칙인 녹화는 모든 Onyx 사용자에게, 도메인 규칙인 녹화는 해당 도메인의 사용자에게 표시됩니다. 끄면 Zoom이 \"액세스 권한이 있는 사용자\"를 알려 주지 않으므로 모든 녹취록이 녹화 소유자에게만 표시됩니다."
+              "description": "권한 동기화를 사용할 때만 적용됩니다. 켜면 링크 액세스가 \"링크가 있는 모든 사용자\" 또는 로그인 규칙인 녹화는 모든 Perxain 사용자에게, 도메인 규칙인 녹화는 해당 도메인의 사용자에게 표시됩니다. 끄면 Zoom이 \"액세스 권한이 있는 사용자\"를 알려 주지 않으므로 모든 녹취록이 녹화 소유자에게만 표시됩니다."
             },
             "plan_tier": {
               "label": "Zoom 요금제",
@@ -3010,7 +3010,7 @@
             },
             "everything": {
               "label": "모두 색인",
-              "description": "Onyx가 소유자 {owner}에 대해 찾은 모든 저장소를 색인합니다."
+              "description": "Perxain가 소유자 {owner}에 대해 찾은 모든 저장소를 색인합니다."
             },
             "include_prs": {
               "label": "풀 리퀘스트 포함",
@@ -3111,7 +3111,7 @@
             },
             "workspace_tab": {
               "label": "워크스페이스의 모든 저장소를 색인합니다",
-              "description": "Onyx는 선택한 계정이 읽을 수 있는 워크스페이스의 모든 저장소를 색인합니다. 범위를 줄이려면 다른 탭을 선택하세요."
+              "description": "Perxain는 선택한 계정이 읽을 수 있는 워크스페이스의 모든 저장소를 색인합니다. 범위를 줄이려면 다른 탭을 선택하세요."
             }
           }
         },
@@ -3143,8 +3143,8 @@
             "include_shared_drives": {
               "label": "공유 드라이브 포함",
               "description": {
-                "oauth": "Onyx가 액세스할 수 있는 공유 드라이브의 모든 항목을 인덱싱하도록 허용합니다.",
-                "serviceAccount": "Onyx가 조직 공유 드라이브의 모든 항목을 인덱싱하도록 허용합니다."
+                "oauth": "Perxain가 액세스할 수 있는 공유 드라이브의 모든 항목을 인덱싱하도록 허용합니다.",
+                "serviceAccount": "Perxain가 조직 공유 드라이브의 모든 항목을 인덱싱하도록 허용합니다."
               }
             },
             "include_my_drives": {
@@ -3153,12 +3153,12 @@
                 "serviceAccount": "모든 사용자의 내 드라이브 포함"
               },
               "description": {
-                "oauth": "Onyx가 내 드라이브의 모든 항목을 인덱싱하도록 허용합니다.",
-                "serviceAccount": "Onyx가 모든 사용자의 내 드라이브에 있는 모든 항목을 인덱싱하도록 허용합니다."
+                "oauth": "Perxain가 내 드라이브의 모든 항목을 인덱싱하도록 허용합니다.",
+                "serviceAccount": "Perxain가 모든 사용자의 내 드라이브에 있는 모든 항목을 인덱싱하도록 허용합니다."
               }
             },
             "include_files_shared_with_me": {
-              "description": "Onyx가 나와 공유된 모든 파일을 인덱싱하도록 허용합니다.",
+              "description": "Perxain가 나와 공유된 모든 파일을 인덱싱하도록 허용합니다.",
               "label": "나와 공유된 모든 파일 포함"
             },
             "shared_drive_urls": {
@@ -3182,7 +3182,7 @@
             },
             "exclude_domain_link_only": {
               "label": "도메인 링크 전용 파일 숨기기",
-              "description": "켜면 Onyx는 광범위하게(도메인 전체 또는 공개) 공유되지만 링크가 있어야 액세스할 수 있는 파일을 건너뜁니다."
+              "description": "켜면 Perxain는 광범위하게(도메인 전체 또는 공개) 공유되지만 링크가 있어야 액세스할 수 있는 파일을 건너뜁니다."
             }
           }
         },
@@ -3244,7 +3244,7 @@
             },
             "everything": {
               "label": "모두 색인",
-              "description": "Onyx가 선택한 계정이 액세스할 수 있는 모든 스페이스와 페이지를 색인합니다."
+              "description": "Perxain가 선택한 계정이 액세스할 수 있는 모든 스페이스와 페이지를 색인합니다."
             },
             "space": {
               "label": "스페이스",
@@ -3265,7 +3265,7 @@
             },
             "cql_query": {
               "label": "CQL 쿼리",
-              "description": "페이지만 반환하세요. 유형 필터는 `type=page`만 사용하세요.\n정렬과 날짜 필터는 피하세요. `order by` 또는 `lastModified`는 Onyx 자체 쿼리를 깨뜨립니다. [CQL 참조](https://developer.atlassian.com/server/confluence/advanced-searching-using-cql/)",
+              "description": "페이지만 반환하세요. 유형 필터는 `type=page`만 사용하세요.\n정렬과 날짜 필터는 피하세요. `order by` 또는 `lastModified`는 Perxain 자체 쿼리를 깨뜨립니다. [CQL 참조](https://developer.atlassian.com/server/confluence/advanced-searching-using-cql/)",
               "testButton": {
                 "label": "쿼리 테스트"
               },
@@ -3299,7 +3299,7 @@
             },
             "everything": {
               "label": "계정이 읽을 수 있는 모든 이슈를 색인합니다",
-              "description": "Onyx는 선택한 계정이 읽을 수 있는 모든 프로젝트의 모든 이슈를 색인합니다. 범위를 줄이려면 다른 탭을 선택하세요."
+              "description": "Perxain는 선택한 계정이 읽을 수 있는 모든 프로젝트의 모든 이슈를 색인합니다. 범위를 줄이려면 다른 탭을 선택하세요."
             },
             "project_key": {
               "label": "프로젝트 키",
@@ -3331,7 +3331,7 @@
             },
             "requested_objects": {
               "label": "요청 객체",
-              "description": "인덱싱할 Salesforce 객체 유형을 지정하세요. 잘 모르겠다면 객체를 지정하지 마세요. Onyx가 기본값인 'Account'를 인덱싱합니다.\n\n힌트: 객체 이름은 단수형으로 입력하세요 (예: 'Opportunities'가 아니라 'Opportunity')."
+              "description": "인덱싱할 Salesforce 객체 유형을 지정하세요. 잘 모르겠다면 객체를 지정하지 마세요. Perxain가 기본값인 'Account'를 인덱싱합니다.\n\n힌트: 객체 이름은 단수형으로 입력하세요 (예: 'Opportunities'가 아니라 'Opportunity')."
             },
             "custom_query_config": {
               "label": "사용자 지정 쿼리 구성",
@@ -3344,7 +3344,7 @@
           "fields": {
             "sites": {
               "label": "사이트",
-              "description": "- 사이트를 지정하지 않으면 조직의 모든 사이트가 인덱싱됩니다 (`Sites.Read.All` 권한 필요).\n- 예를 들어 `https://onyxai.sharepoint.com/sites/support`를 지정하면 이 사이트만 인덱싱합니다.\n- 예를 들어 `https://onyxai.sharepoint.com/sites/support/subfolder`를 지정하면 이 폴더만 인덱싱합니다.\n- 사용자의 개인 사이트를 인덱싱하려면 [OneDrive 커넥터]({docsAdminsPath}/connectors/official/onedrive)를 사용하세요.\n- 사이트 지정은 현재 영어, 스페인어 또는 독일어를 사용하는 SharePoint 인스턴스에서만 작동합니다. 다른 언어 지원이 필요하면 Onyx 팀에 문의하세요."
+              "description": "- 사이트를 지정하지 않으면 조직의 모든 사이트가 인덱싱됩니다 (`Sites.Read.All` 권한 필요).\n- 예를 들어 `https://onyxai.sharepoint.com/sites/support`를 지정하면 이 사이트만 인덱싱합니다.\n- 예를 들어 `https://onyxai.sharepoint.com/sites/support/subfolder`를 지정하면 이 폴더만 인덱싱합니다.\n- 사용자의 개인 사이트를 인덱싱하려면 [OneDrive 커넥터]({docsAdminsPath}/connectors/official/onedrive)를 사용하세요.\n- 사이트 지정은 현재 영어, 스페인어 또는 독일어를 사용하는 SharePoint 인스턴스에서만 작동합니다. 다른 언어 지원이 필요하면 Perxain 팀에 문의하세요."
             },
             "include_site_documents": {
               "label": "문서 인덱싱",
@@ -3356,7 +3356,7 @@
             },
             "treat_sharing_link_as_public": {
               "label": "공유 링크를 공개로 처리",
-              "description": "켜면 공유 링크(익명 또는 조직 전체)가 있는 문서는 공개(모든 Onyx 사용자에게 표시)로 처리됩니다. 끄면 명시적으로 역할이 할당된 사용자와 그룹만 문서를 볼 수 있습니다."
+              "description": "켜면 공유 링크(익명 또는 조직 전체)가 있는 문서는 공개(모든 Perxain 사용자에게 표시)로 처리됩니다. 끄면 명시적으로 역할이 할당된 사용자와 그룹만 문서를 볼 수 있습니다."
             },
             "excluded_sites": {
               "label": "제외할 사이트",
@@ -3425,7 +3425,7 @@
             },
             "mailbox_groups": {
               "label": "사서함 그룹",
-              "description": "Entra 그룹의 표시 이름 또는 개체 ID입니다. 중첩 그룹의 구성원을 포함하여 모든 구성원의 사서함이 인덱싱되므로, 테넌트를 Onyx를 사용하는 사람들로 제한할 수 있습니다. GroupMember.Read.All 애플리케이션 권한이 필요합니다."
+              "description": "Entra 그룹의 표시 이름 또는 개체 ID입니다. 중첩 그룹의 구성원을 포함하여 모든 구성원의 사서함이 인덱싱되므로, 테넌트를 Perxain를 사용하는 사람들로 제한할 수 있습니다. GroupMember.Read.All 애플리케이션 권한이 필요합니다."
             },
             "include_attachments": {
               "description": "파일 첨부 파일의 텍스트를 인덱싱합니다. 인라인 이미지, 중첩 항목, 클라우드 링크는 건너뜁니다."
@@ -3487,7 +3487,7 @@
             },
             "everything_description": {
               "label": "계정이 읽을 수 있는 모든 스페이스를 색인합니다",
-              "description": "Onyx는 선택한 계정이 읽을 수 있는 모든 스페이스의 모든 페이지를 색인합니다. 범위를 줄이려면 다른 탭을 선택하세요."
+              "description": "Perxain는 선택한 계정이 읽을 수 있는 모든 스페이스의 모든 페이지를 색인합니다. 범위를 줄이려면 다른 탭을 선택하세요."
             },
             "spaces": {
               "label": "스페이스 ID",
@@ -3725,7 +3725,7 @@
             },
             "endpoint_url": {
               "label": "엔드포인트 URL",
-              "description": "Amazon S3의 경우 비워 두세요. S3 호환 스토어의 경우 해당 S3 API의 URL을 입력합니다 (예: https://s3.example.com). Onyx는 버킷을 이 URL의 경로로 읽습니다."
+              "description": "Amazon S3의 경우 비워 두세요. S3 호환 스토어의 경우 해당 S3 API의 URL을 입력합니다 (예: https://s3.example.com). Perxain는 버킷을 이 URL의 경로로 읽습니다."
             },
             "virtual_hosted_style": {
               "label": "가상 호스팅 스타일",
@@ -3733,7 +3733,7 @@
             },
             "region_name": {
               "label": "리전",
-              "description": "버킷의 AWS 리전입니다 (예: us-east-1). GovCloud(us-gov-west-1)와 같이 기본 파티션이 아닌 곳의 버킷에 필요하며, 그 외에는 기본 리전 확인 방식을 사용합니다. 엔드포인트 URL을 지정한 경우: Onyx가 요청에 서명할 때 사용하는 리전입니다. 스토어가 특정 리전을 요구하지 않는 한 비워 두세요. 기본값은 us-east-1입니다."
+              "description": "버킷의 AWS 리전입니다 (예: us-east-1). GovCloud(us-gov-west-1)와 같이 기본 파티션이 아닌 곳의 버킷에 필요하며, 그 외에는 기본 리전 확인 방식을 사용합니다. 엔드포인트 URL을 지정한 경우: Perxain가 요청에 서명할 때 사용하는 리전입니다. 스토어가 특정 리전을 요구하지 않는 한 비워 두세요. 기본값은 us-east-1입니다."
             },
             "bucket_type": {
               "label": "버킷 유형"
@@ -3774,11 +3774,11 @@
             },
             "share_permissions_confirmed": {
               "label": "공유 권한 확인됨",
-              "description": "공유 권한이 Everyone 또는 Authenticated Users에 읽기 권한을 부여하고(Domain Users는 활성화된 모든 도메인 사용자가 구성원인 경우에 한함) 거부 항목이 없는 경우에만 켜세요. 파일 서버의 [공유] → [고급 공유] → [권한]에서 확인할 수 있습니다. Onyx는 각 파일의 NTFS 권한을 읽습니다. 공유가 HR 그룹만 허용하는 경우처럼 더 적은 사용자만 허용하면, Onyx는 공유가 거부하는 사용자에게도 파일을 보여 주게 됩니다. 서비스 계정이 파일 서버의 관리자이면 Onyx가 공유 권한을 직접 읽고 이 설정을 무시합니다."
+              "description": "공유 권한이 Everyone 또는 Authenticated Users에 읽기 권한을 부여하고(Domain Users는 활성화된 모든 도메인 사용자가 구성원인 경우에 한함) 거부 항목이 없는 경우에만 켜세요. 파일 서버의 [공유] → [고급 공유] → [권한]에서 확인할 수 있습니다. Perxain는 각 파일의 NTFS 권한을 읽습니다. 공유가 HR 그룹만 허용하는 경우처럼 더 적은 사용자만 허용하면, Perxain는 공유가 거부하는 사용자에게도 파일을 보여 주게 됩니다. 서비스 계정이 파일 서버의 관리자이면 Perxain가 공유 권한을 직접 읽고 이 설정을 무시합니다."
             },
             "excluded_paths": {
               "label": "제외할 폴더",
-              "description": "건너뛸 폴더를 공유 루트부터의 경로로 입력합니다(예: Archive/2019). Onyx는 이 폴더와 그 하위 폴더를 인덱싱하지 않습니다."
+              "description": "건너뛸 폴더를 공유 루트부터의 경로로 입력합니다(예: Archive/2019). Perxain는 이 폴더와 그 하위 폴더를 인덱싱하지 않습니다."
             },
             "require_encryption": {
               "label": "암호화 필수",
@@ -3794,7 +3794,7 @@
             },
             "email_attribute": {
               "label": "이메일 특성",
-              "description": "사용자가 Onyx에 로그인할 때 쓰는 이메일을 담은 Active Directory 특성입니다. 권한 동기화는 이 특성으로 도메인 사용자와 Onyx 사용자를 연결합니다.",
+              "description": "사용자가 Perxain에 로그인할 때 쓰는 이메일을 담은 Active Directory 특성입니다. 권한 동기화는 이 특성으로 도메인 사용자와 Perxain 사용자를 연결합니다.",
               "options": {
                 "mail": "mail, 그다음 userPrincipalName",
                 "userPrincipalName": "userPrincipalName만"
@@ -4002,7 +4002,7 @@
             },
             "everything_description": {
               "label": "토큰이 읽을 수 있는 모든 베이스를 색인합니다",
-              "description": "Onyx는 API 토큰이 읽을 수 있는 모든 베이스와 테이블을 찾아 색인합니다. 범위를 줄이려면 다른 탭을 선택하세요."
+              "description": "Perxain는 API 토큰이 읽을 수 있는 모든 베이스와 테이블을 찾아 색인합니다. 범위를 줄이려면 다른 탭을 선택하세요."
             },
             "airtable_url": {
               "label": "Airtable URL",
@@ -4042,7 +4042,7 @@
             },
             "everything": {
               "label": "계정이 읽을 수 있는 모든 스팟을 색인합니다",
-              "description": "Onyx는 선택한 계정이 읽을 수 있는 모든 스팟을 색인합니다. 범위를 줄이려면 다른 탭을 선택하세요."
+              "description": "Perxain는 선택한 계정이 읽을 수 있는 모든 스팟을 색인합니다. 범위를 줄이려면 다른 탭을 선택하세요."
             }
           }
         },
@@ -4067,7 +4067,7 @@
           "fields": {
             "ru_per_minute": {
               "label": "분당 RU",
-              "description": "이 커넥터가 사용할 수 있는 Microsoft 앱 등록 속도 제한의 몫입니다. 단위는 분당 리소스 단위(RU)입니다. Microsoft는 라이선스 등급에 따라 앱의 제한을 분당 1,250~6,250 RU로 정합니다. 비워 두면 Onyx가 제한을 학습합니다. [등급 확인 방법](https://docs.onyx.app/admins/connectors/official/microsoft-365/setup#rate-limits)",
+              "description": "이 커넥터가 사용할 수 있는 Microsoft 앱 등록 속도 제한의 몫입니다. 단위는 분당 리소스 단위(RU)입니다. Microsoft는 라이선스 등급에 따라 앱의 제한을 분당 1,250~6,250 RU로 정합니다. 비워 두면 Perxain가 제한을 학습합니다. [등급 확인 방법](https://docs.onyx.app/admins/connectors/official/microsoft-365/setup#rate-limits)",
               "others": "이 앱 등록을 사용하는 다른 커넥터: {connectors}. 합계: 분당 {total} RU.",
               "none": "이 앱 등록에서 분당 RU를 설정한 다른 커넥터가 없습니다.",
               "hidden": "{count, plural, other {볼 수 없는 커넥터 #개}}",
@@ -4280,9 +4280,9 @@
         "azureDatalakeAccountKey": "Azure Portal에서 스토리지 계정을 열고 보안 + 네트워킹, 액세스 키를 차례로 엽니다.",
         "smbDomain": "선택 사항입니다. Active Directory 도메인의 NetBIOS 또는 DNS 이름입니다. 파일 서버의 로컬 계정이면 비워 두세요.",
         "smbKerberosRealm": "Active Directory 도메인의 DNS 이름(대문자)입니다. 예: CORP.EXAMPLE.COM.",
-        "smbKerberosKdc": "티켓을 발급하는 도메인 컨트롤러의 호스트 이름입니다. Onyx 호스트의 Kerberos 설정(/etc/krb5.conf)에 영역의 KDC가 지정된 경우에만 비워 두세요.",
+        "smbKerberosKdc": "티켓을 발급하는 도메인 컨트롤러의 호스트 이름입니다. Perxain 호스트의 Kerberos 설정(/etc/krb5.conf)에 영역의 KDC가 지정된 경우에만 비워 두세요.",
         "smbLdapHost": "권한 동기화에만 사용합니다. 도메인 컨트롤러의 DNS 이름입니다(예: dc01.corp.example.com). 도메인 컨트롤러의 TLS 인증서에 있는 이름과 일치해야 합니다.",
-        "smbLdapTls": "권한 동기화에만 사용합니다. Onyx가 도메인 컨트롤러 연결을 암호화하는 방식입니다. 기본값은 LDAPS입니다.",
+        "smbLdapTls": "권한 동기화에만 사용합니다. Perxain가 도메인 컨트롤러 연결을 암호화하는 방식입니다. 기본값은 LDAPS입니다.",
         "smbLdapPort": "선택 사항입니다. 기본값은 LDAPS의 경우 636, StartTLS의 경우 389입니다.",
         "smbLdapCaCert": "선택 사항입니다. 도메인 컨트롤러의 인증서에 서명한 내부 인증 기관의 PEM 인증서입니다. 비워 두면 시스템 신뢰 저장소를 사용합니다.",
         "outlineBaseUrl": "예: https://app.getoutline.com 또는 자체 호스팅 URL.",
@@ -5677,7 +5677,7 @@
           "label": "또는"
         },
         "quantizationOnly": {
-          "description": "벡터 양자화만 변경되었으므로 Onyx는 저장된 벡터로 인덱스를 다시 구축하며, 다시 임베딩하지 않습니다. 전체 재인덱싱보다 훨씬 빠릅니다.",
+          "description": "벡터 양자화만 변경되었으므로 Perxain는 저장된 벡터로 인덱스를 다시 구축하며, 다시 임베딩하지 않습니다. 전체 재인덱싱보다 훨씬 빠릅니다.",
           "title": "인덱스를 다시 구축합니다."
         },
         "reindex": {
@@ -5855,7 +5855,7 @@
         }
       },
       "modelPicker": {
-        "cpuEstimateHint": "CPU 속도는 추정치이며 하드웨어와 문서 크기에 따라 달라집니다. 권장 RAM은 로드된 모델 하나에 대한 값이며 전체 Onyx 구성의 요구량이 아닙니다. 재인덱싱 시 메모리를 추가로 확보하세요.",
+        "cpuEstimateHint": "CPU 속도는 추정치이며 하드웨어와 문서 크기에 따라 달라집니다. 권장 RAM은 로드된 모델 하나에 대한 값이며 전체 Perxain 구성의 요구량이 아닙니다. 재인덱싱 시 메모리를 추가로 확보하세요.",
         "addCustomModel": {
           "label": "사용자 지정 모델 추가"
         },
@@ -5922,7 +5922,7 @@
         },
         "copyTitle": "인덱스를 다시 구축하는 중…",
         "description": {
-          "copy": "Onyx가 저장된 벡터로 인덱스를 다시 구축하고 있으며, 다시 임베딩하지 않습니다. 다시 임베딩하는 것보다 훨씬 빠릅니다.",
+          "copy": "Perxain가 저장된 벡터로 인덱스를 다시 구축하고 있으며, 다시 임베딩하지 않습니다. 다시 임베딩하는 것보다 훨씬 빠릅니다.",
           "withModel": "재인덱싱이 진행되면서 새 embedding 설정(**{model}**)이 적용됩니다. 문서 규모에 따라 **몇 시간에서 며칠**이 걸릴 수 있습니다.",
           "withoutModel": "재인덱싱이 진행되면서 새 embedding 설정이 적용됩니다. 문서 규모에 따라 **몇 시간에서 며칠**이 걸릴 수 있습니다."
         },
@@ -6398,7 +6398,7 @@
             "displayNamePlaceholder": "표시 이름",
             "inputTypePlaceholder": "입력 유형",
             "inputTypeCatalog": {
-              "tooltip": "알려진 모델의 입력 유형은 Onyx 모델 목록에서 설정됩니다."
+              "tooltip": "알려진 모델의 입력 유형은 Perxain 모델 목록에서 설정됩니다."
             },
             "maxTokensPlaceholder": "기본값",
             "namePlaceholder": "모델 이름",
@@ -6872,7 +6872,7 @@
         },
         "requestSentBody": "참가 요청을 보냈습니다. {domain}의 관리자가 요청을 승인할 때까지 자신의 팀으로 둘러볼 수 있습니다.",
         "tryOnyxButton": {
-          "label": "기다리는 동안 Onyx 사용해 보기"
+          "label": "기다리는 동안 Perxain 사용해 보기"
         }
       },
       "newTenant": {
@@ -7550,17 +7550,17 @@
       "auditLogs": {
         "section": {
           "title": "감사 로그 및 SIEM",
-          "description": "Onyx는 감사 이벤트를 JSON 줄로 로그에 기록합니다. 로그 수집기가 이를 SIEM으로 보냅니다. [SIEM 전달 설정하기]({url})."
+          "description": "Perxain는 감사 이벤트를 JSON 줄로 로그에 기록합니다. 로그 수집기가 이를 SIEM으로 보냅니다. [SIEM 전달 설정하기]({url})."
         },
         "status": {
           "title": "감사 스트림 상태",
-          "description": "Onyx가 기록한 이벤트입니다. Onyx는 로그 수집기나 SIEM을 볼 수 없으므로 이벤트가 그곳에 도착하는지 확인하세요.",
+          "description": "Perxain가 기록한 이벤트입니다. Perxain는 로그 수집기나 SIEM을 볼 수 없으므로 이벤트가 그곳에 도착하는지 확인하세요.",
           "loadFailed": {
             "title": "감사 스트림 상태를 불러오지 못했습니다",
             "description": "페이지를 새로 고쳐 다시 시도하세요."
           },
           "notEnabled": {
-            "title": "Onyx가 감사 이벤트를 기록하지 않습니다",
+            "title": "Perxain가 감사 이벤트를 기록하지 않습니다",
             "description": "감사 스트림에는 Enterprise 라이선스가 필요합니다."
           },
           "logFormat": {
@@ -7834,7 +7834,7 @@
         }
       },
       "liteModeNotice": {
-        "description": "이 배포는 벡터 데이터베이스가 없는 Onyx Lite로 실행됩니다. 커넥터와 문서 인덱싱이 비활성화되어 아무것도 인덱싱되지 않습니다. 데이터 소스를 연결하고 문서를 인덱싱하려면 Onyx를 **Standard 모드**로 배포하세요. 시작하려면 [배포 가이드]({docsUrl})를 참조하세요.",
+        "description": "이 배포는 벡터 데이터베이스가 없는 Perxain Lite로 실행됩니다. 커넥터와 문서 인덱싱이 비활성화되어 아무것도 인덱싱되지 않습니다. 데이터 소스를 연결하고 문서를 인덱싱하려면 Perxain를 **Standard 모드**로 배포하세요. 시작하려면 [배포 가이드]({docsUrl})를 참조하세요.",
         "title": "Lite 모드에서는 인덱싱을 사용할 수 없습니다"
       },
       "providerCard": {
@@ -7867,10 +7867,10 @@
     "slackBots": {
       "channelConfig": {
         "createError": {
-          "toast": "OnyxBot 구성 생성 오류 - {error}"
+          "toast": "PerxainBot 구성 생성 오류 - {error}"
         },
         "updateError": {
-          "toast": "OnyxBot 구성 업데이트 오류 - {error}"
+          "toast": "PerxainBot 구성 업데이트 오류 - {error}"
         }
       },
       "channels": {
@@ -7988,16 +7988,16 @@
         },
         "disableDefault": {
           "label": "기본 구성 비활성화",
-          "warning": "경고: 기본 구성을 비활성화하면 OnyxBot은 명시적으로 구성된 Slack 채널에서만 응답합니다. 또한 OnyxBot은 DM에 응답하지 않습니다."
+          "warning": "경고: 기본 구성을 비활성화하면 PerxainBot은 명시적으로 구성된 Slack 채널에서만 응답합니다. 또한 PerxainBot은 DM에 응답하지 않습니다."
         },
         "documentSets": {
           "autoSyncedDisabled": {
-            "tooltip": "이 문서 세트에는 자동 동기화 권한이 있는 커넥터가 포함되어 있어 사용할 수 없습니다. 이 채널의 OnyxBot 응답은 모든 Slack 사용자에게 표시되므로, 질문자의 권한을 그대로 적용하면 비공개 정보가 의도치 않게 노출될 수 있습니다."
+            "tooltip": "이 문서 세트에는 자동 동기화 권한이 있는 커넥터가 포함되어 있어 사용할 수 없습니다. 이 채널의 PerxainBot 응답은 모든 Slack 사용자에게 표시되므로, 질문자의 권한을 그대로 적용하면 비공개 정보가 의도치 않게 노출될 수 있습니다."
           },
           "autoSyncedNote": {
             "text": "다음 문서 세트에는 자동 동기화된 문서가 있어 첨부할 수 없습니다:"
           },
-          "description": "OnyxBot이 Slack에서 질문에 답변할 때 사용할 문서 세트를 선택하세요.",
+          "description": "PerxainBot이 Slack에서 질문에 답변할 때 사용할 문서 세트를 선택하세요.",
           "hideUnselectableButton": {
             "label": "선택할 수 없는 문서 세트 숨기기"
           },
@@ -8022,12 +8022,12 @@
         },
         "isEphemeral": {
           "label": "비공개(임시) 메시지로 사용자에게 응답",
-          "tooltip": "설정하면 OnyxBot이 비공개(임시) 메시지로 해당 사용자에게만 응답합니다. 위에서 'Search' 에이전트도 선택한 경우, 이 옵션을 선택하면 사용자에게 비공개인 문서도 질의에 사용할 수 있습니다."
+          "tooltip": "설정하면 PerxainBot이 비공개(임시) 메시지로 해당 사용자에게만 응답합니다. 위에서 'Search' 에이전트도 선택한 경우, 이 옵션을 선택하면 사용자에게 비공개인 문서도 질의에 사용할 수 있습니다."
         },
         "knowledgeSource": {
           "allPublic": {
             "label": "조직 전체의 모든 지식",
-            "sublabel": "OnyxBot이 조직 전체의 모든 커넥터 정보를 바탕으로 응답하도록 합니다"
+            "sublabel": "PerxainBot이 조직 전체의 모든 커넥터 정보를 바탕으로 응답하도록 합니다"
           },
           "documentSets": {
             "label": "특정 문서 세트",
@@ -8044,7 +8044,7 @@
           }
         },
         "nonSearchAgent": {
-          "description": "OnyxBot이 Slack에서 질문에 답변할 때 사용할 비검색 에이전트를 선택하세요."
+          "description": "PerxainBot이 Slack에서 질문에 답변할 때 사용할 비검색 에이전트를 선택하세요."
         },
         "privacyAlert": {
           "connectors": {
@@ -8055,7 +8055,7 @@
         },
         "questionmarkPrefilter": {
           "label": "질문에만 응답",
-          "tooltip": "설정하면 OnyxBot이 물음표가 포함된 메시지에만 응답합니다"
+          "tooltip": "설정하면 PerxainBot이 물음표가 포함된 메시지에만 응답합니다"
         },
         "removedDocumentSets": {
           "toast": "일부 문서 세트가 더 이상 유효하지 않아 선택 항목에서 제거했습니다. 구성을 검토하고 업데이트하세요."
@@ -8065,15 +8065,15 @@
             "tooltip": "'비공개(임시) 메시지로 사용자에게 응답'이 켜져 있는 동안에는 비활성화됩니다. 임시 응답은 한 명의 사용자에게만 전달됩니다."
           },
           "label": "(선택 사항) 특정 사용자 / 그룹에만 응답",
-          "subtext": "지정하면 이 채널에서 해당 사용자 / 그룹만 OnyxBot을 호출할 수 있으며, 응답도 그들에게만 표시됩니다."
+          "subtext": "지정하면 이 채널에서 해당 사용자 / 그룹만 PerxainBot을 호출할 수 있으며, 응답도 그들에게만 표시됩니다."
         },
         "respondTagOnly": {
-          "label": "@OnyxBot 태그 시에만 응답",
-          "tooltip": "설정하면 OnyxBot이 직접 태그된 경우에만 응답합니다"
+          "label": "@PerxainBot 태그 시에만 응답",
+          "tooltip": "설정하면 PerxainBot이 직접 태그된 경우에만 응답합니다"
         },
         "respondToBots": {
           "label": "봇 메시지에 응답",
-          "tooltip": "설정하지 않으면 OnyxBot이 봇의 메시지를 항상 무시합니다"
+          "tooltip": "설정하지 않으면 PerxainBot이 봇의 메시지를 항상 무시합니다"
         },
         "responseType": {
           "detailed": {
@@ -8083,10 +8083,10 @@
           "standard": {
             "label": "표준"
           },
-          "tooltip": "OnyxBot 응답의 형식을 제어합니다."
+          "tooltip": "PerxainBot 응답의 형식을 제어합니다."
         },
         "searchAgent": {
-          "description": "OnyxBot이 Slack에서 질문에 답변할 때 사용할 검색 지원 에이전트를 선택하세요."
+          "description": "PerxainBot이 Slack에서 질문에 답변할 때 사용할 검색 지원 에이전트를 선택하세요."
         },
         "searchConfig": {
           "section": {
@@ -8102,7 +8102,7 @@
           "section": {
             "prompt": "도움이 더 필요하신가요 버튼 구성"
           },
-          "tooltip": "OnyxBot 응답 하단에 도움이 더 필요한지 묻는 버튼이 포함됩니다."
+          "tooltip": "PerxainBot 응답 하단에 도움이 더 필요한지 묻는 버튼이 포함됩니다."
         },
         "syncEnabledAgents": {
           "hideButton": {
@@ -8123,17 +8123,17 @@
       },
       "intro": {
         "autoAnswer": {
-          "item": "특정 채널에서 질문에 자동으로 답변하도록 OnyxBot을 설정하세요."
+          "item": "특정 채널에서 질문에 자동으로 답변하도록 PerxainBot을 설정하세요."
         },
         "description": "{appName}에 연결되는 Slack 봇을 설정하세요. 설정을 마치면 Slack에서 바로 {appName}에 질문할 수 있습니다. 또한 다음을 할 수 있습니다:",
         "directMessage": {
-          "item": "웹 UI에서와 똑같이 OnyxBot에 다이렉트 메시지를 보내 검색하세요."
+          "item": "웹 UI에서와 똑같이 PerxainBot에 다이렉트 메시지를 보내 검색하세요."
         },
         "docsPrompt": {
           "text": "시작하려면 Onyx 문서의 <link>가이드</link>를 따라 하세요!"
         },
         "documentSets": {
-          "item": "질문을 받은 채널에 따라 OnyxBot이 어떤 문서 세트를 기반으로 답변할지 선택하세요."
+          "item": "질문을 받은 채널에 따라 PerxainBot이 어떤 문서 세트를 기반으로 답변할지 선택하세요."
         }
       },
       "list": {
@@ -8151,7 +8151,7 @@
       },
       "newChannel": {
         "header": {
-          "title": "Slack 채널용 OnyxBot 구성"
+          "title": "Slack 채널용 PerxainBot 구성"
         }
       },
       "table": {
@@ -8673,7 +8673,7 @@
         "label": "첫 방문 시 팝업 알림"
       },
       "appName": {
-        "description": "이 이름은 앱 전체에 표시되며 UI에서 \"Onyx\"를 대체합니다.",
+        "description": "이 이름은 앱 전체에 표시되며 UI에서 \"Perxain\"를 대체합니다.",
         "label": "애플리케이션 표시 이름"
       },
       "chatFooter": {
@@ -8685,7 +8685,7 @@
       },
       "colors": {
         "accent": {
-          "description": "버튼과 로고를 채우고 링크와 선택한 항목에 색을 입힙니다. 읽기 쉽도록 Onyx가 필요에 따라 더 밝게 또는 어둡게 조정합니다.",
+          "description": "버튼과 로고를 채우고 링크와 선택한 항목에 색을 입힙니다. 읽기 쉽도록 Perxain가 필요에 따라 더 밝게 또는 어둡게 조정합니다.",
           "label": "강조 색상"
         },
         "base": {
@@ -8879,7 +8879,7 @@
             "project": {
               "label": "프로젝트 이름",
               "description": "트레이스가 기록되는 Braintrust 프로젝트 이름입니다.",
-              "placeholder": "Onyx"
+              "placeholder": "Perxain"
             },
             "apiUrl": {
               "label": "API URL",
@@ -9012,8 +9012,8 @@
         }
       },
       "playgroundNote": {
-        "title": "플레이그라운드의 모델 비용은 Onyx가 부담합니다",
-        "description": "지출은 팀의 사용량이 이 모델들로 얼마가 될지를 보여줍니다. 자체 Onyx에서는 사용자와 그룹별로 예산을 정합니다."
+        "title": "플레이그라운드의 모델 비용은 Perxain가 부담합니다",
+        "description": "지출은 팀의 사용량이 이 모델들로 얼마가 될지를 보여줍니다. 자체 Perxain에서는 사용자와 그룹별로 예산을 정합니다."
       }
     },
     "users": {
@@ -9866,7 +9866,7 @@
       },
       "pendingBackfills": {
         "title": "대기 중인 백필",
-        "description": "편집 또는 Onyx가 소스에서 나중에 찾은 항목이 이 실행을 요청했습니다. 실행이 성공할 때까지 여기에 표시됩니다.",
+        "description": "편집 또는 Perxain가 소스에서 나중에 찾은 항목이 이 실행을 요청했습니다. 실행이 성공할 때까지 여기에 표시됩니다.",
         "window": "{start} ~ {end}",
         "windowFromStart": "{end}까지 전체",
         "waiting": "실행을 기다리는 중입니다.",
@@ -10040,7 +10040,7 @@
             }
           },
           "alert": {
-            "description": "Onyx는 재설정 기간마다 한 번 관리자에게 알리고, 그룹 한도의 경우 그룹 관리자에게도 알립니다. 사용은 중지되지 않습니다."
+            "description": "Perxain는 재설정 기간마다 한 번 관리자에게 알리고, 그룹 한도의 경우 그룹 관리자에게도 알립니다. 사용은 중지되지 않습니다."
           }
         },
         "errors": {
@@ -10048,7 +10048,7 @@
           "duplicate": "이 모델 조합과 초기화 주기에 이미 한도가 있습니다.",
           "costOutOfRange": "비용은 0달러보다 크게 설정하세요.",
           "tokensOutOfRange": "토큰 한도는 1K에서 1조 토큰 사이로 설정하세요.",
-          "unpriced": "Onyx에 {models}의 가격이 없으므로 사용량이 비용 한도에 도달하지 않습니다. [기본 모델](/admin/default-models)에서 가격 재정의를 설정하거나 토큰 한도를 사용하세요."
+          "unpriced": "Perxain에 {models}의 가격이 없으므로 사용량이 비용 한도에 도달하지 않습니다. [기본 모델](/admin/default-models)에서 가격 재정의를 설정하거나 토큰 한도를 사용하세요."
         }
       },
       "addMenu": {
@@ -10083,7 +10083,7 @@
       "loadFailed": "연동을 불러올 수 없습니다.",
       "add": {
         "personal": "{share, select, yes {본인만 사용할 수 있습니다. 나중에 공유할 수 있습니다.} other {본인만 사용할 수 있습니다.}}",
-        "personalDescription": "{flow, select, mcp_server {URL로 원격 MCP 서버를 연결합니다.} other {REST 또는 GraphQL API를 연결합니다. Onyx가 URL 또는 사양에서 엔드포인트를 찾습니다.}} {share, select, yes {본인만 사용할 수 있습니다. 나중에 공유할 수 있습니다.} other {본인만 사용할 수 있습니다.}}",
+        "personalDescription": "{flow, select, mcp_server {URL로 원격 MCP 서버를 연결합니다.} other {REST 또는 GraphQL API를 연결합니다. Perxain가 URL 또는 사양에서 엔드포인트를 찾습니다.}} {share, select, yes {본인만 사용할 수 있습니다. 나중에 공유할 수 있습니다.} other {본인만 사용할 수 있습니다.}}",
         "label": "추가",
         "created": "{name}을(를) 추가했습니다.",
         "createFailed": "연동을 추가할 수 없습니다.",
@@ -10104,7 +10104,7 @@
           },
           "probe": {
             "authUnknown": "이 서버는 로그인이 필요합니다. API 키 헤더 또는 OAuth를 추가하세요.",
-            "unreachable": "Onyx가 이 서버에 연결할 수 없습니다. URL을 확인하세요.",
+            "unreachable": "Perxain가 이 서버에 연결할 수 없습니다. URL을 확인하세요.",
             "forbidden": "추가하기 전에 이 서버를 확인할 수 있는 사람은 관리자뿐입니다. 그래도 추가할 수 있습니다.",
             "forbiddenCannotAdd": "관리자만 이 서버를 확인할 수 있습니다. 통합을 추가할 수 없습니다. 관리자에게 문의하세요."
           },
@@ -10120,14 +10120,14 @@
         "rest": {
           "import": {
             "title": "사양 가져오기",
-            "description": "JSON 또는 YAML 형식의 OpenAPI 사양을 업로드하거나 붙여넣거나 URL에서 가져오세요. Onyx가 기본 URL과 작업별 엔드포인트를 채웁니다.",
+            "description": "JSON 또는 YAML 형식의 OpenAPI 사양을 업로드하거나 붙여넣거나 URL에서 가져오세요. Perxain가 기본 URL과 작업별 엔드포인트를 채웁니다.",
             "upload": "사양 업로드 또는 붙여넣기",
             "url": "사양 URL",
             "urlPlaceholder": "https://api.example.com/openapi.json",
             "submit": "가져오기",
             "done": "{count, plural, other {엔드포인트 #개를 가져왔습니다.}}",
             "failed": "사양을 가져올 수 없습니다.",
-            "noActions": "Onyx가 사양의 모든 작업을 건너뛰었으므로 현재 엔드포인트가 유지됩니다. 다른 사양을 사용하세요.",
+            "noActions": "Perxain가 사양의 모든 작업을 건너뛰었으므로 현재 엔드포인트가 유지됩니다. 다른 사양을 사용하세요.",
             "chosenTitle": "OpenAPI 사양",
             "replace": "바꾸기"
           },
@@ -10135,7 +10135,7 @@
             "title": "기본 URL",
             "placeholder": "https://api.example.com",
             "required": "기본 URL을 추가하세요.",
-            "guessed": "Onyx가 이 URL을 추측했습니다. 확인하세요.",
+            "guessed": "Perxain가 이 URL을 추측했습니다. 확인하세요.",
             "variable": "{variable}을(를) 실제 값으로 바꾸세요."
           },
           "endpoints": {
@@ -10170,9 +10170,9 @@
             "description": "GraphQL SDL 스키마를 붙여넣거나, .graphql 파일을 업로드하거나, 엔드포인트에서 불러옵니다. 각 쿼리와 뮤테이션이 작업이 됩니다.",
             "upload": ".graphql 파일 업로드",
             "required": "스키마를 추가하세요.",
-            "needsKey": "Onyx가 스키마를 읽으려면 키가 필요합니다. 스키마를 업로드하거나, 지금 키 하나를 추가해 스키마를 읽으세요.",
-            "needsSharedKey": "Onyx가 스키마를 읽으려면 키가 필요합니다. 스키마를 업로드하거나, “{option}”을(를) 선택해 스키마를 읽으세요.",
-            "needsOwnKey": "Onyx가 스키마를 읽으려면 키가 필요합니다. 스키마를 업로드하거나, 내 API 키를 추가해 스키마를 읽으세요."
+            "needsKey": "Perxain가 스키마를 읽으려면 키가 필요합니다. 스키마를 업로드하거나, 지금 키 하나를 추가해 스키마를 읽으세요.",
+            "needsSharedKey": "Perxain가 스키마를 읽으려면 키가 필요합니다. 스키마를 업로드하거나, “{option}”을(를) 선택해 스키마를 읽으세요.",
+            "needsOwnKey": "Perxain가 스키마를 읽으려면 키가 필요합니다. 스키마를 업로드하거나, 내 API 키를 추가해 스키마를 읽으세요."
           },
           "introspect": {
             "submit": "엔드포인트에서 불러오기",
@@ -10184,7 +10184,7 @@
           "mcpServer": "MCP 서버",
           "customApi": "사용자 지정 API",
           "browse": "디렉터리 둘러보기",
-          "browseDescription": "GitHub나 Slack처럼 Onyx가 아는 앱을 설정합니다."
+          "browseDescription": "GitHub나 Slack처럼 Perxain가 아는 앱을 설정합니다."
         },
         "modal": {
           "mcp_server": {
@@ -10193,7 +10193,7 @@
           },
           "api": {
             "title": "사용자 지정 API 추가",
-            "description": "REST 또는 GraphQL API를 연결합니다. Onyx가 URL 또는 사양에서 엔드포인트를 찾습니다."
+            "description": "REST 또는 GraphQL API를 연결합니다. Perxain가 URL 또는 사양에서 엔드포인트를 찾습니다."
           }
         },
         "api": {
@@ -10212,19 +10212,19 @@
           "failed": "사양을 읽을 수 없습니다.",
           "specError": "사양을 추가할 수 없습니다: {detail}",
           "tooLarge": "파일이 5MB보다 큽니다.",
-          "checkFailed": "Onyx가 URL을 확인할 수 없습니다. 다시 시도하세요.",
-          "noActions": "Onyx가 사양의 모든 작업을 건너뛰어 작업이 없습니다. 다른 사양을 사용하거나, 사양을 제거하고 API 기본 URL을 입력해 엔드포인트를 직접 추가하세요."
+          "checkFailed": "Perxain가 URL을 확인할 수 없습니다. 다시 시도하세요.",
+          "noActions": "Perxain가 사양의 모든 작업을 건너뛰어 작업이 없습니다. 다른 사양을 사용하거나, 사양을 제거하고 API 기본 URL을 입력해 엔드포인트를 직접 추가하세요."
         },
         "detected": {
           "skippedTitle": "건너뛴 엔드포인트",
           "rest": "사양이 없는 REST API입니다. 아래에 엔드포인트를 추가하세요.",
-          "restUnreachable": "Onyx가 이 URL에 연결할 수 없습니다. 아래에 엔드포인트를 추가하세요.",
+          "restUnreachable": "Perxain가 이 URL에 연결할 수 없습니다. 아래에 엔드포인트를 추가하세요.",
           "restBlocked": "{detail} 아래에 엔드포인트를 추가하세요.",
-          "restTooLarge": "Onyx가 URL의 사양을 확인할 수 없습니다: {detail} 사양이 없는 REST API로 추가하거나 더 작은 사양 파일을 업로드할 수 있습니다. 아래에 엔드포인트를 추가하세요.",
-          "notFound": "Onyx가 이 URL에서 API를 찾지 못했습니다. URL을 확인하세요.",
+          "restTooLarge": "Perxain가 URL의 사양을 확인할 수 없습니다: {detail} 사양이 없는 REST API로 추가하거나 더 작은 사양 파일을 업로드할 수 있습니다. 아래에 엔드포인트를 추가하세요.",
+          "notFound": "Perxain가 이 URL에서 API를 찾지 못했습니다. URL을 확인하세요.",
           "addByHand": "엔드포인트 직접 추가",
-          "unreachable": "Onyx가 이 URL에 연결할 수 없습니다. URL을 확인하세요.",
-          "restNotFound": "Onyx가 이 URL에서 API 사양을 찾지 못했습니다. 아래에 엔드포인트를 추가하세요.",
+          "unreachable": "Perxain가 이 URL에 연결할 수 없습니다. URL을 확인하세요.",
+          "restNotFound": "Perxain가 이 URL에서 API 사양을 찾지 못했습니다. 아래에 엔드포인트를 추가하세요.",
           "tryAgain": "다시 시도",
           "graphqlNeedsKey": "키가 필요한 GraphQL API로 보입니다. 키를 추가하거나 스키마를 업로드하세요.",
           "skipped": "{count}개 건너뜀"
@@ -10270,20 +10270,20 @@
         "openapi": "사용자 지정 API (REST)",
         "graphql": "사용자 지정 API (GraphQL)"
       },
-      "signInSummary": "{mode, select, none {로그인 없음} shared {{method, select, oauth2 {OAuth · 조직에 하나의 계정} client_credentials {OAuth · 머신 간} api_key {API 키 · 모두에게 하나의 키} onyx_login {패스스루(Onyx 로그인)} managed {Onyx에서 관리} other {조직에 하나의 계정}}} individual {{method, select, oauth2 {OAuth · 각 사용자가 로그인} api_key {API 키 · 각 사용자가 자신의 키 추가} onyx_login {패스스루(Onyx 로그인)} managed {Onyx에서 관리} other {각 사용자}}} other {알 수 없음}}",
+      "signInSummary": "{mode, select, none {로그인 없음} shared {{method, select, oauth2 {OAuth · 조직에 하나의 계정} client_credentials {OAuth · 머신 간} api_key {API 키 · 모두에게 하나의 키} onyx_login {패스스루(Perxain 로그인)} managed {Perxain에서 관리} other {조직에 하나의 계정}}} individual {{method, select, oauth2 {OAuth · 각 사용자가 로그인} api_key {API 키 · 각 사용자가 자신의 키 추가} onyx_login {패스스루(Perxain 로그인)} managed {Perxain에서 관리} other {각 사용자}}} other {알 수 없음}}",
       "signIn": {
         "title": "로그인",
         "method": {
           "title": "로그인 방법",
-          "option": "{method, select, none {로그인 없음} api_key {API 키} oauth {OAuth} onyx_login {패스스루(Onyx 로그인)} other {}}",
-          "description": "{method, select, none {Onyx가 자격 증명 없이 서비스를 호출합니다.} api_key {Onyx가 요청 헤더에 API 키를 보냅니다.} oauth {Onyx가 서비스의 로그인 서버에서 액세스 토큰을 받습니다.} onyx_login {Onyx가 각 사용자의 Onyx 로그인 토큰을 전달합니다. Google 또는 OIDC 로그인이 필요합니다.} other {}}",
-          "personalDescription": "{method, select, none {Onyx가 자격 증명 없이 서비스를 호출합니다.} api_key {지금 내 키를 붙여 넣습니다. Onyx는 나를 위해서만 사용합니다.} oauth {추가한 후 내 계정으로 로그인합니다.} other {}}",
-          "personalSavedDescription": "{method, select, none {Onyx는 자격 증명 없이 서비스를 호출합니다.} api_key {저장한 다음 내 키로 연결하세요.} oauth {저장한 다음 내 계정으로 로그인하세요.} other {}}"
+          "option": "{method, select, none {로그인 없음} api_key {API 키} oauth {OAuth} onyx_login {패스스루(Perxain 로그인)} other {}}",
+          "description": "{method, select, none {Perxain가 자격 증명 없이 서비스를 호출합니다.} api_key {Perxain가 요청 헤더에 API 키를 보냅니다.} oauth {Perxain가 서비스의 로그인 서버에서 액세스 토큰을 받습니다.} onyx_login {Perxain가 각 사용자의 Perxain 로그인 토큰을 전달합니다. Google 또는 OIDC 로그인이 필요합니다.} other {}}",
+          "personalDescription": "{method, select, none {Perxain가 자격 증명 없이 서비스를 호출합니다.} api_key {지금 내 키를 붙여 넣습니다. Perxain는 나를 위해서만 사용합니다.} oauth {추가한 후 내 계정으로 로그인합니다.} other {}}",
+          "personalSavedDescription": "{method, select, none {Perxain는 자격 증명 없이 서비스를 호출합니다.} api_key {저장한 다음 내 키로 연결하세요.} oauth {저장한 다음 내 계정으로 로그인하세요.} other {}}"
         },
         "account": {
           "title": "연결 계정",
           "option": "{account, select, api_shared {조직} api_individual {각 사용자} individual {각 사용자} shared {조직} machine {머신 간} other {}}",
-          "description": "{account, select, api_shared {지금 키 하나를 붙여넣습니다. 모두가 사용합니다.} api_individual {각 사용자가 연결할 때 키를 입력합니다.} individual {각 사용자가 자신의 계정을 연결합니다.} shared {한 번 로그인합니다. 모두가 그 계정을 사용합니다.} machine {Onyx가 클라이언트 ID와 시크릿으로 자체 토큰을 받습니다.} other {}}"
+          "description": "{account, select, api_shared {지금 키 하나를 붙여넣습니다. 모두가 사용합니다.} api_individual {각 사용자가 연결할 때 키를 입력합니다.} individual {각 사용자가 자신의 계정을 연결합니다.} shared {한 번 로그인합니다. 모두가 그 계정을 사용합니다.} machine {Perxain가 클라이언트 ID와 시크릿으로 자체 토큰을 받습니다.} other {}}"
         },
         "header": {
           "name": {
@@ -10304,10 +10304,10 @@
         "oauth": {
           "providerMode": {
             "title": "OAuth 클라이언트",
-            "option": "{mode, select, discovery {자동 등록} own {클라이언트 ID 및 시크릿 입력} manual {모든 세부 정보 입력} onyx {Onyx 클라이언트} other {}}",
-            "optionDescription": "{mode, select, discovery {Onyx가 서버에 스스로 등록합니다. 입력할 항목이 없습니다.} own {공급자 콘솔에서 만든 클라이언트를 사용합니다. Onyx가 서버에서 엔드포인트를 읽습니다.} manual {OAuth 설정을 게시하지 않는 서버의 경우 클라이언트와 엔드포인트를 직접 입력합니다.} onyx {Onyx가 자체 OAuth 앱으로 로그인합니다.} other {}}",
+            "option": "{mode, select, discovery {자동 등록} own {클라이언트 ID 및 시크릿 입력} manual {모든 세부 정보 입력} onyx {Perxain 클라이언트} other {}}",
+            "optionDescription": "{mode, select, discovery {Perxain가 서버에 스스로 등록합니다. 입력할 항목이 없습니다.} own {공급자 콘솔에서 만든 클라이언트를 사용합니다. Perxain가 서버에서 엔드포인트를 읽습니다.} manual {OAuth 설정을 게시하지 않는 서버의 경우 클라이언트와 엔드포인트를 직접 입력합니다.} onyx {Perxain가 자체 OAuth 앱으로 로그인합니다.} other {}}",
             "unsupported": "이 서버는 자동 클라이언트 등록을 지원하지 않습니다.",
-            "noAnswer": "로그인 서버가 응답하지 않아 Onyx가 OAuth 설정을 읽을 수 없습니다. 모든 세부 정보를 입력하세요."
+            "noAnswer": "로그인 서버가 응답하지 않아 Perxain가 OAuth 설정을 읽을 수 없습니다. 모든 세부 정보를 입력하세요."
           },
           "authorizationUrl": "인증 URL",
           "tokenUrl": "토큰 URL",
@@ -10357,7 +10357,7 @@
           "delete": {
             "label": "삭제",
             "confirmTitle": "{name}을(를) 삭제할까요?",
-            "confirmDescription": "Onyx는 통합과 그 연결 및 작업 설정을 제거하고 각 에이전트와 자동화에서 제거합니다. 이 작업은 되돌릴 수 없습니다.",
+            "confirmDescription": "Perxain는 통합과 그 연결 및 작업 설정을 제거하고 각 에이전트와 자동화에서 제거합니다. 이 작업은 되돌릴 수 없습니다.",
             "confirm": "삭제"
           },
           "deleted": "{name}을(를) 삭제했습니다.",
@@ -10386,19 +10386,19 @@
         "configuration": {
           "readOnly": "이 연동을 볼 수는 있지만 변경할 수는 없습니다.",
           "connection": {
-            "transportNote": "변경 후 Onyx가 도구를 다시 불러옵니다."
+            "transportNote": "변경 후 Perxain가 도구를 다시 불러옵니다."
           },
           "signIn": {
             "description": "로그인 방법, 클라이언트, URL 또는 범위를 변경하면 각 사용자가 다시 연결해야 합니다.",
-            "clientCredentialsDescription": "로그인 설정 변경 사항을 저장하면 Onyx가 새 토큰을 받습니다. 사용자는 연결할 필요가 없습니다.",
+            "clientCredentialsDescription": "로그인 설정 변경 사항을 저장하면 Perxain가 새 토큰을 받습니다. 사용자는 연결할 필요가 없습니다.",
             "ownDescription": "로그인 방식, 클라이언트, URL 또는 범위를 바꾸면 다시 연결해야 합니다.",
             "ownSavedConnect": "{method, select, api_key {저장했습니다. 지금 키로 연결하세요.} other {저장했습니다. 지금 계정으로 로그인하세요.}}",
             "confirm": {
               "title": "로그인을 변경할까요?",
-              "description": "{target, select, shared {사용자는 조직 계정 하나로 작업합니다. 저장한 후 연결하세요. 그전까지는 아무도 {name}을(를) 사용할 수 없습니다.} api_shared {사용자는 조직 키 하나로 작업합니다. 저장하면 Onyx가 키를 연결합니다.} machine {Onyx가 직접 {name}에 로그인합니다. 아무도 연결할 필요가 없습니다.} none {Onyx가 로그인 없이 {name}을(를) 호출합니다. 아무도 연결할 필요가 없습니다.} onyx_login {각 사용자는 자신의 Onyx 로그인으로 작업합니다. 아무도 연결할 필요가 없습니다.} other {각 사용자는 {name}을(를) 사용하기 전에 다시 연결해야 합니다.}}",
+              "description": "{target, select, shared {사용자는 조직 계정 하나로 작업합니다. 저장한 후 연결하세요. 그전까지는 아무도 {name}을(를) 사용할 수 없습니다.} api_shared {사용자는 조직 키 하나로 작업합니다. 저장하면 Perxain가 키를 연결합니다.} machine {Perxain가 직접 {name}에 로그인합니다. 아무도 연결할 필요가 없습니다.} none {Perxain가 로그인 없이 {name}을(를) 호출합니다. 아무도 연결할 필요가 없습니다.} onyx_login {각 사용자는 자신의 Perxain 로그인으로 작업합니다. 아무도 연결할 필요가 없습니다.} other {각 사용자는 {name}을(를) 사용하기 전에 다시 연결해야 합니다.}}",
               "submit": "로그인 변경",
-              "ownDescription": "Onyx가 {name} 계정 연결을 해제합니다. 저장한 후 다시 연결하세요.",
-              "ownNoSignIn": "Onyx가 저장된 키 또는 로그인을 삭제합니다. 그런 다음 로그인 없이 {name}을(를) 호출합니다."
+              "ownDescription": "Perxain가 {name} 계정 연결을 해제합니다. 저장한 후 다시 연결하세요.",
+              "ownNoSignIn": "Perxain가 저장된 키 또는 로그인을 삭제합니다. 그런 다음 로그인 없이 {name}을(를) 호출합니다."
             }
           },
           "save": "저장",
@@ -10437,12 +10437,12 @@
             "unset": "설정되지 않았습니다. 각 액션은 자체 기본값을 사용합니다.",
             "clear": "지우기"
           },
-          "alwaysAsks": "Onyx는 다른 작업과 일치하지 않는 각 요청 전에 확인합니다. 허용으로 설정할 수 없습니다.",
+          "alwaysAsks": "Perxain는 다른 작업과 일치하지 않는 각 요청 전에 확인합니다. 허용으로 설정할 수 없습니다.",
           "useDefaults": "기본값 사용",
           "empty": "이 연동에는 액션이 없습니다.",
           "connectFirst": {
             "title": "먼저 서버를 연결하세요",
-            "description": "Onyx는 MCP 서버가 연결된 후 해당 서버의 액션을 불러옵니다.",
+            "description": "Perxain는 MCP 서버가 연결된 후 해당 서버의 액션을 불러옵니다.",
             "open": "구성 열기",
             "individualTitle": "작업을 보려면 계정을 연결하세요."
           },
@@ -10474,7 +10474,7 @@
           }
         },
         "testActionPassed": "테스트 호출에 성공했습니다.",
-        "testResult": "{outcome, select, passed {연결되었습니다. {count, plural, other {작업 #개}}를 사용할 수 있습니다.} failed {{status, select, none {테스트 호출이 실패했습니다.} other {테스트 호출이 HTTP {status}(으)로 실패했습니다.}}} not_connected {이 통합을 테스트하려면 계정을 연결하세요.} other {Onyx가 테스트할 작업을 찾지 못했습니다. Onyx는 입력이 필요 없는 읽기 전용 작업만 테스트할 수 있습니다.}}",
+        "testResult": "{outcome, select, passed {연결되었습니다. {count, plural, other {작업 #개}}를 사용할 수 있습니다.} failed {{status, select, none {테스트 호출이 실패했습니다.} other {테스트 호출이 HTTP {status}(으)로 실패했습니다.}}} not_connected {이 통합을 테스트하려면 계정을 연결하세요.} other {Perxain가 테스트할 작업을 찾지 못했습니다. Perxain는 입력이 필요 없는 읽기 전용 작업만 테스트할 수 있습니다.}}",
         "testRun": "테스트",
         "testConnection": "연결 테스트",
         "myAccount": {
@@ -10508,8 +10508,8 @@
       "select": "{name} 선택",
       "selectReason": {
         "notManaged": "관리하는 통합만 삭제할 수 있습니다.",
-        "onyxProvided": "Onyx에서 제공하는 앱이므로 삭제할 수 없습니다.",
-        "catalogEntry": "Onyx 카탈로그의 항목이며 연동이 아닙니다."
+        "onyxProvided": "Perxain에서 제공하는 앱이므로 삭제할 수 없습니다.",
+        "catalogEntry": "Perxain 카탈로그의 항목이며 연동이 아닙니다."
       },
       "access": {
         "title": "액세스",
@@ -10544,12 +10544,12 @@
         "setUp": "설정",
         "setUpLabel": "{name} 설정",
         "title": "{name} 설정",
-        "loadFailed": "Onyx 카탈로그를 불러올 수 없습니다.",
+        "loadFailed": "Perxain 카탈로그를 불러올 수 없습니다.",
         "retry": "다시 시도",
-        "notFound": "Onyx 카탈로그에 이 항목이 없습니다.",
-        "cannotSetUp": "Onyx 카탈로그에서 연동을 설정할 수 없습니다.",
+        "notFound": "Perxain 카탈로그에 이 항목이 없습니다.",
+        "cannotSetUp": "Perxain 카탈로그에서 연동을 설정할 수 없습니다.",
         "askAdmin": "{name}에는 관리자가 등록하는 OAuth 앱이 필요합니다. 관리자에게 설정을 요청하세요.",
-        "ownSignIn": "Onyx가 새 탭에서 {name}을(를) 엽니다. 본인의 {name} 계정으로 로그인하고 액세스를 승인합니다.",
+        "ownSignIn": "Perxain가 새 탭에서 {name}을(를) 엽니다. 본인의 {name} 계정으로 로그인하고 액세스를 승인합니다.",
         "steps": {
           "title": "OAuth 앱 만들기",
           "description": "공급업체 콘솔에서 이 단계를 수행한 다음 클라이언트를 입력하세요.",
@@ -10559,8 +10559,8 @@
           "enableCommand": "API를 사용 설정하는 명령",
           "copyEnableCommand": "명령 복사",
           "beforeConnectTitle": "사용자가 연결하기 전에",
-          "beforeConnectDescription": "{name} 작업 공간에서 승인된 앱만 허용하는 경우 작업 공간 관리자 또는 소유자가 Onyx를 승인합니다.",
-          "scopes": "Onyx가 요청할 범위",
+          "beforeConnectDescription": "{name} 작업 공간에서 승인된 앱만 허용하는 경우 작업 공간 관리자 또는 소유자가 Perxain를 승인합니다.",
+          "scopes": "Perxain가 요청할 범위",
           "copyScopes": "범위 복사",
           "scopesLoading": "공급업체에서 범위를 읽는 중...",
           "scopesFailed": "공급업체에서 범위를 읽을 수 없습니다. 페이지를 새로 고쳐 다시 시도하세요.",
@@ -10593,7 +10593,7 @@
     },
     "serviceStatus": {
       "page": {
-        "description": "Onyx 인스턴스의 현재 리소스 사용량과 검색 클러스터 상태",
+        "description": "Perxain 인스턴스의 현재 리소스 사용량과 검색 클러스터 상태",
         "refresh": "새로 고침",
         "refreshFailed": "클러스터 상태를 새로 고칠 수 없습니다. 페이지에는 마지막 결과가 표시됩니다.",
         "loadFailed": "검색 클러스터 상태를 읽을 수 없습니다. OpenSearch에 연결할 수 있는지 확인하세요."
@@ -11081,7 +11081,7 @@
         "loadFailed": "통합을 불러오지 못했습니다.",
         "lock": {
           "adminBlocked": "허용을 사용할 수 없습니다: 관리자가 이 작업을 차단했습니다.",
-          "alwaysAsks": "허용을 사용할 수 없습니다: Onyx는 이러한 요청마다 승인을 요청합니다.",
+          "alwaysAsks": "허용을 사용할 수 없습니다: Perxain는 이러한 요청마다 승인을 요청합니다.",
           "adminFinal": "허용을 사용할 수 없습니다: 이 통합의 관리자 설정은 확정되어 있습니다."
         },
         "noActions": "이 통합에는 아직 작업이 없습니다.",
@@ -11335,7 +11335,7 @@
         "mine": "작성자: 나",
         "owner": "작성자: {email}",
         "group": "작성자: {group}",
-        "onyx": "작성자: Onyx"
+        "onyx": "작성자: Perxain"
       },
       "subtitle": "{source} · {description}",
       "menu": "{name} 더보기",
@@ -11366,7 +11366,7 @@
         "text": "기존 Onyx 팀에 초대받기"
       },
       "notFound": {
-        "description": "기록에서 회원님의 계정을 찾을 수 없습니다. Onyx를 사용하려면 다음 중 하나가 필요합니다:"
+        "description": "기록에서 회원님의 계정을 찾을 수 없습니다. Perxain를 사용하려면 다음 중 하나가 필요합니다:"
       },
       "signInLink": {
         "label": "로그인"
@@ -11451,7 +11451,7 @@
         "magicLinkInvalid": "이 로그인 링크는 만료되었거나 이미 사용되었습니다. 새 링크를 요청하세요.",
         "magicLinkWrongEmail": "이 링크는 다른 이메일 주소로 전송되었습니다. 새 링크를 요청하세요.",
         "oauthUserAlreadyExists": "이 이메일로 다른 로그인 방식의 계정이 이미 있습니다. 처음 사용한 방식으로 로그인하거나, 관리자에게 이 공급자의 연결을 요청하세요.",
-        "playgroundActiveTenant": "회사의 팀이 이미 Onyx를 사용해 보고 있습니다. 팀에 참여하시겠습니까, 새 팀을 시작하시겠습니까?",
+        "playgroundActiveTenant": "회사의 팀이 이미 Perxain를 사용해 보고 있습니다. 팀에 참여하시겠습니까, 새 팀을 시작하시겠습니까?",
         "playgroundAskAdmin": "관리자에게 초대를 요청하세요.",
         "playgroundCheckFailed": "가입을 확인할 수 없습니다. 나중에 다시 시도하세요.",
         "playgroundEmailUsed": "플레이그라운드 액세스를 이미 사용했습니다.",
@@ -11480,7 +11480,7 @@
         "label": "새 링크 받기"
       },
       "playgroundHeading": {
-        "title": "Onyx 플레이그라운드"
+        "title": "Perxain 플레이그라운드"
       },
       "possibleIssues": {
         "title": "가능한 원인:"
@@ -11626,7 +11626,7 @@
         "title": "{appName}에 오신 것을 환영합니다"
       },
       "welcomeSubtitle": {
-        "text": "업무를 위한 오픈 소스 AI 플랫폼"
+        "text": "로그인하고 다음 일을 끝내세요."
       },
       "workEmailField": {
         "label": "회사 이메일"
@@ -11701,18 +11701,18 @@
         "text": "14일 체험 · 카드 불필요 · 최대 5명"
       },
       "heading": {
-        "title": "Onyx Playground"
+        "title": "Perxain Playground"
       },
       "longTerm": {
         "company": {
           "description": "Business 또는 Enterprise, 문의하기",
-          "title": "회사용 Onyx"
+          "title": "회사용 Perxain"
         },
         "compare": {
           "text": "[에디션 비교]({url})"
         },
         "heading": {
-          "title": "Onyx를 장기적으로 사용하려면?"
+          "title": "Perxain를 장기적으로 사용하려면?"
         },
         "note": {
           "text": "플레이그라운드는 체험이 끝나면 종료되며 장기 워크스페이스가 될 수 없습니다."
@@ -12623,7 +12623,7 @@
       },
       "rateLimitBanner": {
         "playground": {
-          "text": "이것은 플레이그라운드 제한입니다. 자체 Onyx에는 없습니다."
+          "text": "이것은 플레이그라운드 제한입니다. 자체 Perxain에는 없습니다."
         },
         "defaultError": {
           "text": "사용량 한도에 도달했습니다."
@@ -14136,7 +14136,7 @@
         "stopError": "중지할 수 없습니다. 다시 시도하세요.",
         "missing": {
           "title": "내 Chrome이 연결되지 않았습니다",
-          "description": "Chrome에서 Onyx 확장 프로그램을 켜고 Onyx에 로그인하세요.",
+          "description": "Chrome에서 Perxain 확장 프로그램을 켜고 Perxain에 로그인하세요.",
           "turnOff": "끄기",
           "error": "내 Chrome을 끌 수 없습니다. 다시 시도하세요."
         }
@@ -14215,7 +14215,7 @@
       },
       "control": {
         "you": "이 탭은 내가 제어하고 있습니다",
-        "waiting": "Onyx의 현재 작업이 끝나면 제어를 넘겨받습니다…",
+        "waiting": "Perxain의 현재 작업이 끝나면 제어를 넘겨받습니다…",
         "agent": "이 탭은 에이전트가 제어하고 있습니다",
         "anotherViewer": "다른 창에서 이 탭을 제어하고 있습니다",
         "none": "이 탭을 제어하는 사람이 없습니다",
@@ -14785,7 +14785,7 @@
         "alt": "로고"
       },
       "poweredBy": {
-        "label": "Powered by Onyx"
+        "label": "Powered by Perxain"
       }
     },
     "modelSelectors": {
@@ -14812,9 +14812,9 @@
         "message": "인증을 완료하지 못했습니다"
       },
       "desktopHandoff": {
-        "button": "Onyx 열기",
-        "description": "연결을 완료하기 위해 브라우저가 Onyx 데스크톱 앱을 엽니다. 앱이 열리면 이 탭을 닫아도 됩니다.",
-        "title": "Onyx로 돌아가기"
+        "button": "Perxain 열기",
+        "description": "연결을 완료하기 위해 브라우저가 Perxain 데스크톱 앱을 엽니다. 앱이 열리면 이 탭을 닫아도 됩니다.",
+        "title": "Perxain로 돌아가기"
       },
       "genericError": {
         "description": "OAuth 과정에서 오류가 발생했습니다. 다시 시도해 주세요.",
@@ -15115,7 +15115,7 @@
       "submitError": "결정을 제출할 수 없습니다. 다시 시도하세요.",
       "actionWithDescription": "{action}: {description}",
       "title": "{requester}에서 {headline}을(를) 실행하려고 합니다",
-      "defaultRequester": "Onyx"
+      "defaultRequester": "Perxain"
     },
     "noModels": {
       "admin": "{kind, select, language {언어 모델을 찾을 수 없습니다.} router {라우터 모델을 찾을 수 없습니다.} chat {채팅 모델을 찾을 수 없습니다.} decision {결정 모델을 찾을 수 없습니다.} image {이미지 모델을 찾을 수 없습니다.} voice {음성 모델을 찾을 수 없습니다.} other {언어 모델을 찾을 수 없습니다.}} 계속하기 전에 [AI 제공자]({url}) 페이지에서 먼저 설정하세요.",
@@ -15448,11 +15448,11 @@
           "label": "계속"
         },
         "description": {
-          "engineering": "Onyx는 연결한 내용으로 답변합니다. 엔지니어링 문서는 문서가 있는 곳부터 시작하세요.",
-          "hr": "Onyx는 연결한 내용으로 답변합니다. 정책과 HR은 직원 핸드북부터 시작하세요.",
-          "other": "Onyx는 연결한 내용으로 답변합니다. 소스 하나로 시작하고 나중에 더 추가하세요.",
-          "sales": "Onyx는 연결한 내용으로 답변합니다. 영업은 CRM부터 시작하세요.",
-          "support": "Onyx는 연결한 내용으로 답변합니다. 지원은 헬프데스크부터 시작하세요."
+          "engineering": "Perxain는 연결한 내용으로 답변합니다. 엔지니어링 문서는 문서가 있는 곳부터 시작하세요.",
+          "hr": "Perxain는 연결한 내용으로 답변합니다. 정책과 HR은 직원 핸드북부터 시작하세요.",
+          "other": "Perxain는 연결한 내용으로 답변합니다. 소스 하나로 시작하고 나중에 더 추가하세요.",
+          "sales": "Perxain는 연결한 내용으로 답변합니다. 영업은 CRM부터 시작하세요.",
+          "support": "Perxain는 연결한 내용으로 답변합니다. 지원은 헬프데스크부터 시작하세요."
         },
         "fastest": {
           "label": "가장 빠름"
@@ -15480,7 +15480,7 @@
           "fifty_one_to_two_hundred": "51~200명",
           "more_than_two_hundred": "200명 초과"
         },
-        "description": "함께 Onyx를 사용할 사람 수입니다.",
+        "description": "함께 Perxain를 사용할 사람 수입니다.",
         "title": "팀 규모는 어떻게 되나요?"
       },
       "useCase": {
@@ -15507,7 +15507,7 @@
           }
         },
         "description": "이에 맞춰 첫 번째 소스를 설정합니다. 나중에 무엇이든 추가할 수 있습니다.",
-        "title": "Onyx가 무엇에 답하길 원하세요?"
+        "title": "Perxain가 무엇에 답하길 원하세요?"
       },
       "checklist": {
         "title": "시작하기",
@@ -15591,7 +15591,7 @@
         },
         "done": {
           "title": "모든 준비가 끝났습니다",
-          "description": "Onyx의 핵심을 모두 살펴보셨습니다. 회사에서 사용하고 싶으시면 문의해 주세요.",
+          "description": "Perxain의 핵심을 모두 살펴보셨습니다. 회사에서 사용하고 싶으시면 문의해 주세요.",
           "hide": {
             "label": "숨기기"
           }
@@ -15972,7 +15972,7 @@
       },
       "colors": {
         "accent": {
-          "description": "버튼과 로고를 채우고 링크와 선택한 항목에 색을 입힙니다. 읽기 쉽도록 Onyx가 필요에 따라 더 밝게 또는 어둡게 조정합니다.",
+          "description": "버튼과 로고를 채우고 링크와 선택한 항목에 색을 입힙니다. 읽기 쉽도록 Perxain가 필요에 따라 더 밝게 또는 어둡게 조정합니다.",
           "title": "강조 색상"
         },
         "base": {
@@ -16006,7 +16006,7 @@
       },
       "defaultBrowser": {
         "chromeOption": "내 Chrome",
-        "description": "새 채팅이 시작할 때 사용하는 브라우저입니다. 각 채팅은 자체 내 Chrome 스위치를 유지합니다. 사이드 패널 채팅은 Chrome이 연결되어 있을 때 내 Chrome을 사용합니다. 내 Chrome에는 Onyx 확장 프로그램이 필요합니다. 다른 채팅에서는 Chrome이 연결되어 있지 않으면 에이전트가 연결을 요청합니다. 멀티 모델 응답은 브라우저를 사용하지 않습니다.",
+        "description": "새 채팅이 시작할 때 사용하는 브라우저입니다. 각 채팅은 자체 내 Chrome 스위치를 유지합니다. 사이드 패널 채팅은 Chrome이 연결되어 있을 때 내 Chrome을 사용합니다. 내 Chrome에는 Perxain 확장 프로그램이 필요합니다. 다른 채팅에서는 Chrome이 연결되어 있지 않으면 에이전트가 연결을 요청합니다. 멀티 모델 응답은 브라우저를 사용하지 않습니다.",
         "sandboxOption": "샌드박스 브라우저",
         "title": "기본 브라우저"
       },
@@ -16921,7 +16921,7 @@
           "description": "조직에 표시되지 않음: 설치가 '사용 불가'로 설정되어 있습니다. 액세스 권한이 있는 사용자와 그룹, 그리고 더 개방적인 설치 설정이 있는 그룹만 이 스킬을 사용할 수 있습니다."
         },
         "defaultAccessError": {
-          "description": "게시는 기본 액세스를 따르지만 Onyx가 이를 불러올 수 없습니다. 설치 설정을 선택하거나 다시 시도하세요."
+          "description": "게시는 기본 액세스를 따르지만 Perxain가 이를 불러올 수 없습니다. 설치 설정을 선택하거나 다시 시도하세요."
         },
         "publishWarning": {
           "title": "게시는 취소할 수 없습니다",
@@ -16966,9 +16966,9 @@
             "description": "관리자가 조직 게시를 껐습니다. 관리자에게 이 플러그인 게시를 요청하세요."
           }
         },
-        "groupsLoadFailed": "Onyx가 그룹을 불러오지 못해 그룹 공유를 변경할 수 없습니다.",
+        "groupsLoadFailed": "Perxain가 그룹을 불러오지 못해 그룹 공유를 변경할 수 없습니다.",
         "retry": "다시 시도",
-        "publishActionLoadFailed": "Onyx가 게시 동작을 확인하지 못해 아직 이 스킬을 게시할 수 없습니다.",
+        "publishActionLoadFailed": "Perxain가 게시 동작을 확인하지 못해 아직 이 스킬을 게시할 수 없습니다.",
         "groupSharesLocked": "이 스킬은 관리하지 않는 그룹과 공유되어 있어 그룹 공유를 변경할 수 없습니다. 조직 전체 스킬 관리자에게 요청하세요.",
         "generalAccessTitle": "일반 액세스",
         "privateDescription": "액세스 권한이 있는 사용자만 사용할 수 있습니다.",
@@ -17278,7 +17278,7 @@
       "delete": "삭제",
       "select": "{name} 선택",
       "selectReason": {
-        "builtIn": "Onyx에서 제공하므로 변경할 수 없습니다.",
+        "builtIn": "Perxain에서 제공하므로 변경할 수 없습니다.",
         "pluginSkill": "{plugin} 플러그인의 일부입니다. 플러그인 페이지에서 플러그인을 선택하세요.",
         "noEditAccess": "{kind, select, plugin {소유하거나 편집할 수 있는 플러그인만 변경할 수 있습니다.} other {소유하거나 편집할 수 있는 스킬만 변경할 수 있습니다.}}"
       },
@@ -17333,10 +17333,10 @@
           "author": "작성자",
           "homepage": "홈페이지",
           "license": "라이선스",
-          "notUsed": "Onyx에서 사용하지 않음",
+          "notUsed": "Perxain에서 사용하지 않음",
           "localServers": "로컬 MCP 서버 ({count})",
-          "remoteServers": "Onyx에서 사용할 수 없는 원격 MCP 서버 ({count})",
-          "skippedHooks": "Onyx가 건너뛰는 훅 ({count})",
+          "remoteServers": "Perxain에서 사용할 수 없는 원격 MCP 서버 ({count})",
+          "skippedHooks": "Perxain가 건너뛰는 훅 ({count})",
           "inChat": "채팅에서 사용",
           "copyChatName": "{name} 복사",
           "showAll": "모두 보기 ({count})"
@@ -17347,7 +17347,7 @@
           "editUploaded": "변경하려면 {plugin}의 새 버전을 업로드하세요.",
           "editSynced": "GitHub의 {repository}에서 동기화되었습니다. 변경은 GitHub에서 하세요.",
           "installNotice": "이 스킬은 {plugin} 플러그인 전체와 함께 사용 설정되고 중지됩니다.",
-          "editBuiltIn": "{plugin}은(는) Onyx에 기본 제공됩니다. 변경할 수 없습니다.",
+          "editBuiltIn": "{plugin}은(는) Perxain에 기본 제공됩니다. 변경할 수 없습니다.",
           "inChat": "채팅에서: {name}",
           "partOf": "{plugin}의 일부",
           "downloadPlugin": "{plugin} 다운로드"
@@ -17421,7 +17421,7 @@
       "oauthCallback": {
         "processing": "계정을 연결하는 중…",
         "successTitle": "계정이 연결되었습니다",
-        "successDescription": "Onyx가 이전 페이지로 이동합니다.",
+        "successDescription": "Perxain가 이전 페이지로 이동합니다.",
         "errorTitle": "연결할 수 없습니다",
         "cancelled": "로그인이 취소되었습니다.",
         "invalidLink": "이 로그인 링크는 유효하지 않습니다. 로그인을 다시 시작하세요.",
@@ -17465,11 +17465,11 @@
     },
     "needs": {
       "intro": "{name}은(는) 연결되지 않은 앱 없이도 작동합니다.",
-      "localServer": "로컬 서버. Onyx는 로컬(stdio) MCP 서버를 실행하지 않습니다.",
+      "localServer": "로컬 서버. Perxain는 로컬(stdio) MCP 서버를 실행하지 않습니다.",
       "noUrl": "서버 URL 없음",
       "urlProblem": {
-        "variable": "URL에 변수가 있습니다. Onyx는 변수를 채우지 않습니다.",
-        "credential": "URL에 자격 증명이 있습니다. Onyx는 이를 저장하지 않습니다.",
+        "variable": "URL에 변수가 있습니다. Perxain는 변수를 채우지 않습니다.",
+        "credential": "URL에 자격 증명이 있습니다. Perxain는 이를 저장하지 않습니다.",
         "invalid": "URL이 유효한 http 또는 https URL이 아닙니다."
       },
       "label": "통합"
@@ -17480,10 +17480,10 @@
       "description": "Claude Code 또는 Codex 플러그인을 업로드하세요. .zip 파일을 선택하거나 플러그인 폴더를 여기로 끌어오세요.",
       "reading": "읽는 중…",
       "requirements": {
-        "title": "Onyx는 플러그인의 다음 부분을 사용합니다:",
+        "title": "Perxain는 플러그인의 다음 부분을 사용합니다:",
         "skills": "skills/'<name>'/SKILL.md의 스킬",
         "mcp": ".mcp.json 또는 plugin.json의 MCP 서버",
-        "other": "Onyx는 명령, 에이전트, 훅 및 기타 부분을 사용하지 않습니다."
+        "other": "Perxain는 명령, 에이전트, 훅 및 기타 부분을 사용하지 않습니다."
       },
       "skillOnly": {
         "title": "이 업로드는 스킬입니다",
@@ -17493,9 +17493,9 @@
       },
       "version": "plugin.json {version}",
       "target": {
-        "newVersion": "{name}을(를) Onyx 버전 {version}(으)로 업데이트합니다",
+        "newVersion": "{name}을(를) Perxain 버전 {version}(으)로 업데이트합니다",
         "newPlugin": "새 플러그인: {name}",
-        "unchanged": "변경 사항이 없습니다. {name}은(는) 이미 Onyx 버전 {version}입니다."
+        "unchanged": "변경 사항이 없습니다. {name}은(는) 이미 Perxain 버전 {version}입니다."
       },
       "saveAsNew": {
         "label": "새 플러그인으로 저장",
@@ -17504,7 +17504,7 @@
       "sections": {
         "skills": "스킬 · {count}",
         "integrations": "통합 · {count}",
-        "unused": "Onyx에서 사용하지 않음",
+        "unused": "Perxain에서 사용하지 않음",
         "warnings": "경고",
         "hooks": "훅 · {count}"
       },
@@ -17527,8 +17527,8 @@
       "saveFailed": "플러그인을 저장할 수 없습니다.",
       "saved": {
         "newPlugin": "{name}을(를) 추가했습니다.",
-        "newVersion": "{name}을(를) Onyx 버전 {version}(으)로 업데이트했습니다.",
-        "unchanged": "변경 사항이 없습니다. {name}은(는) 이미 Onyx 버전 {version}입니다."
+        "newVersion": "{name}을(를) Perxain 버전 {version}(으)로 업데이트했습니다.",
+        "unchanged": "변경 사항이 없습니다. {name}은(는) 이미 Perxain 버전 {version}입니다."
       }
     },
     "turnOn": {
@@ -17557,7 +17557,7 @@
       "preview": {
         "title": "{name}: {count, plural, one {추가할 플러그인 #개} other {추가할 플러그인 #개}}",
         "empty": "이 마켓플레이스에는 항목이 없습니다.",
-        "failedTitle": "Onyx에서 이 마켓플레이스를 읽을 수 없습니다",
+        "failedTitle": "Perxain에서 이 마켓플레이스를 읽을 수 없습니다",
         "version": "v{version}",
         "willInstall": "설치 예정",
         "remoteSource": "{repository}에서 가져옴",
@@ -17571,13 +17571,13 @@
         "cannotUse": "사용할 수 없음",
         "checkedDuringSync": "동기화 시 확인",
         "openDetails": "{name} 세부 정보 보기",
-        "skippedByOnyx": "Onyx가 건너뛴 항목",
+        "skippedByOnyx": "Perxain가 건너뛴 항목",
         "close": "닫기"
       },
       "add": {
         "menuItem": "마켓플레이스 추가",
         "title": "마켓플레이스 추가",
-        "description": "저장소에서 추가합니다. Onyx는 .claude-plugin/marketplace.json 파일을 읽고, 각 항목이 플러그인이 됩니다.",
+        "description": "저장소에서 추가합니다. Perxain는 .claude-plugin/marketplace.json 파일을 읽고, 각 항목이 플러그인이 됩니다.",
         "confirmTitle": "마켓플레이스 확인",
         "confirmDescription": "원하는 소스와 플러그인이 맞는지 확인한 후 마켓플레이스를 추가하세요.",
         "repository": {
@@ -17604,7 +17604,7 @@
           "title": "기본 액세스",
           "description": "이 마켓플레이스의 각 플러그인에 대한 설치 설정입니다. 나중에 개별 플러그인에 대해 변경할 수 있습니다."
         },
-        "privateNote": "Onyx는 GitHub 연결로 비공개 저장소를 읽습니다. 비공개 저장소를 추가하기 전에 통합에서 GitHub를 연결하세요.",
+        "privateNote": "Perxain는 GitHub 연결로 비공개 저장소를 읽습니다. 비공개 저장소를 추가하기 전에 통합에서 GitHub를 연결하세요.",
         "continue": "계속",
         "previewing": "읽는 중…",
         "back": "뒤로",
@@ -17647,7 +17647,7 @@
       "page": {
         "title": "마켓플레이스",
         "description": "플러그인을 게시하는 GitHub 저장소입니다. 동기화하면 최신 플러그인을 가져옵니다.",
-        "descriptionWithLibraries": "플러그인이 오는 곳입니다. 조직 라이브러리, 구성원, GitHub 마켓플레이스, Onyx가 있습니다."
+        "descriptionWithLibraries": "플러그인이 오는 곳입니다. 조직 라이브러리, 구성원, GitHub 마켓플레이스, Perxain가 있습니다."
       },
       "attention": {
         "failedTitle": "{name}의 마지막 동기화에 실패했습니다"
@@ -17664,12 +17664,12 @@
       "replaceLogin": {
         "label": "로그인 교체",
         "description": "사용자 본인으로 저장소를 동기화합니다. GitHub 연결이 있으면 그 연결을 사용합니다.",
-        "done": "이제 Onyx가 {name}을(를) 사용자 본인으로 동기화합니다.",
-        "doneWithoutGithub": "이제 Onyx가 {name}을(를) 사용자 계정으로 동기화하지만 GitHub가 연결되어 있지 않습니다. Onyx는 공개 저장소만 읽을 수 있습니다. 통합에서 GitHub를 연결하세요.",
+        "done": "이제 Perxain가 {name}을(를) 사용자 본인으로 동기화합니다.",
+        "doneWithoutGithub": "이제 Perxain가 {name}을(를) 사용자 계정으로 동기화하지만 GitHub가 연결되어 있지 않습니다. Perxain는 공개 저장소만 읽을 수 있습니다. 통합에서 GitHub를 연결하세요.",
         "failed": "로그인을 교체할 수 없습니다.",
         "confirmTitle": "{name}의 로그인을 교체할까요?",
-        "confirmDescription": "Onyx는 이 마켓플레이스를 {email}(으)로 동기화합니다. 계속하면 Onyx가 사용자 본인으로 동기화합니다. GitHub 연결이 있으면 Onyx가 그 연결을 사용합니다.",
-        "confirmDescriptionNoLogin": "계속하면 Onyx가 이 마켓플레이스를 사용자 본인으로 동기화합니다. GitHub 연결이 있으면 Onyx가 그 연결을 사용합니다."
+        "confirmDescription": "Perxain는 이 마켓플레이스를 {email}(으)로 동기화합니다. 계속하면 Perxain가 사용자 본인으로 동기화합니다. GitHub 연결이 있으면 Perxain가 그 연결을 사용합니다.",
+        "confirmDescriptionNoLogin": "계속하면 Perxain가 이 마켓플레이스를 사용자 본인으로 동기화합니다. GitHub 연결이 있으면 Perxain가 그 연결을 사용합니다."
       },
       "remove": {
         "label": "삭제",
@@ -17698,9 +17698,9 @@
       },
       "readOnly": "관리자가 이 마켓플레이스를 관리합니다.",
       "reason": {
-        "skills_and_mcp_only": "Onyx는 스킬과 MCP 서버만 실행합니다.",
+        "skills_and_mcp_only": "Perxain는 스킬과 MCP 서버만 실행합니다.",
         "sync_limit": "이번 동기화는 이 플러그인에 도달하기 전에 크기 또는 시간 제한에 도달했습니다. 이 플러그인을 추가하거나 업데이트하려면 다시 동기화하세요.",
-        "unusedParts": "{parts}이(가) 포함되어 있으며, Onyx는 아직 이를 실행하지 않습니다."
+        "unusedParts": "{parts}이(가) 포함되어 있으며, Perxain는 아직 이를 실행하지 않습니다."
       },
       "errors": {
         "rateLimited": "GitHub API 사용 한도에 도달했습니다. 몇 분 후에 다시 시도하세요. 한도를 늘리려면 GitHub를 연결하세요.",
@@ -17721,7 +17721,7 @@
       "copyLink": "GitHub 링크 복사",
       "library": {
         "uploadOnly": "업로드 전용",
-        "managedByOnyx": "Onyx가 관리"
+        "managedByOnyx": "Perxain가 관리"
       },
       "viewPlugins": {
         "label": "플러그인에서 보기",
@@ -17759,7 +17759,7 @@
     },
     "hooks": {
       "label": "훅",
-      "intro": "플러그인이 켜져 있는 동안 훅은 샌드박스에서 명령을 실행하거나 도구 인수를 설정합니다. Onyx는 실행으로 표시된 훅을 실행하고 나머지는 건너뜁니다.",
+      "intro": "플러그인이 켜져 있는 동안 훅은 샌드박스에서 명령을 실행하거나 도구 인수를 설정합니다. Perxain는 실행으로 표시된 훅을 실행하고 나머지는 건너뜁니다.",
       "columns": {
         "event": "이벤트",
         "command": "명령",
@@ -17808,7 +17808,7 @@
     "requiredGate": {
       "title": "업무 도구 연결",
       "description": "관리자가 이 통합을 필수로 지정했습니다. 계속하려면 각각 연결하세요.",
-      "adminDescription": "Onyx를 사용하려면 먼저 이 연동을 연결해야 합니다. 필수 연동을 변경하려면 관리자 패널을 여세요.",
+      "adminDescription": "Perxain를 사용하려면 먼저 이 연동을 연결해야 합니다. 필수 연동을 변경하려면 관리자 패널을 여세요.",
       "adminPanel": "관리자 패널 열기",
       "progress": "{total}개 중 {connected}개 연결됨",
       "continue": "계속",
@@ -17823,17 +17823,17 @@
       "none": "로그인 필요 없음",
       "yourKey": {
         "label": "내 키",
-        "tooltip": "Onyx가 내 키로 서비스를 호출하므로 내 키가 허용하는 작업만 할 수 있습니다"
+        "tooltip": "Perxain가 내 키로 서비스를 호출하므로 내 키가 허용하는 작업만 할 수 있습니다"
       },
       "yourAccount": {
         "label": "내 계정",
-        "tooltip": "Onyx가 내 계정으로 서비스를 호출하므로 내가 할 수 있는 작업만 할 수 있습니다"
+        "tooltip": "Perxain가 내 계정으로 서비스를 호출하므로 내가 할 수 있는 작업만 할 수 있습니다"
       }
     },
     "state": {
       "member": "{state, select, not_available {사용할 수 없음} not_connected {연결 안 됨} connected {연결됨} other {알 수 없음}}",
       "admin": "{state, select, needs_setup {설정 필요} needs_reconnect {다시 연결 필요} off {제한됨} available {사용 가능} required {필수} other {알 수 없음}}",
-      "memberReason": "{reason, select, not_set_up {관리자에게 설정을 요청하세요.} no_access {관리자에게 액세스를 요청하세요.} organization_not_connected {관리자에게 수정을 요청하세요.} sign_in_expired {로그인이 만료되었습니다.} sign_in_revoked {로그인이 취소되었습니다.} sign_in_settings_changed {로그인 설정이 변경되었습니다.} needs_more_access {더 많은 액세스를 주려면 다시 연결하세요.} onyx_login_unavailable {이 통합은 싱글 사인온을 사용합니다. 사용하려면 Onyx에서 로그아웃한 후 SSO로 다시 로그인하세요.} not_supported {Onyx는 이 서버를 사용할 수 없습니다.} product_off {이 플러그인이 사용하는 제품이 꺼져 있습니다.} other {}}",
+      "memberReason": "{reason, select, not_set_up {관리자에게 설정을 요청하세요.} no_access {관리자에게 액세스를 요청하세요.} organization_not_connected {관리자에게 수정을 요청하세요.} sign_in_expired {로그인이 만료되었습니다.} sign_in_revoked {로그인이 취소되었습니다.} sign_in_settings_changed {로그인 설정이 변경되었습니다.} needs_more_access {더 많은 액세스를 주려면 다시 연결하세요.} onyx_login_unavailable {이 통합은 싱글 사인온을 사용합니다. 사용하려면 Perxain에서 로그아웃한 후 SSO로 다시 로그인하세요.} not_supported {Perxain는 이 서버를 사용할 수 없습니다.} product_off {이 플러그인이 사용하는 제품이 꺼져 있습니다.} other {}}",
       "adminReason": "{reason, select, not_set_up {설정을 완료하세요.} missing_client {OAuth 클라이언트 ID와 시크릿을 추가하세요.} missing_header_template {헤더 템플릿을 추가하세요.} organization_not_connected {조직 계정을 연결하세요.} needs_own_client {자체 OAuth 앱이 필요합니다.} tools_not_loaded {도구는 첫 로그인 후에 로드됩니다.} other {}}",
       "reconnectReason": "{method, select, api_key {서비스가 키를 거부했습니다. 다시 연결하세요.} other {서비스가 로그인을 거부했습니다. 다시 연결하세요.}}"
     }
@@ -17874,7 +17874,7 @@
       "description": "어시스턴트에게 특정 작업을 수행하는 방법을 알려 주는 지침입니다.",
       "search": "스킬 검색",
       "partlySupported": "일부 지원",
-      "partlySupportedTooltip": "Onyx에서 사용하지 않음: {parts}. 스킬은 작동합니다.",
+      "partlySupportedTooltip": "Perxain에서 사용하지 않음: {parts}. 스킬은 작동합니다.",
       "item": "스킬"
     },
     "integrations": {
@@ -17974,7 +17974,7 @@
         "removeFile": "{name} 제거",
         "editorLabel": "SKILL.md",
         "addedFile": "버전 저장을 누르면 이 파일이 스킬에 추가됩니다.",
-        "notText": "Onyx는 1MB 이하의 텍스트 파일만 표시합니다. 이 파일은 스킬의 일부입니다.",
+        "notText": "Perxain는 1MB 이하의 텍스트 파일만 표시합니다. 이 파일은 스킬의 일부입니다.",
         "fileLoadFailed": "이 파일을 불러올 수 없습니다.",
         "truncated": "처음 {count, number}줄을 표시합니다.",
         "errors": {
@@ -18035,7 +18035,7 @@
           "yours": "{tab, select, skills {내 스킬} integrations {내 통합} other {내 플러그인}}",
           "organization": "조직에서",
           "marketplaces": "내 마켓플레이스에서",
-          "onyx": "Onyx에서"
+          "onyx": "Perxain에서"
         },
         "active": "활성",
         "notActive": "비활성",
@@ -18047,7 +18047,7 @@
           "organization": "조직에서",
           "marketplace": "{name}에서",
           "sharedBy": "{name}님이 공유함",
-          "onyx": "Onyx에서"
+          "onyx": "Perxain에서"
         },
         "notes": {
           "off": "꺼짐",
@@ -18084,10 +18084,10 @@
       "upload": "구성원이 만든 항목",
       "label": "마켓플레이스로 필터링",
       "organizationAll": "전체",
-      "builtin": "Onyx 라이브러리",
+      "builtin": "Perxain 라이브러리",
       "libraryDescription": "조직에 게시된 스킬과 플러그인입니다.",
       "uploadDescription": "구성원이 만들거나 업로드한 비공개 스킬과 플러그인입니다.",
-      "builtinDescription": "Onyx에서 제공하는 스킬과 플러그인입니다."
+      "builtinDescription": "Perxain에서 제공하는 스킬과 플러그인입니다."
     },
     "builtinNames": {
       "pptx": "프레젠테이션"
@@ -18137,7 +18137,7 @@
         "runFailed": "실행을 시작하지 못했습니다.",
         "runInProgress": "\"{name}\"은(는) 이미 실행 중입니다. 끝난 후 다시 실행하세요.",
         "runInProgressTitle": "이미 실행 중입니다",
-        "runUnconfirmed": "Onyx에서 \"{name}\" 실행이 시작되었는지 확인할 수 없습니다. 다시 실행하기 전에 실행 기록을 확인하세요.",
+        "runUnconfirmed": "Perxain에서 \"{name}\" 실행이 시작되었는지 확인할 수 없습니다. 다시 실행하기 전에 실행 기록을 확인하세요.",
         "runUnconfirmedTitle": "실행을 확인할 수 없음",
         "viewRun": "실행 보기",
         "resumed": "자동화를 재개했습니다.",
@@ -18228,7 +18228,7 @@
         "updatedAndRun": "자동화를 업데이트했습니다. 실행을 시작했습니다.",
         "updatedRunInProgress": "이미 실행 중이므로 새 실행을 시작하지 않았습니다.",
         "updatedRunFailed": "자동화를 업데이트했지만 실행이 시작되지 않았습니다.",
-        "updatedRunUnconfirmed": "Onyx에서 실행이 시작되었는지 확인할 수 없습니다. 다시 실행하기 전에 실행 기록을 확인하세요.",
+        "updatedRunUnconfirmed": "Perxain에서 실행이 시작되었는지 확인할 수 없습니다. 다시 실행하기 전에 실행 기록을 확인하세요.",
         "saveFailed": "자동화를 저장하지 못했습니다."
       },
       "fields": {
@@ -18557,5 +18557,48 @@
     },
     "adminBlocked": "{count, plural, other {작업 #개가 관리자에 의해 차단되었습니다.}}",
     "taskPolicyCountsOffInChats": "허용 {allow} ·확인 {ask} · 차단 {blocked} · 채팅에서 꺼짐"
+  },
+  "landing": {
+    "nav": {
+      "signIn": "로그인",
+      "createAccount": "계정 만들기"
+    },
+    "hero": {
+      "eyebrow": "팀이 끝내야 할 일을 중심으로 만들었습니다",
+      "title": "일에서 시작해, 결과로 끝내세요.",
+      "subtitle": "팀이 이루려는 일을 설명하세요. 파일을 가져오고 모델을 고르면, 요청에서 결과까지 하나의 워크스페이스에서 이어집니다.",
+      "cta": "시작하기",
+      "secondaryCta": "로그인"
+    },
+    "mock": {
+      "question": "경영진을 위한 주간 업데이트를 준비해 줘.",
+      "answer": "초안입니다. 진행 상황, 위험 요소, 이번 주에 필요한 세 가지 결정을 담았습니다."
+    },
+    "cta": {
+      "title": "다음 일은 무엇인가요?",
+      "button": "계정 만들기"
+    },
+    "footer": {
+      "copyright": "© {year} {appName}"
+    },
+    "jobs": {
+      "heading": "오늘 팀이 끝낼 수 있는 일",
+      "update": {
+        "title": "주간 업데이트 준비",
+        "description": "메모와 파일을 경영진이 1분 안에 읽을 수 있는 명확한 요약으로 모읍니다."
+      },
+      "reply": {
+        "title": "고객 질문에 답하기",
+        "description": "첨부한 문서를 바탕으로 정확한 답변 초안을 작성합니다."
+      },
+      "onboard": {
+        "title": "새 팀원 온보딩",
+        "description": "가이드를 새 팀원이 따라갈 수 있는 간단한 계획으로 바꿉니다."
+      },
+      "review": {
+        "title": "문서 검토",
+        "description": "문서를 올리고 결정 전에 살펴볼 부분을 물어보세요."
+      }
+    }
   }
 }

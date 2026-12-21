@@ -20,7 +20,7 @@ describe("the Usage page", () => {
     render(<UsagePage />);
 
     expect(
-      screen.getByText("Onyx pays for the playground's models")
+      screen.getByText("Perxain pays for the playground's models")
     ).toBeInTheDocument();
   });
 
@@ -29,7 +29,7 @@ describe("the Usage page", () => {
     render(<UsagePage />);
 
     expect(
-      screen.queryByText("Onyx pays for the playground's models")
+      screen.queryByText("Perxain pays for the playground's models")
     ).not.toBeInTheDocument();
   });
 });

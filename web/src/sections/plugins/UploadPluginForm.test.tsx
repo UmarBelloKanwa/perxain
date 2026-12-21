@@ -154,7 +154,7 @@ test("a plugin zip shows the preview and Save as a new plugin asks for a free na
   const user = await choose(zip("review-kit.zip"));
 
   expect(
-    await screen.findByText("Updates review-kit to Onyx version 3")
+    await screen.findByText("Updates review-kit to Perxain version 3")
   ).toBeInTheDocument();
   // Only an admin adds an integration, so a member reads Not available.
   expect(screen.getByText("Not available")).toBeInTheDocument();
@@ -329,7 +329,7 @@ test("a plugin saved off says the save turns on no integrations", async () => {
   ).toBeInTheDocument();
 });
 
-test("a plugin with hooks lists each hook and why Onyx skips one", async () => {
+test("a plugin with hooks lists each hook and why Perxain skips one", async () => {
   mockFetch({
     "/api/integrations": [],
     "POST /api/plugins/upload/inspect": () =>
@@ -354,7 +354,7 @@ test("a plugin with hooks lists each hook and why Onyx skips one", async () => {
             arguments: null,
             timeout_seconds: null,
             block_on_failure: false,
-            unsupported_reason: "Onyx does not run Notification hooks yet.",
+            unsupported_reason: "Perxain does not run Notification hooks yet.",
             supported: false,
           },
         ],
@@ -371,18 +371,18 @@ test("a plugin with hooks lists each hook and why Onyx skips one", async () => {
   expect(screen.getByText("Runs")).toBeInTheDocument();
   expect(screen.getByText("Skipped")).toBeInTheDocument();
   expect(
-    screen.getByText("Onyx does not run Notification hooks yet.")
+    screen.getByText("Perxain does not run Notification hooks yet.")
   ).toBeInTheDocument();
 });
 
-test("the preview lists what Onyx skips as plain muted text", async () => {
+test("the preview lists what Perxain skips as plain muted text", async () => {
   const skillWarning =
-    "The folder skills/rev holds the skill 'review'. Onyx uses the name 'review'.";
+    "The folder skills/rev holds the skill 'review'. Perxain uses the name 'review'.";
   const commandsWarning =
-    "Onyx skips 13 commands that use the plugin's files through CLAUDE_PLUGIN_ROOT, because Onyx does not give commands those files: modernize, modernize-assess.";
+    "Perxain skips 13 commands that use the plugin's files through CLAUDE_PLUGIN_ROOT, because Perxain does not give commands those files: modernize, modernize-assess.";
   // The server can give one sentence two times.
   const repeatedWarning =
-    "Onyx skips a 'skills' value that is not a folder path.";
+    "Perxain skips a 'skills' value that is not a folder path.";
   mockFetch({
     "/api/integrations": [],
     "POST /api/plugins/upload/inspect": () =>
@@ -434,7 +434,7 @@ test("a zip with the files of the current version says it changes nothing", asyn
 
   expect(
     await screen.findByText(
-      "No changes. review-kit is already at Onyx version 2."
+      "No changes. review-kit is already at Perxain version 2."
     )
   ).toBeInTheDocument();
   expect(screen.queryByText(/Updates review-kit/)).not.toBeInTheDocument();

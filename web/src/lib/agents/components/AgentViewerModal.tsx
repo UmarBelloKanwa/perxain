@@ -136,7 +136,7 @@ export function AgentViewerModal({ agent, onClose }: AgentViewerModalProps) {
             <Content
               font="main-ui-body"
               icon={SvgUser}
-              title={agent.owner?.email ?? "Onyx"}
+              title={agent.owner?.email ?? "Perxain"}
               titleColor="text-03"
               width="fit"
             />

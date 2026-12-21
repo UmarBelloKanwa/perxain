@@ -223,10 +223,11 @@ test("a row that only an admin can fix says why once", () => {
   expect(screen.getAllByText("Ask your admin to set this up.")).toHaveLength(1);
 });
 
-test("a row that only a new Onyx sign-in fixes says to sign in with SSO, as an error", () => {
-  const reason = "Sign in to Onyx with single sign-on to use this integration.";
+test("a row that only a new Perxain sign-in fixes says to sign in with SSO, as an error", () => {
+  const reason =
+    "Sign in to Perxain with single sign-on to use this integration.";
   const sso =
-    "This integration uses your single sign-on. Sign out of Onyx and sign in again with SSO to use it.";
+    "This integration uses your single sign-on. Sign out of Perxain and sign in again with SSO to use it.";
   render(
     <IntegrationConnectModal
       integrations={[

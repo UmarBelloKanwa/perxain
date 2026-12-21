@@ -9,23 +9,23 @@
       "type": "color"
     },
     "text-05": {
-      "value": "{alpha-grey-00-95}",
+      "value": "{char-ink-05}",
       "type": "color"
     },
     "text-04": {
-      "value": "{alpha-grey-00-85}",
+      "value": "{char-ink-04}",
       "type": "color"
     },
     "text-03": {
-      "value": "{alpha-grey-00-60}",
+      "value": "{char-ink-03}",
       "type": "color"
     },
     "text-02": {
-      "value": "{alpha-grey-00-45}",
+      "value": "{char-ink-02}",
       "type": "color"
     },
     "text-01": {
-      "value": "{alpha-grey-00-20}",
+      "value": "{char-ink-01}",
       "type": "color"
     },
     "text-inverted-01": {
@@ -65,23 +65,23 @@
       "type": "color"
     },
     "background-neutral-00": {
-      "value": "{grey-100}",
+      "value": "{char-00}",
       "type": "color"
     },
     "background-neutral-01": {
-      "value": "{grey-90}",
+      "value": "{char-01}",
       "type": "color"
     },
     "background-neutral-02": {
-      "value": "{grey-85}",
+      "value": "{char-02}",
       "type": "color"
     },
     "background-neutral-03": {
-      "value": "{grey-80}",
+      "value": "{char-03}",
       "type": "color"
     },
     "background-neutral-04": {
-      "value": "{grey-75}",
+      "value": "{char-04}",
       "type": "color"
     },
     "background-neutral-inverted-04": {
@@ -117,23 +117,23 @@
       "type": "color"
     },
     "background-tint-00": {
-      "value": "{grey-100}",
+      "value": "{char-00}",
       "type": "color"
     },
     "background-tint-01": {
-      "value": "{tint-95}",
+      "value": "{char-00}",
       "type": "color"
     },
     "background-tint-02": {
-      "value": "{tint-90}",
+      "value": "{char-01}",
       "type": "color"
     },
     "background-tint-03": {
-      "value": "{tint-85}",
+      "value": "{char-02}",
       "type": "color"
     },
     "background-tint-04": {
-      "value": "{tint-80}",
+      "value": "{char-03}",
       "type": "color"
     },
     "background-tint-inverted-04": {
@@ -165,23 +165,23 @@
       "type": "color"
     },
     "border-01": {
-      "value": "{grey-80}",
+      "value": "{char-border-01}",
       "type": "color"
     },
     "border-02": {
-      "value": "{grey-60}",
+      "value": "{char-border-02}",
       "type": "color"
     },
     "border-03": {
-      "value": "{grey-50}",
+      "value": "{char-border-03}",
       "type": "color"
     },
     "border-04": {
-      "value": "{grey-30}",
+      "value": "{char-border-04}",
       "type": "color"
     },
     "border-05": {
-      "value": "{grey-00}",
+      "value": "{char-border-05}",
       "type": "color"
     },
     "border-inverted-05": {
@@ -205,15 +205,15 @@
       "type": "color"
     },
     "theme-primary-06": {
-      "value": "{onyx-chrome-00}",
+      "value": "{perxain-ember-40}",
       "type": "color"
     },
     "theme-primary-05": {
-      "value": "{onyx-chrome-10}",
+      "value": "{perxain-ember-35}",
       "type": "color"
     },
     "theme-primary-04": {
-      "value": "{onyx-chrome-20}",
+      "value": "{perxain-ember-30}",
       "type": "color"
     },
     "theme-primary-foreground": {

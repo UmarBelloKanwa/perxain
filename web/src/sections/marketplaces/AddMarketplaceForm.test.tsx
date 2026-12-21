@@ -160,7 +160,7 @@ test("a failed read shows its reason and cannot be added", async () => {
   );
   const user = await resolveSource();
 
-  const alert = screen.getByText("Onyx cannot read this marketplace");
+  const alert = screen.getByText("Perxain cannot read this marketplace");
   expect(alert).toBeInTheDocument();
   expect(
     screen.getByText("No .claude-plugin/marketplace.json in catalog.")
@@ -342,7 +342,7 @@ test("a sync limit reason and a not yet supported plugin show their copy", async
           ...entry,
           key: "command-kit",
           status: "not_supported" as const,
-          reason: "Onyx runs only skills and MCP servers.",
+          reason: "Perxain runs only skills and MCP servers.",
           reason_code: "skills_and_mcp_only" as const,
           unused_parts: ["commands" as const, "agents" as const],
         },
@@ -366,7 +366,7 @@ test("a sync limit reason and a not yet supported plugin show their copy", async
   expect(screen.getByText("Not yet supported")).toBeInTheDocument();
   expect(
     screen.getByText(
-      "Contains Commands and Agents, which Onyx doesn't run yet."
+      "Contains Commands and Agents, which Perxain doesn't run yet."
     )
   ).toBeInTheDocument();
 });

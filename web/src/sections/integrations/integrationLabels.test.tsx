@@ -25,7 +25,7 @@ const MEMBER_REASONS: [IntegrationStateReason, string][] = [
   ["needs_more_access", "Connect again to give more access."],
   [
     "onyx_login_unavailable",
-    "This integration uses your single sign-on. Sign out of Onyx and sign in again with SSO to use it.",
+    "This integration uses your single sign-on. Sign out of Perxain and sign in again with SSO to use it.",
   ],
 ];
 
@@ -43,7 +43,7 @@ describe("useIntegrationStateCopy", () => {
     }
   );
 
-  it("shows only an Onyx login that does not work in the error color", () => {
+  it("shows only an Perxain login that does not work in the error color", () => {
     const copy = stateCopy();
     expect(copy.memberReasonColor("onyx_login_unavailable")).toBe(
       "status-error-05"
@@ -192,7 +192,7 @@ describe("useIntegrationLabels", () => {
     ["individual", "oauth2", "OAuth · each user signs in"],
     ["shared", "oauth2", "OAuth · one account for the organization"],
     ["shared", "client_credentials", "OAuth · machine to machine"],
-    ["individual", "onyx_login", "Pass-through (Onyx login)"],
+    ["individual", "onyx_login", "Pass-through (Perxain login)"],
   ] as const)(
     "names a %s %s sign-in by its intent",
     (authMode, authMethod, label) => {

@@ -450,7 +450,7 @@ test("Replace login names no login when it is gone or is the user", async () => 
     await screen.findByRole("menuitem", { name: /Replace login/ })
   );
   expect(await screen.findByRole("dialog")).toHaveAccessibleDescription(
-    /^If you continue, Onyx syncs this marketplace as you\./
+    /^If you continue, Perxain syncs this marketplace as you\./
   );
 });
 
@@ -499,7 +499,7 @@ test("with the libraries, the table lists each source of plugins with its count 
     within(within(table).getByText(name).closest("tr") ?? table)
       .getAllByRole("cell")
       .map((cell) => cell.textContent);
-  // The members' uploads are private, and Onyx's plugins are always on.
+  // The members' uploads are private, and Perxain's plugins are always on.
   expect(cells("Organization library").slice(1, 4)).toEqual([
     "4 plugins",
     "On by default",
@@ -515,10 +515,10 @@ test("with the libraries, the table lists each source of plugins with its count 
     "Required",
     "Synced",
   ]);
-  expect(cells("Onyx library").slice(1, 4)).toEqual([
+  expect(cells("Perxain library").slice(1, 4)).toEqual([
     "3 plugins",
     "",
-    "Managed by Onyx",
+    "Managed by Perxain",
   ]);
   expect(
     within(table)
@@ -529,7 +529,7 @@ test("with the libraries, the table lists each source of plugins with its count 
     expect.stringMatching(/^Organization library/),
     expect.stringMatching(/^Made by members/),
     expect.stringMatching(/^acme\/plugins/),
-    expect.stringMatching(/^Onyx library/),
+    expect.stringMatching(/^Perxain library/),
   ]);
 });
 
@@ -566,7 +566,7 @@ test("View in Plugins opens the Plugins table on the plugins of one marketplace"
   await view("Organization library");
   await view("acme/plugins");
   await actor.click(
-    screen.getByRole("row", { name: "View the plugins of Onyx library" })
+    screen.getByRole("row", { name: "View the plugins of Perxain library" })
   );
   expect(onViewPlugins.mock.calls).toEqual([
     ["library"],

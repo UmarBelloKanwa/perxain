@@ -328,7 +328,7 @@ it("says that the run is not confirmed when Run once gets no answer", async () =
   await waitFor(() =>
     expect(warning).toHaveBeenCalledWith("Run not confirmed", {
       description:
-        'Onyx could not confirm that the run of "Digest" started. Check the run history before you run it again.',
+        'Perxain could not confirm that the run of "Digest" started. Check the run history before you run it again.',
     })
   );
   expect(error).not.toHaveBeenCalled();

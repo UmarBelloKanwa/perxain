@@ -75,7 +75,7 @@ describe("rate-limit error banner", () => {
     renderPlaygroundLimit();
 
     expect(
-      screen.getByText("This is a playground limit. Your own Onyx has none.")
+      screen.getByText("This is a playground limit. Your own Perxain has none.")
     ).toBeInTheDocument();
     screen.getByRole("button", { name: "Talk to sales" }).click();
     expect(mockOpenPanel).toHaveBeenCalled();
@@ -89,7 +89,7 @@ describe("rate-limit error banner", () => {
 
     expect(
       screen.getByText(
-        "This is a playground limit. Your own Onyx has none. Contact your admin."
+        "This is a playground limit. Your own Perxain has none. Contact your admin."
       )
     ).toBeInTheDocument();
     expect(screen.queryByRole("button", { name: "Talk to sales" })).toBeNull();

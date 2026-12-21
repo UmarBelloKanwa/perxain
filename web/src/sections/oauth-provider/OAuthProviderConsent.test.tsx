@@ -15,13 +15,13 @@ jest.mock("@/lib/oauth-provider/api", () => ({
 const submit = jest.mocked(submitOAuthProviderConsent);
 const requestId = "a".repeat(43);
 const details = {
-  client_name: "Onyx test client",
+  client_name: "Perxain test client",
   registration: "dynamic_registration",
   verified: false,
   redirect_host: "127.0.0.1",
   client_id_host: null,
   account_email: "user@example.com",
-  workspace_name: "Onyx workspace",
+  workspace_name: "Perxain workspace",
   scopes: ["read:search"],
   csrf_token: "c".repeat(43),
 };
@@ -44,7 +44,7 @@ test.each(["allow", "deny"] as const)(
     render(<OAuthProviderConsent requestId={requestId} userId="owner" />);
 
     await screen.findByText(
-      "Allow the unverified app Onyx test client to search Onyx?"
+      "Allow the unverified app Perxain test client to search Perxain?"
     );
     expect(submit).not.toHaveBeenCalled();
     await user.click(
@@ -117,7 +117,7 @@ test("renders client-supplied names as text", async () => {
   );
 
   await screen.findByText(
-    "Allow the unverified app <img src=x onerror=alert(1)> to search Onyx?"
+    "Allow the unverified app <img src=x onerror=alert(1)> to search Perxain?"
   );
   expect(container.querySelector("img")).toBeNull();
 });
@@ -144,10 +144,10 @@ test.each([
     render(<OAuthProviderConsent requestId={requestId} userId="owner" />);
 
     await screen.findByText(
-      `Allow the unverified app ${consent.client_name} to search Onyx?`
+      `Allow the unverified app ${consent.client_name} to search Perxain?`
     );
     expect(
-      screen.getByText("This app is not verified by Onyx")
+      screen.getByText("This app is not verified by Perxain")
     ).toBeInTheDocument();
     expect(
       screen.getByText("Only allow it if you started this connection yourself.")

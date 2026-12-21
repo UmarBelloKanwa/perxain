@@ -12,9 +12,9 @@ jest.mock("@/lib/permissions/hooks", () => ({
 }));
 
 const SHARED_COMMANDS_WARNING =
-  "Onyx skips 13 commands that use the plugin's files through CLAUDE_PLUGIN_ROOT, because Onyx does not give commands those files: modernize, modernize-assess.";
+  "Perxain skips 13 commands that use the plugin's files through CLAUDE_PLUGIN_ROOT, because Perxain does not give commands those files: modernize, modernize-assess.";
 const HOOK_WARNING =
-  "Onyx skips the hook file hooks/extra.json. It is not valid JSON.";
+  "Perxain skips the hook file hooks/extra.json. It is not valid JSON.";
 
 function entry(
   key: string,
@@ -57,7 +57,7 @@ function mixedPreview() {
       entry("plain-kit", { description: "A plugin that the sync reads." }),
       entry("agent-kit", {
         status: "not_supported",
-        reason: "Onyx runs only skills and MCP servers.",
+        reason: "Perxain runs only skills and MCP servers.",
         reason_code: "skills_and_mcp_only",
         unused_parts: ["agents"],
       }),
@@ -162,7 +162,7 @@ test("the table starts on the plugins that the heading counts", async () => {
   expect(broken.getByText("Cannot install")).toBeInTheDocument();
   const agent = within(rowOf("agent-kit"));
   expect(
-    agent.getByText("Contains Agents, which Onyx doesn't run yet.")
+    agent.getByText("Contains Agents, which Perxain doesn't run yet.")
   ).toBeInTheDocument();
   expect(agent.getByText("Not yet supported")).toBeInTheDocument();
 
@@ -266,7 +266,7 @@ test("a row opens the plugin's skills, integrations and skipped parts", async ()
   // The list only reads: it offers no control to connect or set up.
   expect(within(needs).queryByRole("button")).not.toBeInTheDocument();
 
-  expect(within(dialog).getByText("Skipped by Onyx")).toBeInTheDocument();
+  expect(within(dialog).getByText("Skipped by Perxain")).toBeInTheDocument();
   for (const warning of [SHARED_COMMANDS_WARNING, HOOK_WARNING]) {
     const line = within(dialog).getByText(warning);
     expect(line).toHaveClass("text-text-03");
@@ -288,7 +288,9 @@ test("a plugin from another repository opens with its source line", async () => 
 
   const dialog = await screen.findByRole("dialog");
   expect(within(dialog).getByText("From other/remote-kit")).toBeInTheDocument();
-  expect(within(dialog).queryByText("Skipped by Onyx")).not.toBeInTheDocument();
+  expect(
+    within(dialog).queryByText("Skipped by Perxain")
+  ).not.toBeInTheDocument();
 });
 
 test("a row with nothing more to show does not open", async () => {
@@ -316,7 +318,7 @@ test("a failed preview shows the reason and no table", () => {
   );
 
   expect(
-    screen.getByText("Onyx cannot read this marketplace")
+    screen.getByText("Perxain cannot read this marketplace")
   ).toBeInTheDocument();
   expect(screen.queryByRole("table")).not.toBeInTheDocument();
 });

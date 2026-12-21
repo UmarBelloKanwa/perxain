@@ -245,7 +245,7 @@ describe("auth error page", () => {
     render(<Page />);
 
     expect(await screen.findByText(text)).toBeInTheDocument();
-    expect(screen.getByText("Onyx Playground")).toBeInTheDocument();
+    expect(screen.getByText("Perxain Playground")).toBeInTheDocument();
     expect(
       screen.getByRole("link", { name: "Return to Login Page" })
     ).toHaveAttribute("href", "/auth/login?autoRedirectToSso=false");

@@ -285,10 +285,10 @@ test("Connect in place looks like the link to the page", async () => {
   expect(button).toEqual(link);
 });
 
-test("an Onyx login without a working Onyx sign-in says to sign in with SSO, as an error, with no Connect", async () => {
+test("an Perxain login without a working Perxain sign-in says to sign in with SSO, as an error, with no Connect", async () => {
   mockRealButton.current = true;
   const serverReason =
-    "Sign in to Onyx with single sign-on to use this integration.";
+    "Sign in to Perxain with single sign-on to use this integration.";
   const fetchMock = jest.spyOn(global, "fetch").mockImplementation(
     async () =>
       new Response(
@@ -321,7 +321,7 @@ test("an Onyx login without a working Onyx sign-in says to sign in with SSO, as 
 
   expect(
     await screen.findByText(
-      "This integration uses your single sign-on. Sign out of Onyx and sign in again with SSO to use it."
+      "This integration uses your single sign-on. Sign out of Perxain and sign in again with SSO to use it."
     )
   ).toHaveClass("text-status-error-05");
   expect(screen.queryByText(serverReason)).not.toBeInTheDocument();
