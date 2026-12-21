@@ -18564,40 +18564,40 @@
       "createAccount": "Create account"
     },
     "hero": {
-      "eyebrow": "Built around the jobs your team needs done",
-      "title": "Start with the job. Finish with the work.",
-      "subtitle": "Describe what your team is trying to get done. Bring your files, choose a model, and go from request to result in one workspace.",
+      "eyebrow": "For the moment the work is due",
+      "title": "When the work is due, get it done.",
+      "subtitle": "Tell Perxain the situation you are in and the result you need. It works from your own files and gets you to a finished result.",
       "cta": "Get started",
       "secondaryCta": "Sign in"
     },
     "mock": {
-      "question": "Prepare the weekly update for the leadership team.",
-      "answer": "Here is a draft. It covers progress, risks and the three decisions we need this week."
+      "question": "The weekly update is due today. I want a one-page summary from our notes, so I can send it to leadership.",
+      "answer": "Here is your draft. It covers progress, risks and the three decisions leadership needs this week."
     },
     "cta": {
-      "title": "What job is next?",
+      "title": "When the next job lands, be ready.",
       "button": "Create your account"
     },
     "footer": {
       "copyright": "© {year} {appName}"
     },
     "jobs": {
-      "heading": "Jobs your team can get done today",
+      "heading": "The jobs teams bring to Perxain",
       "update": {
-        "title": "Prepare the weekly update",
-        "description": "Pull notes and files into one clear summary that leaders can read in a minute."
+        "title": "When the weekly update is due",
+        "description": "I want to turn scattered notes into one clear summary, so I can send it in minutes and leaders can decide."
       },
       "reply": {
-        "title": "Answer a customer question",
-        "description": "Draft an accurate reply from the documents you attach."
+        "title": "When a customer asks a hard question",
+        "description": "I want an accurate reply drawn from our documents, so I can answer fast and be sure it is right."
       },
       "onboard": {
-        "title": "Onboard a new teammate",
-        "description": "Turn your guides into a simple plan that a new hire can follow."
+        "title": "When a new teammate starts",
+        "description": "I want our guides turned into a simple first-week plan, so I can help them contribute sooner."
       },
       "review": {
-        "title": "Review a document",
-        "description": "Upload it, then ask what needs attention before you decide."
+        "title": "When a long document needs a decision",
+        "description": "I want to know what needs attention, so I can decide without reading every page."
       }
     }
   }

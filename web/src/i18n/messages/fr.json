@@ -18564,40 +18564,40 @@
       "createAccount": "Créer un compte"
     },
     "hero": {
-      "eyebrow": "Conçu pour les tâches que votre équipe doit accomplir",
-      "title": "Partez de la tâche. Terminez par le résultat.",
-      "subtitle": "Décrivez ce que votre équipe veut accomplir. Apportez vos fichiers, choisissez un modèle et passez de la demande au résultat dans un seul espace.",
+      "eyebrow": "Pour le moment où le travail est dû",
+      "title": "Quand le travail est dû, terminez-le.",
+      "subtitle": "Dites à Perxain dans quelle situation vous êtes et quel résultat il vous faut. Il travaille à partir de vos propres fichiers et vous mène à un résultat abouti.",
       "cta": "Commencer",
       "secondaryCta": "Se connecter"
     },
     "mock": {
-      "question": "Prépare le point hebdomadaire pour la direction.",
-      "answer": "Voici un brouillon. Il couvre l'avancement, les risques et les trois décisions attendues cette semaine."
+      "question": "Le point hebdomadaire est dû aujourd'hui. Je veux une synthèse d'une page à partir de nos notes, pour pouvoir l'envoyer à la direction.",
+      "answer": "Voici votre brouillon. Il couvre l'avancement, les risques et les trois décisions dont la direction a besoin cette semaine."
     },
     "cta": {
-      "title": "Quelle est la prochaine tâche ?",
+      "title": "Quand la prochaine tâche arrive, soyez prêt.",
       "button": "Créer votre compte"
     },
     "footer": {
       "copyright": "© {year} {appName}"
     },
     "jobs": {
-      "heading": "Les tâches que votre équipe peut accomplir dès aujourd'hui",
+      "heading": "Les tâches que les équipes confient à Perxain",
       "update": {
-        "title": "Préparer le point hebdomadaire",
-        "description": "Réunissez notes et fichiers dans une synthèse claire que la direction lit en une minute."
+        "title": "Quand le point hebdomadaire est dû",
+        "description": "Je veux transformer des notes éparses en une synthèse claire, pour l'envoyer en quelques minutes et permettre à la direction de décider."
       },
       "reply": {
-        "title": "Répondre à la question d'un client",
-        "description": "Rédigez une réponse exacte à partir des documents que vous joignez."
+        "title": "Quand un client pose une question difficile",
+        "description": "Je veux une réponse exacte tirée de nos documents, pour répondre vite et être sûr qu'elle est juste."
       },
       "onboard": {
-        "title": "Accueillir un nouveau collègue",
-        "description": "Transformez vos guides en un plan simple qu'une nouvelle recrue peut suivre."
+        "title": "Quand un nouveau collègue arrive",
+        "description": "Je veux transformer nos guides en un plan simple pour la première semaine, pour l'aider à contribuer plus vite."
       },
       "review": {
-        "title": "Examiner un document",
-        "description": "Importez-le, puis demandez ce qui mérite attention avant de décider."
+        "title": "Quand un long document appelle une décision",
+        "description": "Je veux savoir ce qui mérite attention, pour décider sans lire chaque page."
       }
     }
   }

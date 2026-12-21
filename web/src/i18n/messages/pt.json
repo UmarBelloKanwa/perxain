@@ -18564,40 +18564,40 @@
       "createAccount": "Criar conta"
     },
     "hero": {
-      "eyebrow": "Feito para as tarefas que sua equipe precisa concluir",
-      "title": "Comece pela tarefa. Termine com o trabalho pronto.",
-      "subtitle": "Descreva o que sua equipe quer realizar. Traga seus arquivos, escolha um modelo e vá do pedido ao resultado em um único espaço.",
+      "eyebrow": "Para o momento em que o trabalho vence",
+      "title": "Quando o trabalho vence, conclua-o.",
+      "subtitle": "Conte ao Perxain a situação em que você está e o resultado de que precisa. Ele trabalha com seus próprios arquivos e leva você a um resultado pronto.",
       "cta": "Começar",
       "secondaryCta": "Entrar"
     },
     "mock": {
-      "question": "Prepare a atualização semanal para a liderança.",
-      "answer": "Aqui está um rascunho. Ele cobre progresso, riscos e as três decisões de que precisamos esta semana."
+      "question": "A atualização semanal vence hoje. Quero um resumo de uma página a partir das nossas anotações, para enviá-lo à liderança.",
+      "answer": "Aqui está seu rascunho. Ele cobre progresso, riscos e as três decisões de que a liderança precisa esta semana."
     },
     "cta": {
-      "title": "Qual é a próxima tarefa?",
+      "title": "Quando a próxima tarefa chegar, esteja pronto.",
       "button": "Crie sua conta"
     },
     "footer": {
       "copyright": "© {year} {appName}"
     },
     "jobs": {
-      "heading": "Tarefas que sua equipe pode concluir hoje",
+      "heading": "As tarefas que as equipes levam ao Perxain",
       "update": {
-        "title": "Preparar a atualização semanal",
-        "description": "Reúna anotações e arquivos em um resumo claro que a liderança lê em um minuto."
+        "title": "Quando a atualização semanal vence",
+        "description": "Quero transformar anotações soltas em um resumo claro, para enviá-lo em minutos e a liderança poder decidir."
       },
       "reply": {
-        "title": "Responder a uma pergunta de cliente",
-        "description": "Redija uma resposta precisa a partir dos documentos que você anexar."
+        "title": "Quando um cliente faz uma pergunta difícil",
+        "description": "Quero uma resposta precisa baseada nos nossos documentos, para responder rápido e ter certeza de que está certa."
       },
       "onboard": {
-        "title": "Integrar uma pessoa nova",
-        "description": "Transforme seus guias em um plano simples que uma pessoa nova possa seguir."
+        "title": "Quando uma pessoa nova entra na equipe",
+        "description": "Quero transformar nossos guias em um plano simples para a primeira semana, para ajudá-la a contribuir mais cedo."
       },
       "review": {
-        "title": "Revisar um documento",
-        "description": "Envie-o e pergunte o que merece atenção antes de decidir."
+        "title": "Quando um documento longo exige uma decisão",
+        "description": "Quero saber o que merece atenção, para decidir sem ler todas as páginas."
       }
     }
   }

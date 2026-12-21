@@ -10,8 +10,8 @@ describe("LandingPage", () => {
 
     expect(
       screen.getByRole("heading", {
-        name: "Start with the job. Finish with the work.",
-      }),
+        name: "When the work is due, get it done.",
+      })
     ).toBeInTheDocument();
 
     const signInLinks = screen.getAllByRole("link", { name: "Sign in" });
@@ -34,10 +34,10 @@ describe("LandingPage", () => {
     render(<LandingPage />);
 
     for (const title of [
-      "Prepare the weekly update",
-      "Answer a customer question",
-      "Onboard a new teammate",
-      "Review a document",
+      "When the weekly update is due",
+      "When a customer asks a hard question",
+      "When a new teammate starts",
+      "When a long document needs a decision",
     ]) {
       expect(screen.getByText(title)).toBeInTheDocument();
     }

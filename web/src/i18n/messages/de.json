@@ -18564,40 +18564,40 @@
       "createAccount": "Konto erstellen"
     },
     "hero": {
-      "eyebrow": "Gebaut für die Aufgaben, die Ihr Team erledigen muss",
-      "title": "Beginnen Sie mit der Aufgabe. Beenden Sie die Arbeit.",
-      "subtitle": "Beschreiben Sie, was Ihr Team erreichen will. Bringen Sie Ihre Dateien mit, wählen Sie ein Modell und gelangen Sie in einem Arbeitsbereich von der Anfrage zum Ergebnis.",
+      "eyebrow": "Für den Moment, in dem die Arbeit fällig ist",
+      "title": "Wenn die Arbeit fällig ist, erledigen Sie sie.",
+      "subtitle": "Sagen Sie Perxain, in welcher Lage Sie sind und welches Ergebnis Sie brauchen. Es arbeitet mit Ihren eigenen Dateien und führt Sie zu einem fertigen Ergebnis.",
       "cta": "Jetzt starten",
       "secondaryCta": "Anmelden"
     },
     "mock": {
-      "question": "Bereite das wöchentliche Update für die Geschäftsleitung vor.",
-      "answer": "Hier ist ein Entwurf. Er behandelt Fortschritt, Risiken und die drei Entscheidungen, die wir diese Woche brauchen."
+      "question": "Das wöchentliche Update ist heute fällig. Ich möchte aus unseren Notizen eine einseitige Zusammenfassung, damit ich sie an die Geschäftsleitung senden kann.",
+      "answer": "Hier ist Ihr Entwurf. Er behandelt Fortschritt, Risiken und die drei Entscheidungen, die die Geschäftsleitung diese Woche braucht."
     },
     "cta": {
-      "title": "Welche Aufgabe kommt als Nächstes?",
+      "title": "Wenn die nächste Aufgabe kommt, sind Sie bereit.",
       "button": "Konto erstellen"
     },
     "footer": {
       "copyright": "© {year} {appName}"
     },
     "jobs": {
-      "heading": "Aufgaben, die Ihr Team heute erledigen kann",
+      "heading": "Die Aufgaben, die Teams zu Perxain bringen",
       "update": {
-        "title": "Das wöchentliche Update vorbereiten",
-        "description": "Fassen Sie Notizen und Dateien zu einer klaren Zusammenfassung zusammen, die Führungskräfte in einer Minute lesen."
+        "title": "Wenn das wöchentliche Update fällig ist",
+        "description": "Ich möchte verstreute Notizen in eine klare Zusammenfassung verwandeln, damit ich sie in Minuten senden kann und die Führung entscheiden kann."
       },
       "reply": {
-        "title": "Eine Kundenfrage beantworten",
-        "description": "Entwerfen Sie eine korrekte Antwort aus den Dokumenten, die Sie anhängen."
+        "title": "Wenn ein Kunde eine schwierige Frage stellt",
+        "description": "Ich möchte eine korrekte Antwort aus unseren Dokumenten, damit ich schnell antworten kann und sicher bin, dass sie stimmt."
       },
       "onboard": {
-        "title": "Ein neues Teammitglied einarbeiten",
-        "description": "Machen Sie aus Ihren Leitfäden einen einfachen Plan, dem neue Kolleginnen und Kollegen folgen können."
+        "title": "Wenn ein neues Teammitglied anfängt",
+        "description": "Ich möchte unsere Leitfäden in einen einfachen Plan für die erste Woche verwandeln, damit die Person schneller mitarbeiten kann."
       },
       "review": {
-        "title": "Ein Dokument prüfen",
-        "description": "Laden Sie es hoch und fragen Sie, was vor Ihrer Entscheidung Aufmerksamkeit braucht."
+        "title": "Wenn ein langes Dokument eine Entscheidung braucht",
+        "description": "Ich möchte wissen, was Aufmerksamkeit braucht, damit ich entscheiden kann, ohne jede Seite zu lesen."
       }
     }
   }
