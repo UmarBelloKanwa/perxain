@@ -12,10 +12,11 @@ import { SEARCH_TOOL_ID, WEB_SEARCH_TOOL_ID } from "@/lib/tools/constants";
 
 export function useCustomFooterContent(): string {
   const settings = useSettings();
+  const { appName } = settings;
   const t = useTranslations("common.appFooter");
   return (
     settings.enterprise?.custom_lower_disclaimer_content ||
-    `[Onyx ${settings.version ?? "dev"}](https://www.onyx.app/) - ${t("slogan")}`
+    `${appName} ${settings.version ?? "dev"} - ${t("slogan")}`
   );
 }
 
