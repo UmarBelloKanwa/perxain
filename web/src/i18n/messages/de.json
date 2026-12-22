@@ -18670,6 +18670,17 @@
         "question": "Kann ich meine eigenen Dateien nutzen?",
         "answer": "Ja. Fügen Sie Dokumente und Bilder zu einem Chat hinzu oder legen Sie sie in einem Projekt ab, um sie wiederholt zu nutzen."
       }
+    },
+    "more": {
+      "heading": "Mehr Hilfe für Ihr Team",
+      "agents": {
+        "title": "Agenten für wiederkehrende Aufgaben",
+        "description": "Speichern Sie Anweisungen und Dateien für eine Aufgabe einmal. Beim nächsten Mal wählen Sie den Agenten und starten vorbereitet."
+      },
+      "languages": {
+        "title": "Spricht die Sprache Ihres Teams",
+        "description": "Die App ist in neun Sprachen verfügbar, sodass jede Person in der eigenen Sprache arbeiten kann."
+      }
     }
   }
 }

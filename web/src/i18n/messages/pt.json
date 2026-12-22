@@ -18670,6 +18670,17 @@
         "question": "Posso usar meus próprios arquivos?",
         "answer": "Sim. Adicione documentos e imagens a uma conversa, ou guarde-os em um projeto para usar novamente."
       }
+    },
+    "more": {
+      "heading": "Mais ajuda para sua equipe",
+      "agents": {
+        "title": "Agentes para tarefas que se repetem",
+        "description": "Salve uma vez as instruções e os arquivos de uma tarefa. Da próxima vez, escolha o agente e comece com tudo pronto."
+      },
+      "languages": {
+        "title": "Fala o idioma da sua equipe",
+        "description": "O aplicativo está disponível em nove idiomas, para que cada pessoa trabalhe no seu."
+      }
     }
   }
 }

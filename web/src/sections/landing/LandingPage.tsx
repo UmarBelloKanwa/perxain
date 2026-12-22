@@ -12,6 +12,17 @@ const JOBS = ["update", "reply", "onboard", "review"] as const;
 const STEPS = ["describe", "context", "result"] as const;
 const TEAMS = ["support", "operations", "people", "leadership"] as const;
 const TRUST = ["server", "models", "access", "files"] as const;
+const LANGUAGES = [
+  "English",
+  "Deutsch",
+  "Español",
+  "Français",
+  "Português",
+  "日本語",
+  "한국어",
+  "中文",
+  "العربية",
+] as const;
 const FAQ = ["what", "data", "access", "files"] as const;
 
 export default function LandingPage() {
@@ -180,6 +191,54 @@ export default function LandingPage() {
               ))}
             </ul>
           </div>
+        </section>
+
+        <section className="mx-auto w-full max-w-6xl px-6 pb-24">
+          <Text as="p" font="heading-section" color="text-05">
+            {t("more.heading")}
+          </Text>
+          <ul className="mt-8 grid gap-4 md:grid-cols-2">
+            <li className="rounded-16 border border-border-01 bg-background-tint-00 p-8">
+              <Section
+                alignItems="start"
+                justifyContent="start"
+                gap={3}
+                height="auto"
+              >
+                <Text as="p" font="heading-section" color="text-05">
+                  {t("more.agents.title")}
+                </Text>
+                <Text as="p" font="main-ui-body" color="text-03">
+                  {t("more.agents.description")}
+                </Text>
+              </Section>
+            </li>
+            <li className="rounded-16 border border-border-01 bg-background-tint-00 p-8">
+              <Section
+                alignItems="start"
+                justifyContent="start"
+                gap={3}
+                height="auto"
+              >
+                <Text as="p" font="heading-section" color="text-05">
+                  {t("more.languages.title")}
+                </Text>
+                <Text as="p" font="main-ui-body" color="text-03">
+                  {t("more.languages.description")}
+                </Text>
+                <ul className="flex flex-wrap gap-2">
+                  {LANGUAGES.map((language) => (
+                    <li
+                      key={language}
+                      className="rounded-full border border-border-01 px-3 py-1 text-sm text-text-04"
+                    >
+                      {language}
+                    </li>
+                  ))}
+                </ul>
+              </Section>
+            </li>
+          </ul>
         </section>
 
         <section className="mx-auto w-full max-w-3xl px-6 py-24">

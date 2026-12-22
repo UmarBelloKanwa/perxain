@@ -18670,6 +18670,17 @@
         "question": "Can I use my own files?",
         "answer": "Yes. Add documents and images to a chat, or keep them in a project for repeated use."
       }
+    },
+    "more": {
+      "heading": "More to help your team",
+      "agents": {
+        "title": "Agents for jobs you repeat",
+        "description": "Save the instructions and files for a job once. The next time it comes up, pick the agent and start ready."
+      },
+      "languages": {
+        "title": "Speaks your team's language",
+        "description": "The app is available in nine languages, so each person can work in their own."
+      }
     }
   }
 }
