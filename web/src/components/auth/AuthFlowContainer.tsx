@@ -19,7 +19,7 @@ export default function AuthFlowContainer({
   const t = useTranslations("auth.flowContainer");
   const { appName, logoUrl } = useSettings();
   return (
-    <div className="min-h-screen grid lg:grid-cols-[5fr_6fr] bg-background">
+    <div className="min-h-screen grid lg:grid-cols-[5fr_6fr]">
       <AuthBackdrop />
       <div className="flex flex-col justify-between px-6 py-10 sm:px-16">
         <div className="flex items-center">

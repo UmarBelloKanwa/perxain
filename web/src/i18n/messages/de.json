@@ -18596,6 +18596,80 @@
         "title": "Wenn ein langes Dokument eine Entscheidung braucht",
         "description": "Ich möchte wissen, was Aufmerksamkeit braucht, damit ich entscheiden kann, ohne jede Seite zu lesen."
       }
+    },
+    "how": {
+      "heading": "So funktioniert es",
+      "steps": {
+        "describe": {
+          "title": "Sagen Sie, was zu tun ist",
+          "description": "Beschreiben Sie die Aufgabe in eigenen Worten, mit der Lage und dem gewünschten Ergebnis."
+        },
+        "context": {
+          "title": "Bringen Sie Ihren Kontext mit",
+          "description": "Hängen Sie Dateien an oder legen Sie sie in einem Projekt ab, damit die Antwort aus Ihrer eigenen Arbeit stammt."
+        },
+        "result": {
+          "title": "Erhalten Sie ein fertiges Ergebnis",
+          "description": "Prüfen Sie den Entwurf, bitten Sie um Änderungen und teilen Sie ihn mit Ihrem Team."
+        }
+      }
+    },
+    "teams": {
+      "heading": "Wofür jedes Team es nutzt",
+      "support": {
+        "title": "Support",
+        "description": "Entwerfen Sie korrekte Antworten aus Ihren Hilfeartikeln und früheren Antworten."
+      },
+      "operations": {
+        "title": "Betrieb",
+        "description": "Machen Sie aus Besprechungsnotizen und Berichten klare Zusammenfassungen und nächste Schritte."
+      },
+      "people": {
+        "title": "Personal",
+        "description": "Beantworten Sie Richtlinienfragen und bereiten Sie Einarbeitungspläne aus Ihren eigenen Leitfäden vor."
+      },
+      "leadership": {
+        "title": "Geschäftsleitung",
+        "description": "Lassen Sie sich ein langes Dokument kurz zusammenfassen, bevor Sie entscheiden."
+      }
+    },
+    "trust": {
+      "heading": "Gebaut, damit Ihr Team die Kontrolle behält",
+      "server": {
+        "title": "Läuft auf Ihrem eigenen Server",
+        "description": "Perxain wird auf einer Infrastruktur installiert, die Ihr Team kontrolliert."
+      },
+      "models": {
+        "title": "Sie wählen die Modelle",
+        "description": "Ihre Administration legt fest, welche KI-Modelle genutzt werden dürfen."
+      },
+      "access": {
+        "title": "Sie entscheiden, wer beitritt",
+        "description": "Nur Personen, die Ihre Administration zulässt, können sich anmelden."
+      },
+      "files": {
+        "title": "Ihre Dateien, Ihr Arbeitsbereich",
+        "description": "Hochgeladene Dokumente werden auf Ihrem eigenen Server gespeichert."
+      }
+    },
+    "faq": {
+      "heading": "Häufige Fragen",
+      "what": {
+        "question": "Was kann ich Perxain fragen?",
+        "answer": "Alles, was Sie eine fähige Kollegin oder einen fähigen Kollegen fragen würden: entwerfen, zusammenfassen, Fragen zu Dokumenten beantworten und nächste Schritte planen."
+      },
+      "data": {
+        "question": "Wo liegen meine Daten?",
+        "answer": "Auf dem Server, den Ihr Team betreibt. Ihre Administration legt fest, welche KI-Modelle sie lesen dürfen."
+      },
+      "access": {
+        "question": "Wer kann sich anmelden?",
+        "answer": "Nur Personen, die Ihre Administration zulässt. Administratoren können die Registrierung auf eingeladene Personen beschränken."
+      },
+      "files": {
+        "question": "Kann ich meine eigenen Dateien nutzen?",
+        "answer": "Ja. Fügen Sie Dokumente und Bilder zu einem Chat hinzu oder legen Sie sie in einem Projekt ab, um sie wiederholt zu nutzen."
+      }
     }
   }
 }

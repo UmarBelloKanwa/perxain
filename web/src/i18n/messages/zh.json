@@ -18596,6 +18596,80 @@
         "title": "当长文档需要决策时",
         "description": "我想知道哪里需要关注，以便无需通读每一页就能做决定。"
       }
+    },
+    "how": {
+      "heading": "使用方式",
+      "steps": {
+        "describe": {
+          "title": "说出要做什么",
+          "description": "用自己的话写下任务，说明处境和想要的结果。"
+        },
+        "context": {
+          "title": "带上您的背景资料",
+          "description": "附上文件或保存在项目中，让答案来自您自己的工作。"
+        },
+        "result": {
+          "title": "得到完成的成果",
+          "description": "审阅草稿，提出修改，并与团队分享。"
+        }
+      }
+    },
+    "teams": {
+      "heading": "各团队的用法",
+      "support": {
+        "title": "客户支持",
+        "description": "根据您的帮助文章和过往回复，起草准确的答复。"
+      },
+      "operations": {
+        "title": "运营",
+        "description": "把会议记录和报告变成清晰的摘要和后续步骤。"
+      },
+      "people": {
+        "title": "人事",
+        "description": "根据您自己的指南回答制度问题，并准备入职计划。"
+      },
+      "leadership": {
+        "title": "管理层",
+        "description": "在做决定前，先获得长文档的简要概述。"
+      }
+    },
+    "trust": {
+      "heading": "让团队掌控一切",
+      "server": {
+        "title": "运行在您自己的服务器上",
+        "description": "Perxain 安装在您的团队所控制的基础设施上。"
+      },
+      "models": {
+        "title": "由您选择模型",
+        "description": "由管理员决定人们可以使用哪些 AI 模型。"
+      },
+      "access": {
+        "title": "由您决定谁能加入",
+        "description": "只有管理员允许的人才能登录。"
+      },
+      "files": {
+        "title": "您的文件，您的工作空间",
+        "description": "您上传的文档存放在您自己的服务器上。"
+      }
+    },
+    "faq": {
+      "heading": "常见问题",
+      "what": {
+        "question": "我可以让 Perxain 做什么？",
+        "answer": "您会请教一位能干同事的事，都可以：起草、总结、基于文档回答问题，以及规划后续步骤。"
+      },
+      "data": {
+        "question": "我的数据存放在哪里？",
+        "answer": "在您的团队运行的服务器上。由管理员选择哪些 AI 模型可以读取。"
+      },
+      "access": {
+        "question": "谁可以登录？",
+        "answer": "只有管理员允许的人。管理员可以把注册限制为受邀人员。"
+      },
+      "files": {
+        "question": "我可以使用自己的文件吗？",
+        "answer": "可以。把文档和图片添加到对话中，或保存在项目里反复使用。"
+      }
     }
   }
 }

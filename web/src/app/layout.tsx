@@ -252,7 +252,7 @@ export default async function Layout({ children }: LayoutProps) {
                   enableSystem
                   disableTransitionOnChange
                 >
-                  <div className="text-text min-h-screen bg-background">
+                  <div className="text-text min-h-screen">
                     <TooltipProvider>
                       <PHProvider>
                         <SWRConfigProvider>

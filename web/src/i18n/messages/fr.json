@@ -18596,6 +18596,80 @@
         "title": "Quand un long document appelle une décision",
         "description": "Je veux savoir ce qui mérite attention, pour décider sans lire chaque page."
       }
+    },
+    "how": {
+      "heading": "Comment ça marche",
+      "steps": {
+        "describe": {
+          "title": "Dites ce qu'il faut faire",
+          "description": "Décrivez la tâche avec vos mots, en indiquant la situation et le résultat voulu."
+        },
+        "context": {
+          "title": "Apportez votre contexte",
+          "description": "Joignez des fichiers ou gardez-les dans un projet, pour que la réponse vienne de votre propre travail."
+        },
+        "result": {
+          "title": "Obtenez un résultat abouti",
+          "description": "Relisez le brouillon, demandez des changements et partagez-le avec votre équipe."
+        }
+      }
+    },
+    "teams": {
+      "heading": "À quoi chaque équipe l'utilise",
+      "support": {
+        "title": "Support",
+        "description": "Rédigez des réponses exactes à partir de vos articles d'aide et de vos réponses passées."
+      },
+      "operations": {
+        "title": "Opérations",
+        "description": "Transformez notes de réunion et rapports en synthèses claires et prochaines étapes."
+      },
+      "people": {
+        "title": "Ressources humaines",
+        "description": "Répondez aux questions sur les règles internes et préparez des plans d'accueil à partir de vos propres guides."
+      },
+      "leadership": {
+        "title": "Direction",
+        "description": "Obtenez un bref résumé d'un long document avant de décider."
+      }
+    },
+    "trust": {
+      "heading": "Conçu pour que votre équipe garde le contrôle",
+      "server": {
+        "title": "Fonctionne sur votre propre serveur",
+        "description": "Perxain s'installe sur une infrastructure que votre équipe contrôle."
+      },
+      "models": {
+        "title": "Vous choisissez les modèles",
+        "description": "Votre administrateur décide quels modèles d'IA les personnes peuvent utiliser."
+      },
+      "access": {
+        "title": "Vous décidez qui nous rejoint",
+        "description": "Seules les personnes autorisées par votre administrateur peuvent se connecter."
+      },
+      "files": {
+        "title": "Vos fichiers, votre espace de travail",
+        "description": "Les documents que vous importez sont stockés sur votre propre serveur."
+      }
+    },
+    "faq": {
+      "heading": "Questions fréquentes",
+      "what": {
+        "question": "Que puis-je demander à Perxain ?",
+        "answer": "Tout ce que vous demanderiez à un collègue compétent : rédiger, résumer, répondre à des questions sur des documents et planifier les prochaines étapes."
+      },
+      "data": {
+        "question": "Où sont mes données ?",
+        "answer": "Sur le serveur que gère votre équipe. Votre administrateur choisit quels modèles d'IA peuvent les lire."
+      },
+      "access": {
+        "question": "Qui peut se connecter ?",
+        "answer": "Seulement les personnes autorisées par votre administrateur. Les administrateurs peuvent limiter l'inscription aux personnes invitées."
+      },
+      "files": {
+        "question": "Puis-je utiliser mes propres fichiers ?",
+        "answer": "Oui. Ajoutez des documents et des images à une discussion, ou gardez-les dans un projet pour les réutiliser."
+      }
     }
   }
 }

@@ -9,6 +9,10 @@ import { useSettings } from "@/lib/settings/hooks";
 import LandingArt from "@/sections/landing/LandingArt";
 
 const JOBS = ["update", "reply", "onboard", "review"] as const;
+const STEPS = ["describe", "context", "result"] as const;
+const TEAMS = ["support", "operations", "people", "leadership"] as const;
+const TRUST = ["server", "models", "access", "files"] as const;
+const FAQ = ["what", "data", "access", "files"] as const;
 
 export default function LandingPage() {
   const t = useTranslations("landing");
@@ -18,7 +22,7 @@ export default function LandingPage() {
   const signUp = navigation.linkTo("/auth/signup");
 
   return (
-    <article className="min-h-screen bg-background">
+    <article className="min-h-screen">
       <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-6">
         <SvgOnyxLogoWordmark size={32} />
         <nav className="flex items-center gap-2">
@@ -65,7 +69,35 @@ export default function LandingPage() {
           <LandingArt question={t("mock.question")} answer={t("mock.answer")} />
         </section>
 
-        <section className="border-y border-border-01 bg-background-tint-01">
+        <section className="mx-auto w-full max-w-6xl px-6 pb-24">
+          <Text as="p" font="heading-section" color="text-05">
+            {t("how.heading")}
+          </Text>
+          <ol className="mt-8 grid gap-10 md:grid-cols-3">
+            {STEPS.map((step, index) => (
+              <li key={step}>
+                <Section
+                  alignItems="start"
+                  justifyContent="start"
+                  gap={3}
+                  height="auto"
+                >
+                  <span className="text-sm font-semibold text-theme-primary-05">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <Text as="p" font="heading-section" color="text-05">
+                    {t(`how.steps.${step}.title`)}
+                  </Text>
+                  <Text as="p" font="main-ui-body" color="text-03">
+                    {t(`how.steps.${step}.description`)}
+                  </Text>
+                </Section>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section className="border-y border-border-01">
           <div className="mx-auto w-full max-w-6xl px-6 pb-2 pt-16">
             <Text as="p" font="heading-section" color="text-05">
               {t("jobs.heading")}
@@ -93,6 +125,77 @@ export default function LandingPage() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section className="mx-auto w-full max-w-6xl px-6 py-24">
+          <Text as="p" font="heading-section" color="text-05">
+            {t("teams.heading")}
+          </Text>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {TEAMS.map((team) => (
+              <li
+                key={team}
+                className="rounded-16 border border-border-01 bg-background-tint-00 p-6"
+              >
+                <Section
+                  alignItems="start"
+                  justifyContent="start"
+                  gap={2}
+                  height="auto"
+                >
+                  <Text as="p" font="heading-section" color="text-05">
+                    {t(`teams.${team}.title`)}
+                  </Text>
+                  <Text as="p" font="main-ui-body" color="text-03">
+                    {t(`teams.${team}.description`)}
+                  </Text>
+                </Section>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="border-y border-border-01 bg-background-neutral-02">
+          <div className="mx-auto w-full max-w-6xl px-6 py-24">
+            <Text as="p" font="heading-section" color="text-05">
+              {t("trust.heading")}
+            </Text>
+            <ul className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              {TRUST.map((item) => (
+                <li key={item}>
+                  <Section
+                    alignItems="start"
+                    justifyContent="start"
+                    gap={2}
+                    height="auto"
+                  >
+                    <Text as="p" font="heading-section" color="text-05">
+                      {t(`trust.${item}.title`)}
+                    </Text>
+                    <Text as="p" font="main-ui-body" color="text-03">
+                      {t(`trust.${item}.description`)}
+                    </Text>
+                  </Section>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="mx-auto w-full max-w-3xl px-6 py-24">
+          <Text as="p" font="heading-section" color="text-05">
+            {t("faq.heading")}
+          </Text>
+          <div className="mt-6 divide-y divide-border-01 border-y border-border-01">
+            {FAQ.map((item) => (
+              <details key={item} className="group py-5">
+                <summary className="cursor-pointer list-none text-lg font-medium text-text-05">
+                  {t(`faq.${item}.question`)}
+                </summary>
+                <p className="mt-3 text-text-03">{t(`faq.${item}.answer`)}</p>
+              </details>
+            ))}
+          </div>
         </section>
 
         <section className="bg-background-neutral-02 text-text-05">

@@ -18596,6 +18596,80 @@
         "title": "Quando um documento longo exige uma decisão",
         "description": "Quero saber o que merece atenção, para decidir sem ler todas as páginas."
       }
+    },
+    "how": {
+      "heading": "Como funciona",
+      "steps": {
+        "describe": {
+          "title": "Diga o que precisa ser feito",
+          "description": "Escreva a tarefa com suas palavras, com a situação e o resultado que você quer."
+        },
+        "context": {
+          "title": "Traga seu contexto",
+          "description": "Anexe arquivos ou guarde-os em um projeto, para que a resposta venha do seu próprio trabalho."
+        },
+        "result": {
+          "title": "Receba um resultado pronto",
+          "description": "Revise o rascunho, peça alterações e compartilhe com sua equipe."
+        }
+      }
+    },
+    "teams": {
+      "heading": "Para que cada equipe usa",
+      "support": {
+        "title": "Suporte",
+        "description": "Redija respostas precisas a partir dos seus artigos de ajuda e respostas anteriores."
+      },
+      "operations": {
+        "title": "Operações",
+        "description": "Transforme anotações de reuniões e relatórios em resumos claros e próximos passos."
+      },
+      "people": {
+        "title": "Pessoas e RH",
+        "description": "Responda dúvidas sobre políticas e prepare planos de integração com seus próprios guias."
+      },
+      "leadership": {
+        "title": "Liderança",
+        "description": "Receba um resumo curto de um documento longo antes de decidir."
+      }
+    },
+    "trust": {
+      "heading": "Feito para sua equipe manter o controle",
+      "server": {
+        "title": "Roda no seu próprio servidor",
+        "description": "O Perxain é instalado em uma infraestrutura que sua equipe controla."
+      },
+      "models": {
+        "title": "Você escolhe os modelos",
+        "description": "Seu administrador decide quais modelos de IA as pessoas podem usar."
+      },
+      "access": {
+        "title": "Você decide quem entra",
+        "description": "Somente as pessoas que seu administrador permitir podem entrar."
+      },
+      "files": {
+        "title": "Seus arquivos, seu espaço de trabalho",
+        "description": "Os documentos que você envia ficam armazenados no seu próprio servidor."
+      }
+    },
+    "faq": {
+      "heading": "Perguntas frequentes",
+      "what": {
+        "question": "O que posso pedir ao Perxain?",
+        "answer": "Tudo o que você pediria a um colega competente: redigir, resumir, responder perguntas sobre documentos e planejar os próximos passos."
+      },
+      "data": {
+        "question": "Onde ficam meus dados?",
+        "answer": "No servidor que sua equipe opera. Seu administrador escolhe quais modelos de IA podem lê-los."
+      },
+      "access": {
+        "question": "Quem pode entrar?",
+        "answer": "Somente as pessoas que seu administrador permitir. Administradores podem limitar o cadastro a pessoas convidadas."
+      },
+      "files": {
+        "question": "Posso usar meus próprios arquivos?",
+        "answer": "Sim. Adicione documentos e imagens a uma conversa, ou guarde-os em um projeto para usar novamente."
+      }
     }
   }
 }

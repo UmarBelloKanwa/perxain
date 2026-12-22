@@ -18596,6 +18596,80 @@
         "title": "When a long document needs a decision",
         "description": "I want to know what needs attention, so I can decide without reading every page."
       }
+    },
+    "how": {
+      "heading": "How it works",
+      "steps": {
+        "describe": {
+          "title": "Say what needs doing",
+          "description": "Write the job in your own words, with the situation and the result you want."
+        },
+        "context": {
+          "title": "Bring your context",
+          "description": "Attach files or keep them in a project, so the answer comes from your own work."
+        },
+        "result": {
+          "title": "Get a finished result",
+          "description": "Review the draft, ask for changes, and share it with your team."
+        }
+      }
+    },
+    "teams": {
+      "heading": "What each team uses it for",
+      "support": {
+        "title": "Support",
+        "description": "Draft accurate replies from your help articles and past answers."
+      },
+      "operations": {
+        "title": "Operations",
+        "description": "Turn meeting notes and reports into clear summaries and next steps."
+      },
+      "people": {
+        "title": "People and HR",
+        "description": "Answer policy questions and prepare onboarding plans from your own guides."
+      },
+      "leadership": {
+        "title": "Leadership",
+        "description": "Get a short brief of a long document before you decide."
+      }
+    },
+    "trust": {
+      "heading": "Built so your team stays in control",
+      "server": {
+        "title": "Runs on your own server",
+        "description": "Perxain is installed on infrastructure your team controls."
+      },
+      "models": {
+        "title": "You choose the models",
+        "description": "Your admin decides which AI models people can use."
+      },
+      "access": {
+        "title": "You decide who joins",
+        "description": "Only the people your admin allows can sign in."
+      },
+      "files": {
+        "title": "Your files, your workspace",
+        "description": "Documents you upload are stored on your own server."
+      }
+    },
+    "faq": {
+      "heading": "Common questions",
+      "what": {
+        "question": "What can I ask Perxain to do?",
+        "answer": "Anything you would ask a capable colleague: draft, summarize, answer questions from documents, and plan next steps."
+      },
+      "data": {
+        "question": "Where does my data live?",
+        "answer": "On the server your team runs. Your admin chooses which AI models can read it."
+      },
+      "access": {
+        "question": "Who can sign in?",
+        "answer": "Only people your admin allows. Admins can limit sign-up to invited people."
+      },
+      "files": {
+        "question": "Can I use my own files?",
+        "answer": "Yes. Add documents and images to a chat, or keep them in a project for repeated use."
+      }
     }
   }
 }
