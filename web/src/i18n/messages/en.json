@@ -18576,7 +18576,8 @@
       "button": "Create your account"
     },
     "footer": {
-      "copyright": "© {year} {appName}"
+      "copyright": "© {year} {appName}",
+      "contact": "Contact"
     },
     "jobs": {
       "heading": "The jobs teams bring to Perxain",

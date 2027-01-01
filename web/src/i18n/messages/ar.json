@@ -18576,7 +18576,8 @@
       "button": "أنشئ حسابك"
     },
     "footer": {
-      "copyright": "© {year} {appName}"
+      "copyright": "© {year} {appName}",
+      "contact": "اتصل بنا"
     },
     "jobs": {
       "heading": "المهام التي تأتي بها الفرق إلى Perxain",

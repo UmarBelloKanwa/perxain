@@ -18576,7 +18576,8 @@
       "button": "创建您的账户"
     },
     "footer": {
-      "copyright": "© {year} {appName}"
+      "copyright": "© {year} {appName}",
+      "contact": "联系我们"
     },
     "jobs": {
       "heading": "团队交给 Perxain 的工作",

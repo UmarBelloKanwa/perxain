@@ -18576,7 +18576,8 @@
       "button": "Konto erstellen"
     },
     "footer": {
-      "copyright": "© {year} {appName}"
+      "copyright": "© {year} {appName}",
+      "contact": "Kontakt"
     },
     "jobs": {
       "heading": "Die Aufgaben, die Teams zu Perxain bringen",

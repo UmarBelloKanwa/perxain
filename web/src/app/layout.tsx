@@ -124,8 +124,33 @@ const dmMono = DM_Mono({
 // time — many child routes use cookies() which requires dynamic rendering.
 export const dynamic = "force-dynamic";
 
+const SITE_URL = "https://perxain.com";
+const SITE_TITLE = "Perxain | AI workspace for the jobs your team repeats";
+const SITE_DESCRIPTION =
+  "Perxain is AI workspace software for business teams. Chat with your own files, organize work in projects and save repeat jobs as AI agents. Runs in your own cloud account.";
+
 export async function generateMetadata(): Promise<Metadata> {
-  return { icons: await generateFaviconMetadata() };
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: { default: SITE_TITLE, template: `%s | Perxain` },
+    description: SITE_DESCRIPTION,
+    applicationName: "Perxain",
+    icons: await generateFaviconMetadata(),
+    openGraph: {
+      type: "website",
+      siteName: "Perxain",
+      url: SITE_URL,
+      title: SITE_TITLE,
+      description: SITE_DESCRIPTION,
+      images: ["/logo.png"],
+    },
+    twitter: {
+      card: "summary",
+      title: SITE_TITLE,
+      description: SITE_DESCRIPTION,
+      images: ["/logo.png"],
+    },
+  };
 }
 
 interface LayoutProps {

@@ -18576,7 +18576,8 @@
       "button": "Crea tu cuenta"
     },
     "footer": {
-      "copyright": "© {year} {appName}"
+      "copyright": "© {year} {appName}",
+      "contact": "Contacto"
     },
     "jobs": {
       "heading": "Las tareas que los equipos traen a Perxain",

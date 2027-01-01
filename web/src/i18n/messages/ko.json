@@ -18576,7 +18576,8 @@
       "button": "계정 만들기"
     },
     "footer": {
-      "copyright": "© {year} {appName}"
+      "copyright": "© {year} {appName}",
+      "contact": "문의하기"
     },
     "jobs": {
       "heading": "팀이 Perxain에 맡기는 일",

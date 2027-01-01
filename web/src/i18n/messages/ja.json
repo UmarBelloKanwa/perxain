@@ -18576,7 +18576,8 @@
       "button": "アカウントを作成"
     },
     "footer": {
-      "copyright": "© {year} {appName}"
+      "copyright": "© {year} {appName}",
+      "contact": "お問い合わせ"
     },
     "jobs": {
       "heading": "チームがPerxainに持ち込む仕事",

@@ -8,6 +8,7 @@ import { useTranslations } from "next-intl";
 import { useSettings } from "@/lib/settings/hooks";
 import LandingArt from "@/sections/landing/LandingArt";
 
+const CONTACT_EMAIL = "umar@perxain.com";
 const JOBS = ["update", "reply", "onboard", "review"] as const;
 const STEPS = ["describe", "context", "result"] as const;
 const TEAMS = ["support", "operations", "people", "leadership"] as const;
@@ -277,13 +278,20 @@ export default function LandingPage() {
         </section>
       </main>
 
-      <footer className="mx-auto w-full max-w-6xl px-6 py-8">
+      <footer className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-8">
         <Text font="secondary-body" color="text-03">
           {t("footer.copyright", {
             year: new Date().getFullYear(),
             appName,
           })}
         </Text>
+        <Button
+          prominence="tertiary"
+          size="sm"
+          href={`mailto:${CONTACT_EMAIL}`}
+        >
+          {t("footer.contact")}
+        </Button>
       </footer>
     </article>
   );
