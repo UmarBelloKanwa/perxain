@@ -160,6 +160,7 @@ server {
 
 server {
     listen 443 ssl default_server;
+    http2 on;
 
     client_max_body_size 5G;    # Maximum upload size
 
