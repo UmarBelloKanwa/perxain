@@ -12,7 +12,7 @@ import {
   useState,
 } from "react";
 import useSWR from "swr";
-import { errorHandlingFetcher } from "@/lib/fetcher";
+import { errorHandlingFetcher, isAuthStatusError } from "@/lib/fetcher";
 import { SWR_KEYS } from "@/lib/swr-keys";
 import { subscribeNewSessionNavigation } from "@/lib/navigation/hooks";
 import { endIncognitoSession } from "@/app/app/services/lib";
@@ -62,8 +62,11 @@ export function IncognitoProvider({ children }: IncognitoProviderProps) {
       {
         // Hiding the toggle is the safe fallback, but a persistent failure
         // otherwise looks identical to the admin turning incognito off.
-        onError: (error) =>
-          console.error("Failed to load incognito availability:", error),
+        // A visitor who is not signed in is refused, which is not a failure.
+        onError: (error) => {
+          if (isAuthStatusError(error)) return;
+          console.error("Failed to load incognito availability:", error);
+        },
       }
     );
   const incognitoAvailable = availability?.available ?? false;
