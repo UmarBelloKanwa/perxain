@@ -1,7 +1,11 @@
 import "./globals.css";
 
 import type { Metadata } from "next";
-import { GTM_ENABLED, MODAL_ROOT_ID } from "@/lib/constants";
+import {
+  GTM_ENABLED,
+  MODAL_ROOT_ID,
+  SERVER_SIDE_ONLY__AUTH_COOKIE_NAME,
+} from "@/lib/constants";
 import { generateFaviconMetadata } from "@/lib/app/svcSS";
 import { fetchEnterpriseSettingsSS } from "@/lib/settings/svcSS";
 import { themeColorsOf } from "@/lib/settings/themeColors";
@@ -170,6 +174,15 @@ export default async function Layout({ children }: LayoutProps) {
   const language = messageLocale(locale);
 
   const cookieStore = await cookies();
+  // The admin pages need the admin texts, and only a signed-in user reaches
+  // them. They are more than half of the catalog, so a signed-out visitor
+  // does not download them. A sign-in loads the page again, which brings them.
+  const signedOut = !cookieStore.get(SERVER_SIDE_ONLY__AUTH_COOKIE_NAME)?.value;
+  const clientMessages = signedOut
+    ? Object.fromEntries(
+        Object.entries(messages).filter(([namespace]) => namespace !== "admin")
+      )
+    : messages;
   // The backend keeps this cookie in step with the saved preferences (see
   // src/lib/appearance/preferences.ts), so the first paint already has the
   // user's fonts and theme colors.
@@ -265,7 +278,7 @@ export default async function Layout({ children }: LayoutProps) {
       </head>
 
       <body className="relative font-interface">
-        <NextIntlClientProvider locale={locale} messages={messages}>
+        <NextIntlClientProvider locale={locale} messages={clientMessages}>
           <BrowserTimeZoneProvider>
             <OpalStringsBridge>
               {/* Radix reads direction from context, not the DOM, so popovers,
