@@ -391,6 +391,7 @@ the admin routes and check that each has a row above, run
 | `backend/onyx/db/models.py`, `backend/onyx/db/enums.py` | Models and enums for every table. Look up the components that own the tables the diff touches. |
 | `backend/onyx/db/dal.py`, `backend/onyx/db/utils.py`, `backend/onyx/db/constants.py`, `backend/onyx/db/pydantic_type.py`, `backend/onyx/db/README.md`, `backend/onyx/db/_deprecated/` | Database helpers that every component uses. |
 | `.devcontainer/` | Developer container image. No product surface reads it. |
+| `web/src/sections/landing/`, `web/src/app/robots.ts`, `web/src/app/sitemap.ts` | The Perxain public landing page for signed-out visitors, with the site's robots and sitemap files. No component documents them yet. |
 | `backend/alembic/` | Migrations. Read the component that owns the table being migrated. |
 | `backend/supervisord.conf` | The process list of the background container in Docker Compose. Read the component of the worker you change; [[background-jobs]] has the queue rules. |
 | `web/src/lib/types.ts` | Shared API types for many components. Look up the component that owns the type the diff touches. |
