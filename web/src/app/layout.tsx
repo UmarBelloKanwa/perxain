@@ -309,7 +309,9 @@ export default async function Layout({ children }: LayoutProps) {
                                 id={MODAL_ROOT_ID}
                                 className="h-screen w-screen"
                               >
-                                <ProductGatingWrapper>
+                                <ProductGatingWrapper
+                                  showWhileLoading={signedOut}
+                                >
                                   <AppShell>{children}</AppShell>
                                 </ProductGatingWrapper>
                               </div>
